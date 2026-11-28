@@ -71,42 +71,6 @@
   "scheme_file": true
  },
  {
-  "folder": "15x15x17_2286_rational",
-  "shape": [
-   15,
-   15,
-   17
-  ],
-  "stored_as": [
-   15,
-   15,
-   17
-  ],
-  "rank": 2286,
-  "table": 2305,
-  "gain": 19,
-  "square": 17,
-  "square_rank": 2723,
-  "deletions": [
-   "I0",
-   "J0",
-   "I15",
-   "J0"
-  ],
-  "primes": [
-   2,
-   3,
-   5,
-   7
-  ],
-  "ring": "rational",
-  "omega": 2.8128008276545855,
-  "omega_table": 2.8158109366153745,
-  "found": "2026-11-21",
-  "bytes": 200624,
-  "scheme_file": true
- },
- {
   "folder": "15x16x16_2193_rational",
   "shape": [
    15,

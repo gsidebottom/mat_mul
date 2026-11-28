@@ -7,7 +7,7 @@ been checked exactly.  Three of them come with Lean 4 proofs that they compute t
 for formats with a dimension above 16 are in `large/` (deletions from LITA's squares) and `products/` (shared-factor
 products and deletions from them), as compressed JSON with an exact certificate each.
 
-Status as of 2026-11-21.  "Previous best" is what we knew of when the scheme was found; the rank comparisons use
+Status as of 2026-11-21, with [an update of 2026-11-28](#update-of-2026-11-28) below.  "Previous best" is what we knew of when the scheme was found; the rank comparisons use
 Alexandre Sedoglavic's table at [fmm.univ-lille.fr](https://fmm.univ-lille.fr/) (its `fmm_sota.json` of 2026-11-09)
 and Andrew Perminov's catalog
 [FastMatrixMultiplication](https://github.com/dronperminov/FastMatrixMultiplication) (commit 6f8ef61 of 2026-11-09
@@ -17,6 +17,74 @@ for the schemes of 2026-11-10 and 11; commit f70078c of 2026-11-16, still its he
 (it lists 1565 for ⟨13×14×14⟩, where our scheme has 1564, and 1763, 1715, 1842 and 2202 for the others) and Arhan
 Canli's 708 for ⟨9×11×11⟩.  Every rank record below is still below that table, and the schemes of `large/` and
 `products/` are compared with it (commit 8e6ad05).
+
+<!-- update-2026-11-28:begin -->
+### Update of 2026-11-28
+
+**Removed: 722 schemes that were not records when we found them.**  The schemes of `products/` and `large/` were found on 2026-11-20 and 21 and compared with Sedoglavic's table only.  Two other sources, public at the time, already had the same rank or a lower one (for the format itself or for a larger format containing it) for 722 of them (530 with the same rank, 192 with a lower one), so they are no longer here: 679 of the 683 products, 42 of the 227 deletions from products and one scheme of `large/`, ⟨15×15×17:2286⟩.
+
+- A list of serendipitous-product ranks for formats up to 32 credited to Andrew Perminov (971 formats, each with its base scheme from his catalog and its block sizes), which [solven-eu/matmulcatalog](https://github.com/solven-eu/matmulcatalog) holds as `references/perminov-serendipitous-17-32.json` and had used by 2026-09-30.  It has 601 of the removed products and 4 of the removed deletions, mostly with the very constructions we had built.  We have not found the list in Perminov's repository; his paper [arXiv:2606.02480](https://arxiv.org/abs/2606.02480) gives ranks up to 16 only.
+- matmulcatalog's own catalog (`docs/catalog.json` at commit a849314 of 2026-11-16, unchanged until 2026-11-24), which derives schemes by its own constructions: 78 products, 38 deletions and the scheme of `large/`.  Its commutative schemes (Waksman's, for instance) do not count for rank and were left out of the comparison.
+
+The removed schemes are still in the history of this repository (commit d6cdc88 for `products/`, 800b491 for `large/`).  The rest of `products/` and `large/` was checked against both sources and against the table, and stays: 4 products, 185 deletions and 106 schemes of `large/`.  The lines of the removed schemes were taken out of the check logs; the logs are otherwise those of the original runs.
+
+**Beaten since.**  Of the 311 rank records now in this repository (16 in `schemes/`, 106 in `large/`, 189 in `products/`; our lowest rank for each format), 46 have been beaten since we found them, by 1 to 90 multiplications (954 in all), and 265 still stand.  The tables below keep the ranks and the table values as they were when each scheme was found.
+
+- 41 by Haotian He, [heht24-cyber/fmm-oblique-records](https://github.com/heht24-cyber/fmm-oblique-records) (2026-11-24): deletions from LITA's squares along general directions instead of single indices, then 2-reduction.  5 of them are in `schemes/`, 36 in `large/`.  Sedoglavic's table took up his ten formats up to 16 the same day, as it had taken up ours on 2026-11-11 and 2026-11-23.
+- 5 by schemes that matmulcatalog derived after 2026-11-16 (⟨4×14×22⟩ 827 → 826, ⟨4×14×23⟩ 866 → 862, ⟨8×16×23⟩ 1821 → 1820, ⟨8×22×31⟩ 3264 → 3255, ⟨21×26×26⟩ 7757 → 7740).
+
+Compared on 2026-11-28 with Sedoglavic's table at fmm_digest 6d68730 (2026-11-24), He's 58 records, matmulcatalog's catalog at 0966ca5 (2026-11-26) and Perminov's list, each also through the formats that contain a given one.  Only rank records were compared; the operation counts of the schemes in "Fewest operations" were not.
+
+| Scheme | Our rank | Now | By |
+|---|---|---|---|
+| [9x11x11_705_dyadic](schemes/9x11x11_705_dyadic) | 705 | 702 | He |
+| [9x11x15_953_rational](schemes/9x11x15_953_rational) | 953 | 949 | He |
+| [13x14x15_1645_rational](schemes/13x14x15_1645_rational) | 1645 | 1644 | He |
+| [14x14x15_1715_rational](schemes/14x14x15_1715_rational) | 1715 | 1709 | He |
+| [14x15x15_1842_rational](schemes/14x15x15_1842_rational) | 1842 | 1836 | He |
+| [4x14x22_827_rational](products/4x14x22_827_rational) | 827 | 826 | matmulcatalog |
+| [4x14x23_866_dyadic](products/4x14x23_866_dyadic) | 866 | 862 | matmulcatalog |
+| [8x16x23_1821_rational](products/8x16x23_1821_rational) | 1821 | 1820 | matmulcatalog |
+| [8x22x31_3264_rational](products/8x22x31_3264_rational) | 3264 | 3255 | matmulcatalog |
+| [14x16x17_2278_rational](large/14x16x17_2278_rational) | 2278 | 2246 | He |
+| [14x17x17_2435_rational](large/14x17x17_2435_rational) | 2435 | 2400 | He |
+| [15x16x16_2193_rational](large/15x16x16_2193_rational) | 2193 | 2173 | He |
+| [15x16x17_2334_rational](large/15x16x17_2334_rational) | 2334 | 2310 | He |
+| [15x17x17_2490_rational](large/15x17x17_2490_rational) | 2490 | 2463 | He |
+| [16x16x17_2392_rational](large/16x16x17_2392_rational) | 2392 | 2385 | He |
+| [16x17x17_2553_rational](large/16x17x17_2553_rational) | 2553 | 2546 | He |
+| [16x17x18_2864_rational](large/16x17x18_2864_rational) | 2864 | 2830 | He |
+| [16x19x19_3293_rational](large/16x19x19_3293_rational) | 3293 | 3256 | He |
+| [17x17x18_2923_rational](large/17x17x18_2923_rational) | 2923 | 2905 | He |
+| [17x18x18_2982_rational](large/17x18x18_2982_rational) | 2982 | 2963 | He |
+| [17x18x19_3160_rational](large/17x18x19_3160_rational) | 3160 | 3133 | He |
+| [17x19x19_3354_rational](large/17x19x19_3354_rational) | 3354 | 3323 | He |
+| [17x20x20_3796_rational](large/17x20x20_3796_rational) | 3796 | 3779 | He |
+| [18x18x19_3225_rational](large/18x18x19_3225_rational) | 3225 | 3217 | He |
+| [18x19x19_3424_rational](large/18x19x19_3424_rational) | 3424 | 3416 | He |
+| [18x19x20_3784_rational](large/18x19x20_3784_rational) | 3784 | 3772 | He |
+| [18x20x20_3865_rational](large/18x20x20_3865_rational) | 3865 | 3838 | He |
+| [18x21x21_4327_rational](large/18x21x21_4327_rational) | 4327 | 4274 | He |
+| [19x19x20_3868_rational](large/19x19x20_3868_rational) | 3868 | 3854 | He |
+| [19x20x20_3935_rational](large/19x20x20_3935_rational) | 3935 | 3918 | He |
+| [19x20x21_4154_rational](large/19x20x21_4154_rational) | 4154 | 4141 | He |
+| [19x21x21_4394_rational](large/19x21x21_4394_rational) | 4394 | 4378 | He |
+| [19x21x22_4914_rational](large/19x21x22_4914_rational) | 4914 | 4897 (via ⟨20×21×22⟩) | He |
+| [19x22x22_4994_rational](large/19x22x22_4994_rational) | 4994 | 4905 | He |
+| [20x20x21_4230_rational](large/20x20x21_4230_rational) | 4230 | 4221 | He |
+| [20x21x21_4471_rational](large/20x21x21_4471_rational) | 4471 | 4462 | He |
+| [20x21x22_4987_rational](large/20x21x22_4987_rational) | 4987 | 4897 | He |
+| [20x22x22_5005_rational](large/20x22x22_5005_rational) | 5005 | 4970 | He |
+| [20x23x23_5554_rational](large/20x23x23_5554_rational) | 5554 | 5495 | He |
+| [21x21x22_5009_rational](large/21x21x22_5009_rational) | 5009 | 4991 | He |
+| [21x22x22_5082_rational](large/21x22x22_5082_rational) | 5082 | 5060 | He |
+| [21x22x23_5344_rational](large/21x22x23_5344_rational) | 5344 | 5333 | He |
+| [21x23x23_5628_rational](large/21x23x23_5628_rational) | 5628 | 5608 | He |
+| [21x26x26_7757_rational](large/21x26x26_7757_rational) | 7757 | 7740 | matmulcatalog |
+| [22x22x23_5423_rational](large/22x22x23_5423_rational) | 5423 | 5413 | He |
+| [22x23x23_5710_rational](large/22x23x23_5710_rational) | 5710 | 5700 | He |
+<!-- update-2026-11-28:end -->
+
 
 ## Index
 
@@ -88,7 +156,7 @@ was verified exactly again ([sorted_formats.verify.log](checks/discovery/sorted_
 #### Larger formats: deletions from LITA's squares 17³ to 32³
 
 <!-- large:begin -->
-106 formats with a dimension above 16 and ⟨15×16×16⟩, each below Sedoglavic's table of 2026-11-15 (by 9 to 723 products, 21,144 in total).  Every scheme is one of LITA's square schemes ⟨k×k×k⟩ (here k = 17, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32) with one or more indices deleted, each deletion followed by LITA's 2-reduction.  The square schemes and the reduction are theirs; the choice of deletions and of the products to drop is ours.
+105 formats with a dimension above 16 and ⟨15×16×16⟩, each below Sedoglavic's table of 2026-11-15 (by 9 to 723 products, 21,125 in total).  Every scheme is one of LITA's square schemes ⟨k×k×k⟩ (here k = 17, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32) with one or more indices deleted, each deletion followed by LITA's 2-reduction.  The square schemes and the reduction are theirs; the choice of deletions and of the products to drop is ours.
 
 - **Deletions.** `I5` removes row 5 of A, `J5` the inner index 5 (a column of A with the matching row of B) and `K5` column 5 of B, counted from 0 in the scheme as it stands after the earlier deletions.
 - **Coefficients.** All are rational; "Invertible" lists the primes that occur in denominators.
@@ -100,7 +168,6 @@ was verified exactly again ([sorted_formats.verify.log](checks/discovery/sorted_
 |---|---|---|---|---|---|---|---|---|---|
 | [14x16x17_2278_rational](large/14x16x17_2278_rational) | ⟨14×16×17⟩ | 2278 | 2306 | 28 | ⟨17×17×17:2723⟩ | `I0`, `J0`, `I15`, `I0` | 2, 3, 5, 7 | 2.813045 (2.817490) | 2026-11-21 |
 | [14x17x17_2435_rational](large/14x17x17_2435_rational) | ⟨14×17×17⟩ | 2435 | 2456 | 21 | ⟨17×17×17:2723⟩ | `I0`, `I15`, `I0` | 2, 3, 5, 7 | 2.816586 (2.819687) | 2026-11-20 |
-| [15x15x17_2286_rational](large/15x15x17_2286_rational) | ⟨15×15×17⟩ | 2286 | 2305 | 19 | ⟨17×17×17:2723⟩ | `I0`, `J0`, `I15`, `J0` | 2, 3, 5, 7 | 2.812801 (2.815811) | 2026-11-21 |
 | [15x16x16_2193_rational](large/15x16x16_2193_rational) | ⟨15×16×16⟩ | 2193 | 2202 | 9 | ⟨17×17×17:2723⟩ | `I0`, `J0`, `I15`, `K0` | 2, 3, 5, 7 | 2.796370 (2.797859) | 2026-11-21 |
 | [15x16x17_2334_rational](large/15x16x17_2334_rational) | ⟨15×16×17⟩ | 2334 | 2442 | 108 | ⟨17×17×17:2723⟩ | `I0`, `J0`, `I15` | 2, 3, 5, 7 | 2.798464 (2.814786) | 2026-11-20 |
 | [15x17x17_2490_rational](large/15x17x17_2490_rational) | ⟨15×17×17⟩ | 2490 | 2622 | 132 | ⟨17×17×17:2723⟩ | `I0`, `I15` | 2, 3, 5, 7 | 2.801383 (2.819887) | 2026-11-20 |
@@ -210,11 +277,14 @@ was verified exactly again ([sorted_formats.verify.log](checks/discovery/sorted_
 <!-- products:begin -->
 #### Larger formats: shared-factor products, and deletions from them
 
-910 formats with a dimension above 16, each below Sedoglavic's table of 2026-11-15 and none implied by that table
+189 formats with a dimension above 16, each below Sedoglavic's table of 2026-11-15 and none implied by that table
 together with the other schemes of this repository (by taking a sub-format, splitting a dimension or a Kronecker
-product).  The full table is [products/INDEX.md](products/INDEX.md); the largest gains are below.
+product).  Until 2026-11-28 this list had 910 schemes (683 products, 227 deletions); the 721 others were removed
+then because a rank published before we found them, which we had not compared with, was as low or lower: see
+[the update of 2026-11-28](#update-of-2026-11-28).  The full table is [products/INDEX.md](products/INDEX.md);
+the largest gains are below.
 
-- **Products (683 formats, below the table by 1 to 243 products, 18,974 in total).**  Each is a Kronecker product of
+- **Products (4 formats, below the table by 20 to 131 products, 265 in total).**  Each is a Kronecker product of
   a base scheme with a second format, the block sizes, in which every group of base products that share a factor
   is replaced by one scheme of a larger format (a worked example is in
   [the method section](#the-schemes-of-products-shared-factor-products)).  This is the serendipitous product as Perminov defines and uses it in
@@ -222,18 +292,18 @@ product).  The full table is [products/INDEX.md](products/INDEX.md); the largest
   general form to Sedoglavic; the base schemes come from Perminov's catalog.  The method and the base schemes are
   theirs.  Ours is a screen in which every rank is the rank of a scheme we hold or can build, a builder that
   carries out each plan, and the exact check of the result.
-- **Deletions (227 formats, below the table by 1 to 97, 4,265 in total).**  One index deleted from a product scheme
+- **Deletions (185 formats, below the table by 1 to 97, 3,805 in total).**  One index deleted from a product scheme
   (two for three of them), followed by LITA's 2-reduction, as for the schemes of `large/`.  Part of each gain is
   inherited from the product scheme; "Own" in the table is what the deletion adds beyond what the table and our
   other schemes imply (1 to 67).
-- **Coefficients.**  Products: 390 integer, 157 over ℤ[1/2], 136 with other denominators.  Deletions: 85 integer,
-  68 over ℤ[1/2], 74 with other denominators.  "Invertible" lists the primes that occur in denominators.
+- **Coefficients.**  Products: 3 integer, 1 over ℤ[1/2], 0 with other denominators.  Deletions: 64 integer,
+  58 over ℤ[1/2], 63 with other denominators.  "Invertible" lists the primes that occur in denominators.
 - **Form.**  Compressed JSON in [products/](products), one folder per scheme with its build plan or deletion path
   and its certificate: see [Files](#files).  Each was certified by evaluating every Brent equation in exact integer
   arithmetic ([checks/check_products.log](checks/check_products.log)).
 - **Exponents.**  None is near a record: the lowest is 2.7886 (⟨9×17×18⟩:1576), against 2.7743 for ⟨3×3×6:40⟩.
 
-Largest relative gains among the products.  "Base scheme" is the catalog scheme the product starts from.  "Block
+The products, largest relative gain first.  "Base scheme" is the catalog scheme the product starts from.  "Block
 sizes" ⟨p×q×s⟩ is the second format: every entry of A becomes a p×q block, every entry of B a q×s block and every
 entry of C a p×s block.  Position by position the two multiply to the format: ⟨11×4×3⟩ with blocks ⟨1×3×6⟩ is
 ⟨11×12×18⟩.  Every scheme is stored with its dimensions in that order; the catalog file may hold the base scheme
@@ -241,28 +311,18 @@ with its dimensions in another order (here ⟨3×4×11⟩), and the plan says ho
 
 | Format | Rank | Table | Gain | Base scheme | Block sizes | Invertible | Exponent (table's) |
 |---|---|---|---|---|---|---|---|
-| [⟨11×12×18⟩](products/11x12x18_1400_dyadic) | 1400 | 1476 | 76 (5.1%) | ⟨11×4×3:104⟩ | ⟨1×3×6⟩ | 2 | 2.7959 (2.8163) |
-| [⟨13×20×21⟩](products/13x20x21_3165_integer) | 3165 | 3304 | 139 (4.2%) | ⟨13×4×3:123⟩ | ⟨1×5×7⟩ | none | 2.8099 (2.8249) |
-| [⟨9×9×27⟩](products/9x9x27_1287_dyadic) | 1287 | 1343 | 56 (4.2%) | ⟨3×3×9:63⟩ | ⟨3×3×3⟩ | 2 | 2.7932 (2.8098) |
-| [⟨15×20×32⟩](products/15x20x32_5220_rational) | 5220 | 5440 | 220 (4.0%) | ⟨3×4×8:75⟩ | ⟨5×5×4⟩ | 3 | 2.8007 (2.8142) |
-| [⟨13×15×32⟩](products/13x15x32_3594_integer) | 3594 | 3744 | 150 (4.0%) | ⟨13×3×4:123⟩ | ⟨1×5×8⟩ | none | 2.8106 (2.8246) |
-| [⟨11×20×21⟩](products/11x20x21_2719_rational) | 2719 | 2828 | 109 (3.9%) | ⟨11×4×3:104⟩ | ⟨1×5×7⟩ | 3, 5 | 2.8115 (2.8255) |
-| [⟨12×13×18⟩](products/12x13x18_1662_dyadic) | 1662 | 1725 | 63 (3.7%) | ⟨4×13×3:123⟩ | ⟨3×1×6⟩ | 2 | 2.8019 (2.8159) |
-| [⟨13×15×28⟩](products/13x15x28_3165_integer) | 3165 | 3281 | 116 (3.5%) | ⟨13×3×4:123⟩ | ⟨1×5×7⟩ | none | 2.8099 (2.8224) |
-| [⟨9×11×24⟩](products/9x11x24_1400_dyadic) | 1400 | 1450 | 50 (3.4%) | ⟨3×11×4:104⟩ | ⟨3×1×6⟩ | 2 | 2.7959 (2.8094) |
-| [⟨6×18×27⟩](products/6x18x27_1738_dyadic) | 1738 | 1800 | 62 (3.4%) | ⟨2×6×9:86⟩ | ⟨3×3×3⟩ | 2 | 2.8054 (2.8186) |
-| [⟨9×13×32⟩](products/9x13x32_2229_dyadic) | 2229 | 2303 | 74 (3.2%) | ⟨3×13×4:123⟩ | ⟨3×1×8⟩ | 2 | 2.8109 (2.8228) |
-| [⟨13×18×28⟩](products/13x18x28_3747_dyadic) | 3747 | 3870 | 123 (3.2%) | ⟨13×3×4:123⟩ | ⟨1×6×7⟩ | 2 | 2.8092 (2.8203) |
-| [⟨6×18×28⟩](products/6x18x28_1788_dyadic) | 1788 | 1844 | 56 (3.0%) | ⟨2×6×14:133⟩ | ⟨3×3×2⟩ | 2 | 2.8033 (2.8148) |
-| [⟨13×20×27⟩](products/13x20x27_4035_integer) | 4035 | 4160 | 125 (3.0%) | ⟨13×4×3:123⟩ | ⟨1×5×9⟩ | none | 2.8124 (2.8228) |
-| [⟨11×15×28⟩](products/11x15x28_2719_rational) | 2719 | 2803 | 84 (3.0%) | ⟨11×3×4:104⟩ | ⟨1×5×7⟩ | 3, 5 | 2.8115 (2.8223) |
+| [⟨21×26×30⟩](products/21x26x30_8827_dyadic) | 8827 | 8958 | 131 (1.5%) | ⟨7×13×5:325⟩ | ⟨3×2×6⟩ | 2 | 2.8089 (2.8134) |
+| [⟨14×20×26⟩](products/14x20x26_4229_integer) | 4229 | 4290 | 61 (1.4%) | ⟨7×5×13:325⟩ | ⟨2×4×2⟩ | none | 2.8168 (2.8216) |
+| [⟨10×26×28⟩](products/10x26x28_4237_integer) | 4237 | 4290 | 53 (1.2%) | ⟨5×13×7:325⟩ | ⟨2×2×4⟩ | none | 2.8174 (2.8216) |
+| [⟨10×21×26⟩](products/10x21x26_3266_integer) | 3266 | 3286 | 20 (0.6%) | ⟨5×7×13:325⟩ | ⟨2×3×2⟩ | none | 2.8208 (2.8230) |
 
 Largest own gains among the deletions, relative to the table's rank.  "From" is the product scheme and the
 deleted index, named as for `large/`: in ⟨m×k×n⟩, `I17` removes row 17 of A (and of C), `J17` the inner index 17 (a
 column of A with the matching row of B) and `K17` column 17 of B, counted from 0.  So ⟨12×13×18:1662⟩, `K17` is
 that scheme without the last column of B, a scheme for ⟨12×13×17⟩.  The source is written in the orientation in
-which the deletion leaves the dimensions sorted, so it can be a product scheme of the list turned: ⟨12×11×18:1400⟩
-is the ⟨11×12×18⟩ scheme of the table above.
+which the deletion leaves the dimensions sorted, so it can be a product scheme turned: ⟨12×11×18:1400⟩ is the
+⟨11×12×18⟩ product of the method section.  A deletion's product scheme need not be listed itself (most are
+not, since Perminov's list has their ranks); its folder holds the plan that builds it.
 
 | Format | Rank | Table | Gain | Own | From | Invertible | Exponent (table's) |
 |---|---|---|---|---|---|---|---|
@@ -588,6 +648,9 @@ Example 2: the catalog's ⟨3×3×9:63⟩ has 27 pairs of products that share a 
 each pair is replaced by a scheme of ⟨3×3×6⟩ of rank 40 and each of the other 9 products by ⟨3×3×3:23⟩:
 27 · 40 + 9 · 23 = 1287 for ⟨9×9×27⟩, where the table has 1343 and the plain product has 63 · 23 = 1449.
 
+Both ranks, 1400 and 1287, were already in Perminov's list of serendipitous-product ranks for formats up to 32 (see
+[the update of 2026-11-28](#update-of-2026-11-28)), with the same constructions, so neither scheme is kept here.
+
 **What we did.**  Perminov's paper reports ranks; many of them need a scheme for every format that appears in a
 replacement, and those in turn may be sub-formats, direct sums or products of other schemes.
 
@@ -598,20 +661,21 @@ replacement, and those in turn may be sub-formats, direct sums or products of ot
 3. *An exact check* of every result, as for `large/`, and a second check by other code (random matrices modulo four
    primes).
 
-864 schemes were built this way; 683 are listed.  126 of the listed ones use the rank-40 scheme of ⟨3×3×6⟩ as a
-replacing block, which the catalog's JSON files do not have (they have rank 42).  It is Smirnov's scheme in the
+864 schemes were built this way; 683 were listed until 2026-11-28, 4 now (the others matched or trailed a rank
+published before we found them).  The rank-40 scheme of ⟨3×3×6⟩ is a replacing block in 1 of the listed ones;
+the catalog's JSON files do not have it (they have rank 42).  It is Smirnov's scheme in the
 accurate form of Dumas, Pernet and Sedoglavic, PLinOpt's `data/3x3x6_40_DPS-accurate`, here as
 [products/base/3x3x6_m40_DPS-accurate.json](products/base/3x3x6_m40_DPS-accurate.json).
 
 **Blocks with two dimensions.**  Products that share factors in two slots form a grid, an image of ⟨1×q×r⟩ (Section
-2.6.4 of Perminov's paper).  38 of the listed schemes use one.  6 use a variant in which the factors of four
+2.6.4 of Perminov's paper).  4 of the listed schemes use one.  4 use a variant in which the factors of four
 products lie in a plane in each of two slots without being proportional; their sum is still an image of ⟨1×2×2⟩.
 Where we built the same format with and without them, either gained 1 to 12 products.
 
 **Deletions.**  The product schemes do not 2-reduce as they stand (we tried the 40 of lowest rank).  After deleting
 one index they do.  We searched every product scheme of rank up to 4000, deleting the first and the last index of
 each slot: 628 results below the table, all certified, of which the best per format that is not implied by other
-schemes is listed (227, with the five from ⟨9×18×18:1600⟩ below).  Product schemes above rank 4000 were not searched.
+schemes is listed (227 until 2026-11-28, 185 now, with the five from ⟨9×18×18:1600⟩ below).  Product schemes above rank 4000 were not searched.
 
 **Exponent.**  We also tried ⟨3×3×6:40⟩ for a better exponent.  No rank-40 scheme we hold has two products sharing a
 factor, the ⟨9×18×18:1600⟩ products do not 2-reduce, and every deletion moves the exponent away from 2.7743.  The
@@ -625,9 +689,9 @@ compressed output of one command run in its folder, and `certificate.log` is wha
 ```sh
 cargo build --release --manifest-path tools/kronexact/Cargo.toml
 KX=$PWD/tools/kronexact/target/release/kronexact
-cd products/9x9x27_1287_dyadic                  # a product
+cd products/10x21x26_3266_integer                  # a product
 $KX build plan.json out.json --catalog /path/to/FastMatrixMultiplication
-gunzip -c 9x9x27_m1287.json.gz | cmp - out.json
+gunzip -c 10x21x26_m3266.json.gz | cmp - out.json
 cd ../9x17x17_1542_dyadic                # a deletion: builds the product scheme, then replays the path
 $KX replay source_plan.json path_1.json out.json --catalog /path/to/FastMatrixMultiplication
 gunzip -c 9x17x17_m1542.json.gz | cmp - out.json
@@ -797,7 +861,7 @@ here.
   paper attributes the serendipitous product.  We have not found a copy of the report and rely on that paper's
   account of it.
 - Smirnov's ⟨3×3×6:40⟩, in Dumas, Pernet and Sedoglavic's accurate form (PLinOpt's `data/3x3x6_40_DPS-accurate`),
-  the replacing block in 126 of the listed product schemes.
+  the replacing block in 1 of the listed product schemes.
 - Heule, Kauers and Seidl's database of rank-23 3×3 schemes; Yinqi Sun's chain covering; Karstadt and Schwartz's
   alternative-basis model; Nielsen's 52; Stapleton and Perminov's 51.
 - Dumas, Pernet and Sedoglavic for the rational rank-48 class, made from AlphaEvolve's complex scheme, and Li, Wang
