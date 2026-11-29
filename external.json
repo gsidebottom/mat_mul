@@ -1,0 +1,442 @@
+{
+ "10x19x20_m2314_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/10x19x20_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "10x19x21_m2406_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/10x19x21_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "12x12x24_m1920_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/12x12x24_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "12x17x18_m2106_dyadic.json": {
+  "fetch": "https://raw.githubusercontent.com/heht24-cyber/fmm-oblique-records/8822c8e/schemes_large/12x17x18_m2106_dyadic.json.gz",
+  "convert": "tools/he2json.py none:c"
+ },
+ "12x18x21_m2520_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/12x18x21_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "12x19x21_m2772_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/12x19x21_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "15x16x17_m2310_Q.json": {
+  "fetch": "https://raw.githubusercontent.com/heht24-cyber/fmm-oblique-records/8822c8e/schemes_large/15x16x17_m2310_Q.json.gz",
+  "convert": "tools/he2json.py none:c"
+ },
+ "15x17x17_m2463_Q.json": {
+  "fetch": "https://raw.githubusercontent.com/heht24-cyber/fmm-oblique-records/8822c8e/schemes_large/15x17x17_m2463_Q.json.gz",
+  "convert": "tools/he2json.py none:c"
+ },
+ "16x16x17_m2385_Q.json": {
+  "fetch": "https://raw.githubusercontent.com/heht24-cyber/fmm-oblique-records/8822c8e/schemes_large/16x16x17_m2385_Q.json.gz",
+  "convert": "tools/he2json.py none:c"
+ },
+ "16x17x17_m2546_Q.json": {
+  "fetch": "https://raw.githubusercontent.com/heht24-cyber/fmm-oblique-records/8822c8e/schemes_large/16x17x17_m2546_Q.json.gz",
+  "convert": "tools/he2json.py none:c"
+ },
+ "20x20x21_m4221_Q.json": {
+  "fetch": "https://raw.githubusercontent.com/heht24-cyber/fmm-oblique-records/8822c8e/schemes_large/20x20x21_m4221_Q.json.gz",
+  "convert": "tools/he2json.py none:c"
+ },
+ "20x23x23_m5495_Q.json": {
+  "fetch": "https://raw.githubusercontent.com/heht24-cyber/fmm-oblique-records/8822c8e/schemes_large/20x23x23_m5495_Q.json.gz",
+  "convert": "tools/he2json.py none:c"
+ },
+ "22x22x23_m5413_Q.json": {
+  "fetch": "https://raw.githubusercontent.com/heht24-cyber/fmm-oblique-records/8822c8e/schemes_large/22x22x23_m5413_Q.json.gz",
+  "convert": "tools/he2json.py none:c"
+ },
+ "22x23x23_m5700_Q.json": {
+  "fetch": "https://raw.githubusercontent.com/heht24-cyber/fmm-oblique-records/8822c8e/schemes_large/22x23x23_m5700_Q.json.gz",
+  "convert": "tools/he2json.py none:c"
+ },
+ "2x18x21_m585_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x18x21_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x19x20_m580_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x19x20_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x19x21_m609_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x19x21_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x19x22_m638_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x19x22_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x19x23_m672_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x19x23_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x20x22_m671_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x20x22_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 7"
+ },
+ "2x21x22_m704_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x21x22_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x21x23_m736_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x21x23_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x21x25_m806_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x21x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x22x24_m804_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x22x24_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 7"
+ },
+ "2x23x24_m840_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x23x24_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x23x25_m875_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x23x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x24x24_m876_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x24x24_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x24x25_m913_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x24x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x24x26_m949_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x24x26_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 7"
+ },
+ "2x25x26_m988_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x25x26_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x25x27_m1026_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x25x27_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x26x26_m1027_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x26x26_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x26x27_m1067_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x26x27_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x27x28_m1148_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x27x28_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x27x29_m1189_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x27x29_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x28x28_m1190_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x28x28_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x28x29_m1233_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x28x29_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x28x30_m1288_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x28x30_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "2x29x30_m1334_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x29x30_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "2x4x29_m185_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x4x29_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x5x18_m141_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x5x18_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x5x21_m165_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x5x21_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x6x23_m215_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x6x23_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "2x9x17_m238_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/2x9x17_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "3x25x28_m1520_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/3x25x28_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x16x19_m802_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x16x19_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x18x20_m939_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x18x20_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x19x20_m1000_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x19x20_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x19x22_m1105_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x19x22_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x19x23_m1147_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x19x23_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x20x20_m1024_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x20x20_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x21x22_m1212_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x21x22_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x21x23_m1257_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x21x23_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x21x24_m1294_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x21x24_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x21x25_m1363_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x21x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x22x24_m1357_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x22x24_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x22x25_m1440_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x22x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x22x26_m1497_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x22x26_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x24x25_m1503_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x24x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x24x26_m1599_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x24x26_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x24x27_m1656_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x24x27_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x25x26_m1663_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x25x26_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x25x27_m1728_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x25x27_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x25x28_m1756_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x25x28_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x25x29_m1838_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x25x29_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x25x30_m1879_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x25x30_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x25x31_m1979_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x25x31_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x25x32_m2006_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x25x32_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x26x28_m1868_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x26x28_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x26x29_m1941_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x26x29_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "4x27x28_m1926_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/4x27x28_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "5x23x26_m1964_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/5x23x26_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "5x7x21_m525_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/5x7x21_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "6x12x30_m1280_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x12x30_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "6x15x23_m1280_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x15x23_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "6x19x21_m1512_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x19x21_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "6x19x23_m1658_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x19x23_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "6x20x23_m1700_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x20x23_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "6x21x26_m1997_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x21x26_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --no-merge --seed 1"
+ },
+ "6x22x22_m1830_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x22x22_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "6x23x25_m2126_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x23x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "6x24x24_m2040_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x24x24_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "6x24x25_m2168_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x24x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "6x24x30_m2520_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x24x30_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "6x24x31_m2664_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x24x31_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "6x25x25_m2309_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x25x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "6x25x26_m2402_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x25x26_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "6x25x27_m2482_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x25x27_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "6x25x30_m2700_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/6x25x30_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "8x19x22_m2057_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/8x19x22_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "8x20x23_m2228_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/8x20x23_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "8x22x23_m2468_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/8x22x23_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "8x22x25_m2686_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/8x22x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "8x23x24_m2642_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/8x23x24_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "8x23x25_m2779_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/8x23x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "8x23x29_m3191_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/8x23x29_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "8x23x30_m3267_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/8x23x30_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "8x23x31_m3395_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/8x23x31_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "8x24x25_m2855_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/8x24x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "8x24x31_m3492_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/8x24x31_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "8x25x25_m2984_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/8x25x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "9x18x23_m2133_dyadic.json": {
+  "fetch": "https://raw.githubusercontent.com/heht24-cyber/fmm-oblique-records/8822c8e/schemes_large/9x18x23_m2133_dyadic.json.gz",
+  "convert": "tools/he2json.py none:c"
+ },
+ "9x19x20_m2028_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/9x19x20_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "9x19x22_m2237_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/9x19x22_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "9x19x25_m2542_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/9x19x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "9x20x20_m2132_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/9x20x20_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "9x20x22_m2352_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/9x20x22_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "9x21x24_m2520_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/9x21x24_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "9x21x25_m2709_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/9x21x25_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ },
+ "9x21x26_m2814_sedoglavic.json": {
+  "fetch": "https://fmm.univ-lille.fr/9x21x26_tensor.mpl.bz2",
+  "convert": "tools/mpl2json.py --seed 1"
+ }
+}

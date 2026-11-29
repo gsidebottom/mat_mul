@@ -5,9 +5,11 @@ or for the number of additions, and a few near records.  Every scheme in `scheme
 [PLinOpt](https://github.com/jgdumas/plinopt), with a straight-line program for each of its three linear maps, and has
 been checked exactly.  Three of them come with Lean 4 proofs that they compute the matrix product.  The rank records
 for formats with a dimension above 16 are in `large/` (deletions from LITA's squares) and `products/` (shared-factor
-products and deletions from them), as compressed JSON with an exact certificate each.
+products and deletions from them), and the records of 2026-11-29 in `oblique/` and `constructions/`, as compressed JSON
+with an exact certificate each; the largest of these and every construction are rebuilt on demand by the `rebuild.sh`
+in their folder instead of being stored.
 
-Status as of 2026-11-21, with [an update of 2026-11-28](#update-of-2026-11-28) below.  "Previous best" is what we knew of when the scheme was found; the rank comparisons use
+Status as of 2026-11-21, with [an update of 2026-11-28](#update-of-2026-11-28) and [one of 2026-11-29](#update-of-2026-11-29-462-rank-records) below.  "Previous best" is what we knew of when the scheme was found; the rank comparisons use
 Alexandre Sedoglavic's table at [fmm.univ-lille.fr](https://fmm.univ-lille.fr/) (its `fmm_sota.json` of 2026-11-09)
 and Andrew Perminov's catalog
 [FastMatrixMultiplication](https://github.com/dronperminov/FastMatrixMultiplication) (commit 6f8ef61 of 2026-11-09
@@ -84,6 +86,40 @@ Compared on 2026-11-28 with Sedoglavic's table at fmm_digest 6d68730 (2026-11-24
 | [22x22x23_5423_rational](large/22x22x23_5423_rational) | 5423 | 5413 | He |
 | [22x23x23_5710_rational](large/22x23x23_5710_rational) | 5710 | 5700 | He |
 <!-- update-2026-11-28:end -->
+
+<!-- update-2026-11-29:begin -->
+### Update of 2026-11-29: 462 rank records
+
+**New: 462 rank records for formats with a dimension above 16 (and a few smaller ones), 16,287 products below the best ranks known to us in all.**  Each is certified by an exact check of every Brent equation (`certificate.log` in its folder).
+
+- [`oblique/`](oblique/INDEX.md): 180 schemes (7,281 products below) found with oblique deletions, the move of Haotian He ([heht24-cyber/fmm-oblique-records](https://github.com/heht24-cyber/fmm-oblique-records)): an index is deleted along a general direction instead of a coordinate, then LITA's 2-reduction follows.  We added the move to our search and ran it on LITA's squares (79 records), on one square of Perminov's catalog (1) and on Kronecker products of small schemes from the catalog and PLinOpt (100).
+- [`constructions/`](constructions/INDEX.md): 282 schemes (9,006 products below) built from certified schemes by direct sums, sub-formats and orientations; 145 of them use a scheme of Alexandre Sedoglavic's table and 16 one of He's, together with ours.
+
+"Previous" is the lowest rank, as read on 2026-11-29, in Sedoglavic's table ([fmm_digest](https://github.com/sedoglavic/fmm_digest) 2d4e897), matmulcatalog's catalog and the repositories it tracks (b6f31a8), He's records (8822c8e), Perminov's list for formats 17 to 32 and the earlier schemes of this repository, and also every rank those imply by splits ⟨m₁+m₂×k×n⟩, Kronecker products and sub-formats, applied until nothing changes.  A rank that only such a construction reaches counts as known, so every record here is below it.  Faster schemes may exist that none of these sources lists.
+
+168 scheme files of `oblique/` are stored (232 MB, at most 10 MB each).  The other 294 schemes, every one of `constructions/` and 12 large ones of `oblique/`, are not stored but rebuilt on demand: each such folder has a `rebuild.sh`, which runs `tools/rebuild.py`.  It fetches the inputs the folder needs into `cache/` (files of Perminov's catalog and LITA's squares at fixed commits, the schemes of Sedoglavic and He named in `external.json`, converted by `tools/mpl2json.py` and `tools/he2json.py`), rebuilds a leaf from `oblique/` first when its file is not stored, runs `kronexact build` (or `replay`), certifies the result exactly and checks that its factors are byte for byte those of the scheme certified on 2026-11-29 (SHA-256 in each `index.json`).  A construction takes seconds to build and up to a few minutes to certify; a replay from one of LITA's largest squares takes tens of minutes.  `tools/rebuild.py --all constructions` rebuilds them all.  The Sedoglavic and He schemes state no licence, so they are fetched from their sources rather than stored here.
+
+Largest gains:
+
+| Scheme | Rank | Previous | Gain | How |
+|---|---|---|---|---|
+| [28x32x32_13722_rational](oblique/28x32x32_13722_rational) | 13722 | 13994 | 272 | oblique deletions from LITA ⟨32×32×32:14196⟩ |
+| [26x30x30_11443_rational](oblique/26x30x30_11443_rational) | 11443 | 11699 | 256 | oblique deletions from LITA ⟨30×30×30:11889⟩ |
+| [27x31x31_12508_rational](oblique/27x31x31_12508_rational) | 12508 | 12710 | 202 | oblique deletions from LITA ⟨31×31×31:13433⟩ |
+| [25x29x29_10367_rational](oblique/25x29x29_10367_rational) | 10367 | 10555 | 188 | oblique deletions from LITA ⟨29×29×29:11203⟩ |
+| [26x31x31_12505_rational](constructions/26x31x31_12505_rational) | 12505 | 12692 | 187 | construction from 27×31×31:12508 ours |
+| [24x28x28_9429_rational](oblique/24x28x28_9429_rational) | 9429 | 9611 | 182 | oblique deletions from LITA ⟨28×28×28:9846⟩ |
+| [23x27x27_8484_rational](oblique/23x27x27_8484_rational) | 8484 | 8655 | 171 | oblique deletions from LITA ⟨27×27×27:9233⟩ |
+| [22x26x26_7662_rational](oblique/22x26x26_7662_rational) | 7662 | 7819 | 157 | oblique deletions from LITA ⟨26×26×26:8051⟩ |
+| [27x32x32_13722_rational](constructions/27x32x32_13722_rational) | 13722 | 13878 | 156 | construction from 28×32×32:13722 ours |
+| [29x32x32_13845_rational](oblique/29x32x32_13845_rational) | 13845 | 13994 | 149 | oblique deletions from LITA ⟨32×32×32:14196⟩ |
+| [27x30x31_12141_rational](constructions/27x30x31_12141_rational) | 12141 | 12289 | 148 | construction from 28×30×31:12142 ours |
+| [28x30x31_12142_rational](oblique/28x30x31_12142_rational) | 12142 | 12289 | 147 | oblique deletions from LITA ⟨31×31×31:13433⟩ |
+
+78 earlier folders of this repository now have a lower rank in the new folders (same format): [6x20x29_2116_dyadic](products/6x20x29_2116_dyadic) → [2102](oblique/6x20x29_2102_dyadic), [6x29x32_3334_dyadic](products/6x29x32_3334_dyadic) → [3318](oblique/6x29x32_3318_rational), [8x21x23_2342_integer](products/8x21x23_2342_integer) → [2335](oblique/8x21x23_2335_dyadic), [9x16x23_1981_dyadic](products/9x16x23_1981_dyadic) → [1972](oblique/9x16x23_1972_rational), [9x20x29_3042_rational](products/9x20x29_3042_rational) → [3041](oblique/9x20x29_3041_rational), [9x23x32_3863_dyadic](products/9x23x32_3863_dyadic) → [3841](constructions/9x23x32_3841_dyadic), [13x14x15_1645_rational](schemes/13x14x15_1645_rational) → [1643](oblique/13x14x15_1643_rational), [15x19x19_3229_rational](large/15x19x19_3229_rational) → [3175](oblique/15x19x19_3175_rational), [16x18x19_3102_rational](large/16x18x19_3102_rational) → [3068](oblique/16x18x19_3068_rational), [17x17x18_2923_rational](large/17x17x18_2923_rational) → [2887](oblique/17x17x18_2887_rational), [17x17x19_3106_rational](large/17x17x19_3106_rational) → [3064](oblique/17x17x19_3064_rational), [17x20x20_3796_rational](large/17x20x20_3796_rational) → [3771](oblique/17x20x20_3771_rational), [17x20x21_3997_rational](large/17x20x21_3997_rational) → [3973](oblique/17x20x21_3973_rational), [17x21x21_4258_rational](large/17x21x21_4258_rational) → [4197](oblique/17x21x21_4197_rational), [18x20x21_4073_rational](large/18x20x21_4073_rational) → [4056](oblique/18x20x21_4056_rational), [19x19x20_3868_rational](large/19x19x20_3868_rational) → [3833](oblique/19x19x20_3833_rational), [19x19x21_4092_rational](large/19x19x21_4092_rational) → [4051](oblique/19x19x21_4051_rational), [19x20x21_4154_rational](large/19x20x21_4154_rational) → [4128](oblique/19x20x21_4128_rational), [19x21x21_4394_rational](large/19x21x21_4394_rational) → [4370](oblique/19x21x21_4370_rational), [19x21x22_4914_rational](large/19x21x22_4914_rational) → [4737](constructions/19x21x22_4737_rational), [19x22x22_4994_rational](large/19x22x22_4994_rational) → [4894](oblique/19x22x22_4894_rational), [19x22x23_5173_rational](large/19x22x23_5173_rational) → [5141](oblique/19x22x23_5141_rational), [19x23x23_5480_rational](large/19x23x23_5480_rational) → [5409](oblique/19x23x23_5409_rational), [20x22x23_5255_rational](large/20x22x23_5255_rational) → [5235](oblique/20x22x23_5235_rational), [21x21x23_5277_rational](large/21x21x23_5277_rational) → [5231](oblique/21x21x23_5231_rational), [21x22x22_5082_rational](large/21x22x22_5082_rational) → [5057](oblique/21x22x22_5057_rational), [21x22x23_5344_rational](large/21x22x23_5344_rational) → [5316](oblique/21x22x23_5316_rational), [21x23x23_5628_rational](large/21x23x23_5628_rational) → [5600](oblique/21x23x23_5600_rational), [21x23x24_6224_rational](large/21x23x24_6224_rational) → [6052](constructions/21x23x24_6052_rational), [21x24x24_6331_rational](large/21x24x24_6331_rational) → [6223](oblique/21x24x24_6223_rational), [21x25x25_6911_rational](large/21x25x25_6911_rational) → [6831](oblique/21x25x25_6831_rational), [21x26x26_7757_rational](large/21x26x26_7757_rational) → [7659](constructions/21x26x26_7659_rational), [22x24x24_6352_rational](large/22x24x24_6352_rational) → [6304](oblique/22x24x24_6304_rational), [22x24x25_6650_rational](large/22x24x25_6650_rational) → [6615](oblique/22x24x25_6615_rational), [22x25x25_6997_rational](large/22x25x25_6997_rational) → [6935](oblique/22x25x25_6935_rational), [22x26x26_7819_rational](large/22x26x26_7819_rational) → [7662](oblique/22x26x26_7662_rational), [23x23x24_6344_rational](large/23x23x24_6344_rational) → [6325](oblique/23x23x24_6325_rational), [23x23x25_6662_rational](large/23x23x25_6662_rational) → [6605](oblique/23x23x25_6605_rational), [23x24x24_6424_rational](large/23x24x24_6424_rational) → [6396](oblique/23x24x24_6396_rational), [23x24x25_6734_rational](large/23x24x25_6734_rational) → [6698](oblique/23x24x25_6698_rational), [23x25x25_7078_rational](large/23x25x25_7078_rational) → [7036](oblique/23x25x25_7036_rational), [23x25x26_7757_rational](large/23x25x26_7757_rational) → [7573](constructions/23x25x26_7573_rational), [23x26x26_7876_rational](large/23x26x26_7876_rational) → [7766](oblique/23x26x26_7766_rational), [24x24x25_6820_rational](large/24x24x25_6820_rational) → [6809](oblique/24x24x25_6809_rational), [24x25x25_7157_rational](large/24x25x25_7157_rational) → [7146](oblique/24x25x25_7146_rational), [24x25x26_7870_rational](large/24x25x26_7870_rational) → [7722](constructions/24x25x26_7722_rational), [24x26x26_7943_rational](large/24x26x26_7943_rational) → [7852](oblique/24x26x26_7852_rational), [24x27x27_8655_rational](large/24x27x27_8655_rational) → [8598](oblique/24x27x27_8598_rational), [25x25x26_7943_rational](large/25x25x26_7943_rational) → [7874](oblique/25x25x26_7874_rational), [25x26x26_7997_rational](large/25x26x26_7997_rational) → [7951](oblique/25x26x26_7951_rational), [25x26x27_8345_rational](large/25x26x27_8345_rational) → [8307](oblique/25x26x27_8307_rational), [25x27x27_8743_rational](large/25x27x27_8743_rational) → [8708](oblique/25x27x27_8708_rational), [25x28x28_9658_rational](large/25x28x28_9658_rational) → [9541](oblique/25x28x28_9541_rational), [26x26x27_8437_rational](large/26x26x27_8437_rational) → [8426](oblique/26x26x27_8426_rational), [26x27x27_8828_rational](large/26x27x27_8828_rational) → [8817](oblique/26x27x27_8817_rational), [26x27x28_9652_rational](large/26x27x28_9652_rational) → [9493](constructions/26x27x28_9493_rational), [26x28x28_9730_rational](large/26x28x28_9730_rational) → [9632](oblique/26x28x28_9632_rational), [26x29x29_10555_rational](large/26x29x29_10555_rational) → [10488](oblique/26x29x29_10488_rational), [27x27x28_9730_rational](large/27x27x28_9730_rational) → [9655](oblique/27x27x28_9655_rational), [27x28x28_9788_rational](large/27x28x28_9788_rational) → [9738](oblique/27x28x28_9738_rational), [27x28x29_10191_rational](large/27x28x29_10191_rational) → [10164](oblique/27x28x29_10164_rational), [27x29x29_10648_rational](large/27x29x29_10648_rational) → [10605](oblique/27x29x29_10605_rational), [27x30x30_11699_rational](large/27x30x30_11699_rational) → [11559](oblique/27x30x30_11559_rational), [28x28x29_10290_rational](large/28x28x29_10290_rational) → [10279](oblique/28x28x29_10279_rational), [28x29x29_10739_rational](large/28x29x29_10739_rational) → [10727](oblique/28x29x29_10727_rational), [28x29x30_11682_rational](large/28x29x30_11682_rational) → [11512](constructions/28x29x30_11512_rational), [28x30x30_11765_rational](large/28x30x30_11765_rational) → [11659](oblique/28x30x30_11659_rational), [28x31x31_12710_rational](large/28x31x31_12710_rational) → [12637](oblique/28x31x31_12637_rational), [29x29x30_11765_rational](large/29x29x30_11765_rational) → [11684](oblique/29x29x30_11684_rational), [29x30x30_11827_rational](large/29x30x30_11827_rational) → [11773](oblique/29x30x30_11773_rational), [29x30x31_12289_rational](large/29x30x31_12289_rational) → [12263](oblique/29x30x31_12263_rational), [29x31x31_12809_rational](large/29x31x31_12809_rational) → [12762](oblique/29x31x31_12762_rational), [29x32x32_13994_rational](large/29x32x32_13994_rational) → [13845](oblique/29x32x32_13845_rational), [30x30x31_12395_rational](large/30x30x31_12395_rational) → [12383](oblique/30x30x31_12383_rational), [30x31x31_12906_rational](large/30x31x31_12906_rational) → [12893](oblique/30x31x31_12893_rational), [30x32x32_14064_rational](large/30x32x32_14064_rational) → [13951](oblique/30x32x32_13951_rational), [31x31x32_14064_rational](large/31x31x32_14064_rational) → [13977](oblique/31x31x32_13977_rational), [31x32x32_14130_rational](large/31x32x32_14130_rational) → [14072](oblique/31x32x32_14072_rational).  They stay, as the record each was when found; where the earlier scheme needs fewer inverses (its folder name says integer or dyadic and the new one's does not), it is still the lowest rank over that ring.
+
+Credit: the oblique move is Haotian He's; the square schemes and the 2-reduction are LITA's (Khoruzhii, Serafin, Gelss, Pokutta); the small schemes of the products come from Andrew Perminov's catalog and PLinOpt; the constructions use schemes of Sedoglavic's and He's collections as parts.  The search, the choice of deletions and the constructions are ours.
+<!-- update-2026-11-29:end -->
 
 
 ## Index
@@ -341,6 +377,22 @@ Five of the deletions start from the plain Kronecker product of ⟨3×3×6:40⟩
 ⟨9×18×18⟩ of rank 40 · 40 = 1600, which ties the table: ⟨9×17×18⟩ 1576 (table 1591), ⟨8×18×18⟩ 1560 (table 1575), ⟨9×17×17⟩ 1542 (table 1574), ⟨9×16×18⟩ 1537 (table 1560), ⟨7×18×18⟩ 1424 (table 1425).
 <!-- products:end -->
 
+#### Larger formats: oblique deletions and constructions (2026-11-29)
+
+462 records found on 2026-11-29, in two folders with a full table each; see [the update of
+2026-11-29](#update-of-2026-11-29-462-rank-records) for what "previous" means and the largest gains.
+
+| Folder | Records | Below the previous best | Integer / ℤ[1/2] / other rational | Formats | Scheme files |
+|---|---|---|---|---|---|
+| [oblique/](oblique/INDEX.md) | 180 | 1 to 272 products, 7,281 in all | 8 / 48 / 124 | dimensions 3 to 32; all but ⟨13×14×15⟩ have one above 16 | 168 stored; 12 rebuilt by `rebuild.sh` |
+| [constructions/](constructions/INDEX.md) | 282 | 1 to 187 products, 9,006 in all | 0 / 32 / 250 | dimensions 3 to 32, each with one above 16 | all rebuilt by `rebuild.sh` |
+
+`oblique/` holds deletions along general directions (Haotian He's move) from LITA's squares, from one square of
+Perminov's catalog and from Kronecker products of small schemes, each followed by LITA's 2-reduction.
+`constructions/` holds direct sums, sub-formats and orientations of certified schemes: ours, Perminov's catalog's,
+and Sedoglavic's and He's.  The schemes are compared with the sources as read on 2026-11-29, not with the table of
+2026-11-15 that the tables above use.
+
 #### Superseded by the schemes above
 
 | Scheme | Format | Rank | Superseded by | Valid over | Found |
@@ -441,6 +493,36 @@ these schemes would be tens of megabytes each, so they are not included.
 `products/base/` holds the one base scheme that is in neither place.
 [products/index.json](products/index.json) and [products/INDEX.md](products/INDEX.md) are the full table.
 
+`oblique/` has one folder per scheme, named like those of `large/`:
+
+- `path_1.json`: the oblique deletions and their reductions.  A deletion token `SLOT@VEC` (or `SLOT@VEC~VEC`) deletes
+  along the direction VEC (`index:value|…`) instead of a single index.  `"source"` names the scheme the path starts
+  from: `source_plan.json` in the same folder (a Kronecker product), a LITA square as `tools/lita_npz2json.py` names
+  it, or `catalog:PATH`, a file of Perminov's catalog at commit f70078c.
+- `source_plan.json`, for a product source: its build plan, in the form of `products/`.
+- `certificate.log`: the output of the replay, which ends with the exact check.
+- `SHAPE_mRANK_Q.json.gz`: the scheme, as found (`n` may be a permutation of the sorted format, as in `large/`),
+  when it is at most 10 MB compressed; otherwise `rebuild.sh` (below).
+
+`oblique/base/` holds the two PLinOpt schemes that product plans use and that are nowhere else here.
+
+`constructions/` has one folder per scheme, named the same way:
+
+- `plan.json`: the build plan (`sum`, `sub`, `orient`, `prod` and `trivial` nodes down to files), with file nodes as
+  in `products/`.  A file of `external/` (a scheme of Sedoglavic's or He's, not stored here) also carries `"fetch"`,
+  its URL, and `"convert"`, the converter in `tools/` that turns it into the catalog layout.  A file of `oblique/`
+  also carries `"replay"`, the path that rebuilds it when its file is not stored.
+- `certificate.log`: the output of the build, which ends with the exact check.
+- `rebuild.sh`.
+
+`rebuild.sh`, in every folder of `constructions/` and in the 12 folders of `oblique/` without a scheme file, runs
+`tools/rebuild.py` on its folder.  That fetches the inputs into `cache/`, from fixed commits and the URLs of
+[external.json](external.json).  It rebuilds any file-less leaf first, runs kronexact and writes the scheme to
+`SHAPE_mRANK_Q.json` in the folder with the log in `rebuild.log`; `cache/`, `external/`, the rebuilt schemes and the
+logs are not tracked.  It then requires the factors to be byte for byte those of the scheme certified on 2026-11-29:
+`sha256_factors` in the section's `index.json` is the SHA-256 of a scheme file from `"u":[` to its end.
+`index.json` and `INDEX.md` in each folder are the full table.
+
 ## Checking
 
 ```sh
@@ -454,7 +536,19 @@ cargo build --release --manifest-path tools/kronexact/Cargo.toml
 EXACT=1 tools/check_large.sh                    # large/: also every Brent equation, in exact integers
 tools/check_large.sh products                   # products/: random matrices modulo four primes
 EXACT=1 tools/check_large.sh products           # products/: also every Brent equation, in exact integers
+EXACT=1 tools/check_large.sh -j 10 oblique      # oblique/, ten files at a time
+constructions/6x8x27_854_dyadic/rebuild.sh      # fetch the inputs, build, certify, compare with the certified scheme
+python3 tools/rebuild.py --all constructions    # every scheme of constructions/ (likewise oblique/ for its large ones)
+python3 tools/fetch_external.py                 # only the Sedoglavic and He schemes that constructions/ plans use
+tools/kronexact/target/release/kronexact replay SOURCE oblique/X/path_1.json OUT.json --catalog CATALOG_ROOT
+tools/kronexact/target/release/kronexact build constructions/X/plan.json OUT.json --catalog CATALOG_ROOT
 ```
+
+[checks/check_oblique.log](checks/check_oblique.log) is the exact check of every scheme file stored in `oblique/`, and
+[checks/check_constructions.log](checks/check_constructions.log) the same check of the 272 construction schemes of at
+most 10 MB, run on 2026-11-29 before those files were replaced by `rebuild.sh` (update of 2026-11-29).  For
+`replay`, SOURCE is what `path_1.json` names: `source_plan.json` in the same folder (kronexact builds it first), a
+LITA square written by `tools/lita_npz2json.py`, or `catalog:PATH`, a file of Perminov's catalog at f70078c.
 
 `check_scheme.py` checks the 3×3 and 4×4 schemes against the Brent equations, exactly: every coefficient of the
 trilinear form (729 or 4,096 of them) must be right, modulo 2 for the F₂ schemes.  The rectangular schemes are too big
@@ -849,14 +943,20 @@ here.
 ## Credits
 
 - Khoruzhii, Serafin, Gelß and Pokutta ([LITA](https://github.com/khoruzhii/lita)): the square schemes behind twelve
-  of the rectangular ones and every scheme of `large/`, and 2-reducibility, the reduction all of them use.
+  of the rectangular ones, every scheme of `large/` and 79 of `oblique/`, and 2-reducibility, the reduction all of
+  them use.
+- Haotian He ([heht24-cyber/fmm-oblique-records](https://github.com/heht24-cyber/fmm-oblique-records)): the oblique
+  deletion, deleting along a general direction instead of a single index, which every scheme of `oblique/` is found
+  with; and 10 of his schemes, parts of 16 schemes of `constructions/`.
 - Andrew Perminov's [catalog](https://github.com/dronperminov/FastMatrixMultiplication), where we found LITA's and
   MerlijnW70's schemes and the nine schemes that nine of the records of 2026-11-20 start from; the base schemes
-  of all but five of the schemes of `products/`; his paper [arXiv:2606.02480](https://arxiv.org/abs/2606.02480), whose
+  of all but five of the schemes of `products/`, most of the small factors of the Kronecker products behind 100 schemes
+  of `oblique/` (the others are Smirnov's ⟨3×3×6:40⟩ below and PLinOpt's `4x4x4_48_201` and `3x4x7_63_rational`), and parts of 68 schemes of `constructions/`; his paper [arXiv:2606.02480](https://arxiv.org/abs/2606.02480), whose
   shared-factor product those schemes are built with; and his 58-addition scheme cn122, the start of the 55.
 - Alexandre Sedoglavic's table at [fmm.univ-lille.fr](https://fmm.univ-lille.fr/) and
   [sedoglavic/fmm_digest](https://github.com/sedoglavic/fmm_digest), and the general form of the serendipitous
-  product, which Perminov's paper attributes to him.
+  product, which Perminov's paper attributes to him; and 100 of the schemes posted with his table, parts of 145
+  schemes of `constructions/`.
 - Warren D. Smith, to whose report *Fast matrix multiplication formulae* (technical report, 2002) Perminov's
   paper attributes the serendipitous product.  We have not found a copy of the report and rely on that paper's
   account of it.

@@ -1,0 +1,12 @@
+prod2/src/P_3x3x6_3x7x4_9x21x24.json: <9x21x24:2520> loaded (0.1 s); path paths/7x21x23_m2121_obl09eadd8ff1fff658.path.json (sequence "I@4:1|7:-1,I@1:1|6:1,K@10:1|11:1|14:1|15:1|18:1|19:1")
+  primes [2305843009213693951, 2305843009213693921, 2305843009213693907]
+  stage 0: delete I@4:1|7:-1: 2520 -> 2480 products, <8x21x24>
+  stage 0 step 0: direction 2: 104 dependencies on 1320 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 1216 nonzero coefficients, largest numerator or denominator 1); 2480 -> 2376 products (104 pivots, 0 left with a zero factor) (1.5 s)
+  stage 1: delete I@1:1|6:1: 2376 -> 2269 products, <7x21x24>
+  stage 1 step 0: direction 2: 101 dependencies on 632 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 531 nonzero coefficients, largest numerator or denominator 1); 2269 -> 2168 products (101 pivots, 0 left with a zero factor) (0.4 s)
+  stage 2: delete K@10:1|11:1|14:1|15:1|18:1|19:1: 2168 -> 2166 products, <7x21x23>
+  stage 2 step 0: direction 1: 41 dependencies on 1601 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 2128 nonzero coefficients, largest numerator or denominator 2); 2166 -> 2121 products (41 pivots, 4 left with a zero factor) (1.6 s)
+  u 24030 nonzeros, 0 fractions, largest numerator 2, largest denominator 1; v 161531 nonzeros, 161531 fractions, largest numerator 3, largest denominator 8; w 61215 nonzeros, 57236 fractions, largest numerator 1, largest denominator 2; denominator primes [2] -> dyadic
+  [output] <7x21x23:2121> 0 of 11431161 Brent equations fail; common denominators [1, 8, 2], partial sums below 2^16 (0.0 s)
+  [output, one coefficient of product 1060 changed] 280 equations fail -> REJECTED
+  RESULT: output with 2121 products VERIFIES EXACTLY; corrupted copy REJECTED; written exact/7x21x23_m2121_Q.json (3.9 s)

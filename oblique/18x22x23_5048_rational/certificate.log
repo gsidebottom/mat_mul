@@ -1,0 +1,21 @@
+23x23x23_m6009_Q.json: <23x23x23:6009> loaded (0.2 s); path paths/18x22x23_m5048_obl3d0341d6fece5459.path.json (sequence "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,I@4:1|16:1,I@13:1|15:-1,I@2:1|14:1,I@10:1|13:-1")
+  primes [2305843009213693951, 2305843009213693921, 2305843009213693907]
+  stage 0: delete I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1: 6009 -> 5745 products, <22x23x23>
+  stage 0 step 0: direction 2: 12 dependencies on 4627 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 14404 nonzero coefficients, largest numerator or denominator 2575); 5745 -> 5703 products (12 pivots, 30 left with a zero factor) (16.9 s)
+  stage 0 step 1: direction 0: 2 dependencies on 13 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 11 nonzero coefficients, largest numerator or denominator 1); 5703 -> 5701 products (2 pivots, 0 left with a zero factor) (0.0 s)
+  stage 1: delete J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1: 5701 -> 5448 products, <22x22x23>
+  stage 1 step 0: direction 0: 11 dependencies on 3832 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 12789 nonzero coefficients, largest numerator or denominator 11); 5448 -> 5414 products (11 pivots, 23 left with a zero factor) (9.6 s)
+  stage 2: delete I@4:1|16:1: 5414 -> 5371 products, <21x22x23>
+  stage 2 step 0: direction 2: 33 dependencies on 2128 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 2940 nonzero coefficients, largest numerator or denominator 3863); 5371 -> 5316 products (33 pivots, 22 left with a zero factor) (4.8 s)
+  stage 3: delete I@13:1|15:-1: 5316 -> 5282 products, <20x22x23>
+  stage 3 step 0: direction 2: 23 dependencies on 2357 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 9249 nonzero coefficients, largest numerator or denominator 1931); 5282 -> 5236 products (23 pivots, 23 left with a zero factor) (2.8 s)
+  stage 3 step 1: direction 1: 1 dependencies on 4 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 3 nonzero coefficients, largest numerator or denominator 1); 5236 -> 5235 products (1 pivots, 0 left with a zero factor) (0.0 s)
+  stage 4: delete I@2:1|14:1: 5235 -> 5189 products, <19x22x23>
+  stage 4 step 0: direction 2: 34 dependencies on 2229 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 3606 nonzero coefficients, largest numerator or denominator 7727); 5189 -> 5141 products (34 pivots, 14 left with a zero factor) (4.1 s)
+  stage 5: delete I@10:1|13:-1: 5141 -> 5104 products, <18x22x23>
+  stage 5 step 0: direction 2: 23 dependencies on 3721 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 13178 nonzero coefficients, largest numerator or denominator 7727); 5104 -> 5054 products (23 pivots, 27 left with a zero factor) (12.8 s)
+  stage 5 step 1: direction 1: 6 dependencies on 12 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 9 nonzero coefficients, largest numerator or denominator 1); 5054 -> 5048 products (6 pivots, 0 left with a zero factor) (0.0 s)
+  u 189886 nonzeros, 60755 fractions, largest numerator 191337, largest denominator 2816; v 277501 nonzeros, 88080 fractions, largest numerator 196759, largest denominator 144; w 141370 nonzeros, 81871 fractions, largest numerator 197069, largest denominator 144; denominator primes [2, 3, 11] -> rational
+  [output] <18x22x23:5048> 0 of 82955664 Brent equations fail; common denominators [25344, 144, 144], partial sums below 2^81 (0.3 s)
+  [output, one coefficient of product 2524 changed] 5307 equations fail -> REJECTED
+  RESULT: output with 5048 products VERIFIES EXACTLY; corrupted copy REJECTED; written exact/18x22x23_m5048_Q.json (53.1 s)

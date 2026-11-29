@@ -1,0 +1,4 @@
+#!/bin/sh
+# Rebuilds 22x24x29_m7972_Q.json (1.1 MB compressed, not stored) from plan.json and certifies it exactly;
+# it must be identical to the scheme certified on 2026-11-29.  Inputs are fetched into cache/ on first use.
+exec python3 "$(dirname "$0")/../../tools/rebuild.py" "$(dirname "$0")" "$@"

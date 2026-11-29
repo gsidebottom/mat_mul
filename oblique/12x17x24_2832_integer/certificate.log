@@ -1,0 +1,8 @@
+prod/src/P_3x4x6_4x6x3_12x24x18.json: <12x24x18:2916> loaded (0.1 s); path paths/12x17x24_m2832_oblebdd9d0f1887e6a8.path.json (sequence "K@12:1|13:-1")
+  primes [2305843009213693951, 2305843009213693921, 2305843009213693907]
+  stage 0: delete K@12:1|13:-1: 2916 -> 2904 products, <12x24x17>
+  stage 0 step 0: direction 1: 60 dependencies on 900 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 951 nonzero coefficients, largest numerator or denominator 1); 2904 -> 2832 products (60 pivots, 12 left with a zero factor) (0.8 s)
+  u 70725 nonzeros, 0 fractions, largest numerator 1, largest denominator 1; v 89250 nonzeros, 0 fractions, largest numerator 2, largest denominator 1; w 54014 nonzeros, 0 fractions, largest numerator 2, largest denominator 1; denominator primes [] -> integer
+  [output] <12x24x17:2832> 0 of 23970816 Brent equations fail; common denominators [1, 1, 1], partial sums below 2^14 (0.0 s)
+  [output, one coefficient of product 1416 changed] 224 equations fail -> REJECTED
+  RESULT: output with 2832 products VERIFIES EXACTLY; corrupted copy REJECTED; written exact/12x17x24_m2832_Q.json (1.1 s)

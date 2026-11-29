@@ -1,0 +1,8 @@
+prod2/src/P_3x3x6_3x9x5_9x27x30.json: <9x27x30:4080> loaded (0.1 s); path paths/9x27x29_m4041_K0.path.json (sequence "K0")
+  primes [2305843009213693951, 2305843009213693921, 2305843009213693907]
+  stage 0: delete K0: 4080 -> 4080 products, <9x27x29>
+  stage 0 step 0: direction 1: 36 dependencies on 1920 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 2084 nonzero coefficients, largest numerator or denominator 1); 4080 -> 4041 products (36 pivots, 3 left with a zero factor) (1.2 s)
+  u 65412 nonzeros, 0 fractions, largest numerator 1, largest denominator 1; v 169458 nonzeros, 169458 fractions, largest numerator 1, largest denominator 4; w 119095 nonzeros, 119095 fractions, largest numerator 1, largest denominator 2; denominator primes [2] -> dyadic
+  [output] <9x27x29:4041> 0 of 49660209 Brent equations fail; common denominators [1, 4, 2], partial sums below 2^13 (0.0 s)
+  [output, one coefficient of product 2020 changed] 720 equations fail -> REJECTED
+  RESULT: output with 4041 products VERIFIES EXACTLY; corrupted copy REJECTED; written exact/9x27x29_m4041_Q.json (1.5 s)

@@ -1,0 +1,5522 @@
+[
+ {
+  "shape": [
+   3,
+   29,
+   29
+  ],
+  "rank": 1818,
+  "previous": 1839,
+  "gain": 21,
+  "kind": "oblique",
+  "omega": 2.874491328432543,
+  "omega_previous": 2.878889892522868,
+  "source": "product \u27e82\u00d75\u00d76\u27e9 \u2297 \u27e82\u00d76\u00d75\u27e9",
+  "folder": "3x29x29_1818_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   3,
+   29,
+   29
+  ],
+  "deletions": "I@0:1|1:-1,J@24:1|26:1|28:-1,K@4:1|14:1|24:-1",
+  "scheme": "3x29x29_m1818_Q.json.gz",
+  "bytes": 89998,
+  "scheme_file": true,
+  "sha256_factors": "f1d6fffff9b67ba9487c2fc1b279c86a25f0e8d576df14d6ff83ec655b8141f2"
+ },
+ {
+  "shape": [
+   3,
+   29,
+   30
+  ],
+  "rank": 1868,
+  "previous": 1882,
+  "gain": 14,
+  "kind": "oblique",
+  "omega": 2.8724504654801626,
+  "omega_previous": 2.87529777750219,
+  "source": "product \u27e82\u00d75\u00d76\u27e9 \u2297 \u27e82\u00d76\u00d75\u27e9",
+  "folder": "3x29x30_1868_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   3,
+   30,
+   29
+  ],
+  "deletions": "I@0:1|1:-1,K@4:1|14:1|24:-1",
+  "scheme": "3x29x30_m1868_Q.json.gz",
+  "bytes": 86629,
+  "scheme_file": true,
+  "sha256_factors": "ea04d0794c6ca92d99256f0810777cea21f9a63add942bd94e7181e87e58b3e8"
+ },
+ {
+  "shape": [
+   4,
+   14,
+   17
+  ],
+  "rank": 642,
+  "previous": 645,
+  "gain": 3,
+  "kind": "oblique",
+  "omega": 2.827670921350363,
+  "omega_previous": 2.829710129150608,
+  "source": "product \u27e82\u00d73\u00d73\u27e9 \u2297 \u27e82\u00d75\u00d76\u27e9",
+  "folder": "4x14x17_642_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   4,
+   14,
+   17
+  ],
+  "deletions": "K@14:1|16:-1,J@0:1|1:-1|2:-1|3:1",
+  "scheme": "4x14x17_m642_Q.json.gz",
+  "bytes": 20758,
+  "scheme_file": true,
+  "sha256_factors": "8222ac6e3ea0b207ea1ccc76c3c8cd7f99a1a8cafeac46d9d75e169a8d4ddbea"
+ },
+ {
+  "shape": [
+   4,
+   29,
+   29
+  ],
+  "rank": 2114,
+  "previous": 2134,
+  "gain": 20,
+  "kind": "oblique",
+  "omega": 2.8283873754208386,
+  "omega_previous": 2.831865911657054,
+  "source": "product \u27e82\u00d75\u00d76\u27e9 \u2297 \u27e82\u00d76\u00d75\u27e9",
+  "folder": "4x29x29_2114_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   4,
+   29,
+   29
+  ],
+  "deletions": "J@26:1|28:-1,K@24:1|29:-1",
+  "scheme": "4x29x29_m2114_Q.json.gz",
+  "bytes": 105138,
+  "scheme_file": true,
+  "sha256_factors": "3e21f7e9184ff180d4700e40a8010ffbb2a48c27f84ea6eff550687ca14f06d2"
+ },
+ {
+  "shape": [
+   4,
+   29,
+   30
+  ],
+  "rank": 2161,
+  "previous": 2186,
+  "gain": 25,
+  "kind": "oblique",
+  "omega": 2.824718469239091,
+  "omega_previous": 2.828949963484757,
+  "source": "product \u27e82\u00d75\u00d76\u27e9 \u2297 \u27e82\u00d76\u00d75\u27e9",
+  "folder": "4x29x30_2161_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   4,
+   29,
+   30
+  ],
+  "deletions": "J@26:1|28:-1",
+  "scheme": "4x29x30_m2161_Q.json.gz",
+  "bytes": 95273,
+  "scheme_file": true,
+  "sha256_factors": "d617d462bdf38437fc6278f15b2681e3603311af2adb88bd71dfca8ffaa92074"
+ },
+ {
+  "shape": [
+   5,
+   17,
+   30
+  ],
+  "rank": 1673,
+  "previous": 1676,
+  "gain": 3,
+  "kind": "oblique",
+  "omega": 2.8388004575525865,
+  "omega_previous": 2.8394856747735653,
+  "source": "product \u27e82\u00d76\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "5x17x30_1673_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   5,
+   17,
+   30
+  ],
+  "deletions": "J@13:1|14:1,I@0:1|2:-1",
+  "scheme": "5x17x30_m1673_Q.json.gz",
+  "bytes": 141758,
+  "scheme_file": true,
+  "sha256_factors": "6a0d000d2a413f8298c10cc64e476ccede431b01419719f9acebdf8d990a8f64"
+ },
+ {
+  "shape": [
+   5,
+   18,
+   30
+  ],
+  "rank": 1727,
+  "previous": 1756,
+  "gain": 29,
+  "kind": "oblique",
+  "omega": 2.8303256897867013,
+  "omega_previous": 2.8366486923883194,
+  "source": "product \u27e82\u00d76\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "5x18x30_1727_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   5,
+   18,
+   30
+  ],
+  "deletions": "I@3:1|5:-1",
+  "scheme": "5x18x30_m1727_Q.json.gz",
+  "bytes": 131942,
+  "scheme_file": true,
+  "sha256_factors": "4cc76c8ce5b34c1c1a9c3e704528f962ecbdfb2552018d4e5b268f4c6c500c0a"
+ },
+ {
+  "shape": [
+   5,
+   21,
+   29
+  ],
+  "rank": 1982,
+  "previous": 1993,
+  "gain": 11,
+  "kind": "oblique",
+  "omega": 2.8394037832938204,
+  "omega_previous": 2.841473760314338,
+  "source": "product \u27e82\u00d77\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "5x21x29_1982_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   5,
+   21,
+   29
+  ],
+  "deletions": "I@1:1|2:1,K@0:1|1:1|2:-1|4:-1|6:1|7:1|8:-1|10:-1|18:1|19:1|20:-1|22:-1|24:-1|25:-1|26:1|28:1",
+  "scheme": "5x21x29_m1982_Q.json.gz",
+  "bytes": 495124,
+  "scheme_file": true,
+  "sha256_factors": "c9747f7695d9bc0dbcfbce4db690639261e73a4c768f3037fe511d96581f448d"
+ },
+ {
+  "shape": [
+   5,
+   21,
+   30
+  ],
+  "rank": 2020,
+  "previous": 2045,
+  "gain": 25,
+  "kind": "oblique",
+  "omega": 2.834526539560117,
+  "omega_previous": 2.839107559010448,
+  "source": "product \u27e82\u00d77\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "5x21x30_2020_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   5,
+   21,
+   30
+  ],
+  "deletions": "I@3:1|4:1",
+  "scheme": "5x21x30_m2020_Q.json.gz",
+  "bytes": 406178,
+  "scheme_file": true,
+  "sha256_factors": "8a570b0817723dea1e872319246b3793d40994cc5aa7d43062b8f1511a55c667"
+ },
+ {
+  "shape": [
+   5,
+   24,
+   30
+  ],
+  "rank": 2313,
+  "previous": 2320,
+  "gain": 7,
+  "kind": "oblique",
+  "omega": 2.837927003154077,
+  "omega_previous": 2.8390340676852843,
+  "source": "product \u27e82\u00d78\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "5x24x30_2313_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   5,
+   24,
+   30
+  ],
+  "deletions": "I@1:1|2:1",
+  "scheme": "5x24x30_m2313_Q.json.gz",
+  "bytes": 790512,
+  "scheme_file": true,
+  "sha256_factors": "7b6c0d87518972d77dd59d347ddb8b649975d54ffce60f665eb091b90d827a58"
+ },
+ {
+  "shape": [
+   6,
+   7,
+   23
+  ],
+  "rank": 653,
+  "previous": 654,
+  "gain": 1,
+  "kind": "oblique",
+  "omega": 2.829080152438581,
+  "omega_previous": 2.829748064138787,
+  "source": "product \u27e82\u00d73\u00d74\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x7x23_653_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   11
+  ],
+  "stored_as": [
+   6,
+   7,
+   23
+  ],
+  "deletions": "J@1:1|2:-1|7:1|8:-1,J@0:1|1:1/2|5:1|6:1/2|7:1/2,K@2:1|4:-1|5:1",
+  "scheme": "6x7x23_m653_Q.json.gz",
+  "bytes": 49719,
+  "scheme_file": true,
+  "sha256_factors": "c5bbb038bf509b3b6f1a58299a6bacbb163a9b004bb4fe9439908f7e16b0e5a2"
+ },
+ {
+  "shape": [
+   6,
+   7,
+   24
+  ],
+  "rank": 668,
+  "previous": 670,
+  "gain": 2,
+  "kind": "oblique",
+  "omega": 2.8215218068720946,
+  "omega_previous": 2.822818651173593,
+  "source": "product \u27e82\u00d73\u00d74\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x7x24_668_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   11
+  ],
+  "stored_as": [
+   6,
+   7,
+   24
+  ],
+  "deletions": "J@1:1|2:-1|7:1|8:-1,J@0:1|1:-1/2|5:1|6:-1/2|7:-1/2",
+  "scheme": "6x7x24_m668_Q.json.gz",
+  "bytes": 48687,
+  "scheme_file": true,
+  "sha256_factors": "256c865e1d63a7c4bea7c603d227267e3c40ff1b10d4840e777868bc67675ad0"
+ },
+ {
+  "shape": [
+   6,
+   8,
+   23
+  ],
+  "rank": 729,
+  "previous": 730,
+  "gain": 1,
+  "kind": "oblique",
+  "omega": 2.8223036047413195,
+  "omega_previous": 2.8228905299989764,
+  "source": "product \u27e82\u00d73\u00d74\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x8x23_729_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   6,
+   8,
+   23
+  ],
+  "deletions": "J@1:1|2:-1|7:1|8:-1,K@8:1|10:1|11:-1",
+  "scheme": "6x8x23_m729_Q.json.gz",
+  "bytes": 49654,
+  "scheme_file": true,
+  "sha256_factors": "cd355fd3e52c2d634b97b10782c3188e6a50c9e844b97c959d348968d3084457"
+ },
+ {
+  "shape": [
+   6,
+   8,
+   24
+  ],
+  "rank": 746,
+  "previous": 756,
+  "gain": 10,
+  "kind": "oblique",
+  "omega": 2.8150743940299945,
+  "omega_previous": 2.820741280648071,
+  "source": "product \u27e82\u00d73\u00d74\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x8x24_746_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   6,
+   8,
+   24
+  ],
+  "deletions": "J@1:1|2:1|7:1|8:1",
+  "scheme": "6x8x24_m746_Q.json.gz",
+  "bytes": 46550,
+  "scheme_file": true,
+  "sha256_factors": "13fcce6f6a5f82dd5b786e878a78b7ed61629ae35358485c473a278d80b476f3"
+ },
+ {
+  "shape": [
+   6,
+   8,
+   30
+  ],
+  "rank": 937,
+  "previous": 938,
+  "gain": 1,
+  "kind": "oblique",
+  "omega": 2.822734500861236,
+  "omega_previous": 2.823174520801106,
+  "source": "product \u27e82\u00d73\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x8x30_937_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   6,
+   8,
+   30
+  ],
+  "deletions": "J@6:1|8:-1",
+  "scheme": "6x8x30_m937_Q.json.gz",
+  "bytes": 49461,
+  "scheme_file": true,
+  "sha256_factors": "f312be4b8195501fad349b79330fe419cc498e57cd77db5967a55593d8b90401"
+ },
+ {
+  "shape": [
+   6,
+   13,
+   29
+  ],
+  "rank": 1416,
+  "previous": 1422,
+  "gain": 6,
+  "kind": "oblique",
+  "omega": 2.818068448980981,
+  "omega_previous": 2.8197107328599267,
+  "source": "product \u27e82\u00d75\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x13x29_1416_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5
+  ],
+  "stored_as": [
+   6,
+   13,
+   29
+  ],
+  "deletions": "J@4:1|5:-1,J@3:1|4:-1/2,K@24:1|25:1|29:1",
+  "scheme": "6x13x29_m1416_Q.json.gz",
+  "bytes": 144652,
+  "scheme_file": true,
+  "sha256_factors": "62b28f14c3cbcf7dcb7d3e72ea833b2c25e21be92734a9ed14fd296ed37a5b8b"
+ },
+ {
+  "shape": [
+   6,
+   13,
+   30
+  ],
+  "rank": 1446,
+  "previous": 1459,
+  "gain": 13,
+  "kind": "oblique",
+  "omega": 2.813860933850357,
+  "omega_previous": 2.8173219756174412,
+  "source": "product \u27e82\u00d75\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x13x30_1446_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5
+  ],
+  "stored_as": [
+   6,
+   13,
+   30
+  ],
+  "deletions": "J@4:1|5:-1,J@3:1|4:-1/2",
+  "scheme": "6x13x30_m1446_Q.json.gz",
+  "bytes": 126056,
+  "scheme_file": true,
+  "sha256_factors": "5207a3efc1cbd6541eed75af1903592c922a9ca5b19283e928fc1c7410ce994d"
+ },
+ {
+  "shape": [
+   6,
+   14,
+   29
+  ],
+  "rank": 1504,
+  "previous": 1514,
+  "gain": 10,
+  "kind": "oblique",
+  "omega": 2.814482370053034,
+  "omega_previous": 2.8170318059754296,
+  "source": "product \u27e82\u00d75\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x14x29_1504_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   6,
+   14,
+   29
+  ],
+  "deletions": "J@4:1|5:-1,K@2:1|4:1|5:-1",
+  "scheme": "6x14x29_m1504_Q.json.gz",
+  "bytes": 170790,
+  "scheme_file": true,
+  "sha256_factors": "b85637152f282a20a6701afe9919c90e2b3b0bd89d8f347c2f7bdc8eb8531901"
+ },
+ {
+  "shape": [
+   6,
+   14,
+   30
+  ],
+  "rank": 1537,
+  "previous": 1540,
+  "gain": 3,
+  "kind": "oblique",
+  "omega": 2.8106133011617085,
+  "omega_previous": 2.811360217021717,
+  "source": "product \u27e82\u00d75\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x14x30_1537_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   6,
+   14,
+   30
+  ],
+  "deletions": "J@4:1|5:1",
+  "scheme": "6x14x30_m1537_Q.json.gz",
+  "bytes": 132561,
+  "scheme_file": true,
+  "sha256_factors": "03bc7973394d8bc19509c059e41c6c1a6a7b41b7fd643693a7fcafee0453e6aa"
+ },
+ {
+  "shape": [
+   6,
+   15,
+   17
+  ],
+  "rank": 979,
+  "previous": 980,
+  "gain": 1,
+  "kind": "oblique",
+  "omega": 2.817336709166188,
+  "omega_previous": 2.8177543796680142,
+  "source": "product \u27e82\u00d75\u00d73\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x15x17_979_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   6,
+   15,
+   17
+  ],
+  "deletions": "K0",
+  "scheme": "6x15x17_m979_Q.json.gz",
+  "bytes": 50314,
+  "scheme_file": true,
+  "sha256_factors": "0017d5d230a62c283fdebece59d427d9951dddc17a13fbb425273dfe47ed1084"
+ },
+ {
+  "shape": [
+   6,
+   17,
+   29
+  ],
+  "rank": 1794,
+  "previous": 1843,
+  "gain": 49,
+  "kind": "oblique",
+  "omega": 2.812293996996819,
+  "omega_previous": 2.8224088653479105,
+  "source": "product \u27e82\u00d76\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x17x29_1794_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   6,
+   17,
+   29
+  ],
+  "deletions": "J@13:1|14:1,K@1:1|3:1|4:-1|7:-1|9:-1|10:1|19:1|21:1|22:-1",
+  "scheme": "6x17x29_m1794_Q.json.gz",
+  "bytes": 378203,
+  "scheme_file": true,
+  "sha256_factors": "d9fab18c89af11121b217f13b998403046d4e1f6181ac379b94a82df5d4c1a43"
+ },
+ {
+  "shape": [
+   6,
+   17,
+   30
+  ],
+  "rank": 1826,
+  "previous": 1866,
+  "gain": 40,
+  "kind": "oblique",
+  "omega": 2.80702360356752,
+  "omega_previous": 2.8151231029773456,
+  "source": "product \u27e82\u00d76\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x17x30_1826_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   6,
+   17,
+   30
+  ],
+  "deletions": "J@15:1|16:1",
+  "scheme": "6x17x30_m1826_Q.json.gz",
+  "bytes": 166503,
+  "scheme_file": true,
+  "sha256_factors": "2accc7fc07d4a4db92b8bdc21ccebb20ca2cdbabd3989999de895d9431ed2333"
+ },
+ {
+  "shape": [
+   6,
+   18,
+   23
+  ],
+  "rank": 1536,
+  "previous": 1538,
+  "gain": 2,
+  "kind": "oblique",
+  "omega": 2.815536623167505,
+  "omega_previous": 2.8160359703289095,
+  "source": "product \u27e82\u00d76\u00d74\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x18x23_1536_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   6,
+   18,
+   23
+  ],
+  "deletions": "K0",
+  "scheme": "6x18x23_m1536_Q.json.gz",
+  "bytes": 100004,
+  "scheme_file": true,
+  "sha256_factors": "b5146a16c83d7368cf43b0e034cd459e8c16563a9d5ac876c3a9e36276812e3a"
+ },
+ {
+  "shape": [
+   6,
+   19,
+   30
+  ],
+  "rank": 2046,
+  "previous": 2060,
+  "gain": 14,
+  "kind": "oblique",
+  "omega": 2.8105952220067305,
+  "omega_previous": 2.813109287469861,
+  "source": "product \u27e82\u00d77\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x19x30_2046_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   23
+  ],
+  "stored_as": [
+   6,
+   19,
+   30
+  ],
+  "deletions": "J@0:1|1:-1|3:1|4:-1|12:1|13:-1|15:1|16:-1,J@0:1|1:-2|2:1|3:1|4:-2|11:1|12:1|13:-2|14:1|15:1|16:-2",
+  "scheme": "6x19x30_m2046_Q.json.gz",
+  "bytes": 951354,
+  "scheme_file": true,
+  "sha256_factors": "42a5bb34f25298ece43d7f3f1a2dece213dd024f55b153d5926c3a2096198dc7"
+ },
+ {
+  "shape": [
+   6,
+   20,
+   29
+  ],
+  "rank": 2102,
+  "previous": 2116,
+  "gain": 14,
+  "kind": "oblique",
+  "omega": 2.8145348299389967,
+  "omega_previous": 2.816976919870362,
+  "source": "product \u27e82\u00d77\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x20x29_2102_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   6,
+   20,
+   29
+  ],
+  "deletions": "K0,J@1:1|2:-1|4:1|5:-1|13:1|14:-1|16:1|17:-1",
+  "scheme": "6x20x29_m2102_Q.json.gz",
+  "bytes": 1464156,
+  "scheme_file": true,
+  "sha256_factors": "0e20858b609a7a4784fc5b7e0c290e655a4922c1fe60d268ddff78b4c5f2ff23"
+ },
+ {
+  "shape": [
+   6,
+   20,
+   30
+  ],
+  "rank": 2137,
+  "previous": 2156,
+  "gain": 19,
+  "kind": "oblique",
+  "omega": 2.8089324697032807,
+  "omega_previous": 2.8121753611753664,
+  "source": "product \u27e82\u00d77\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x20x30_2137_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   6,
+   20,
+   30
+  ],
+  "deletions": "J@0:1|1:-1|3:1|4:-1|12:1|13:-1|15:1|16:-1",
+  "scheme": "6x20x30_m2137_Q.json.gz",
+  "bytes": 731620,
+  "scheme_file": true,
+  "sha256_factors": "416c14016a6386ac9afb1b637de4717a05095d015aaba272abc4d4ccb9605ee5"
+ },
+ {
+  "shape": [
+   6,
+   21,
+   27
+  ],
+  "rank": 2077,
+  "previous": 2080,
+  "gain": 3,
+  "kind": "oblique",
+  "omega": 2.817966646999546,
+  "omega_previous": 2.8184991092739726,
+  "source": "product \u27e82\u00d77\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x21x27_2077_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   13,
+   23,
+   47,
+   255457
+  ],
+  "stored_as": [
+   6,
+   21,
+   27
+  ],
+  "deletions": "K0,K@1:1|3:-1|4:1|7:-1|9:1|10:-1|13:1|15:-1|16:1,K@0:1|1:-1|2:-2/3|3:-1/3|11:1|12:-1/3|13:-1|14:-2/3|15:-1/3",
+  "scheme": "6x21x27_m2077_Q.json.gz",
+  "bytes": 7349313,
+  "scheme_file": true,
+  "sha256_factors": "f644806cc9dfd0c941e956afbe69a5d670382c9442e6c8e8ba669d29eb31bca1"
+ },
+ {
+  "shape": [
+   6,
+   21,
+   28
+  ],
+  "rank": 2132,
+  "previous": 2149,
+  "gain": 17,
+  "kind": "oblique",
+  "omega": 2.8150193538481334,
+  "omega_previous": 2.817936214188425,
+  "source": "product \u27e82\u00d77\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x21x28_2132_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5
+  ],
+  "stored_as": [
+   6,
+   21,
+   28
+  ],
+  "deletions": "K0,K@1:1|3:-1|4:1|7:-1|9:1|10:-1|13:1|15:-1|16:1",
+  "scheme": "6x21x28_m2132_Q.json.gz",
+  "bytes": 2169305,
+  "scheme_file": true,
+  "sha256_factors": "8e45d1913b06db8d14b6f58af540cf6119df76fc82f9e59140b4b0fde8d1ac09"
+ },
+ {
+  "shape": [
+   6,
+   21,
+   29
+  ],
+  "rank": 2173,
+  "previous": 2179,
+  "gain": 6,
+  "kind": "oblique",
+  "omega": 2.809943744053978,
+  "omega_previous": 2.8109520924026903,
+  "source": "product \u27e82\u00d77\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x21x29_2173_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   6,
+   21,
+   29
+  ],
+  "deletions": "K0",
+  "scheme": "6x21x29_m2173_Q.json.gz",
+  "bytes": 815198,
+  "scheme_file": true,
+  "sha256_factors": "98df0d6ba9b6b99444b2a122887a9f0f52ef8b5fafde75dba451596c11f49c50"
+ },
+ {
+  "shape": [
+   6,
+   22,
+   29
+  ],
+  "rank": 2325,
+  "previous": 2353,
+  "gain": 28,
+  "kind": "oblique",
+  "omega": 2.818684899437989,
+  "omega_previous": 2.8230379644797354,
+  "source": "product \u27e82\u00d78\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x22x29_2325_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   23
+  ],
+  "stored_as": [
+   6,
+   22,
+   29
+  ],
+  "deletions": "J@3:1|4:-1|6:-1|7:1|12:1|13:-1|15:1|16:-1,K@7:1|8:-1|9:-1|11:-1|13:1|14:-1|15:-1|17:-1|25:1|26:-1|27:-1|29:-1,J@3:1|4:-2|5:-1|6:-1|7:2|11:1|12:1|13:-2|14:1|15:1|16:-2",
+  "scheme": "6x22x29_m2325_Q.json.gz",
+  "bytes": 2667692,
+  "scheme_file": true,
+  "sha256_factors": "4879717c861a72d28c891a6e4471bb8e122b26f5812dda8a85f0ebadee7e8cc1"
+ },
+ {
+  "shape": [
+   6,
+   22,
+   30
+  ],
+  "rank": 2366,
+  "previous": 2380,
+  "gain": 14,
+  "kind": "oblique",
+  "omega": 2.8134802137974413,
+  "omega_previous": 2.8156167623087964,
+  "source": "product \u27e82\u00d78\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x22x30_2366_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   23
+  ],
+  "stored_as": [
+   6,
+   22,
+   30
+  ],
+  "deletions": "J@3:1|4:-1|6:-1|7:1|12:1|13:-1|15:1|16:-1,J@3:1|4:2|5:-1|6:-1|7:-2|11:1|12:1|13:2|14:1|15:1|16:2",
+  "scheme": "6x22x30_m2366_Q.json.gz",
+  "bytes": 1972896,
+  "scheme_file": true,
+  "sha256_factors": "e499b05c2e7004f8100d2f253a2f041757373f937f2575248d87b614761d0817"
+ },
+ {
+  "shape": [
+   6,
+   23,
+   24
+  ],
+  "rank": 1995,
+  "previous": 1997,
+  "gain": 2,
+  "kind": "oblique",
+  "omega": 2.8123791656720654,
+  "omega_previous": 2.8127500352867965,
+  "source": "product \u27e82\u00d74\u00d78\u27e9 \u2297 \u27e83\u00d76\u00d73\u27e9",
+  "folder": "6x23x24_1995_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   6,
+   24,
+   23
+  ],
+  "deletions": "K@19:1|20:1|22:1|23:1",
+  "scheme": "6x23x24_m1995_Q.json.gz",
+  "bytes": 187173,
+  "scheme_file": true,
+  "sha256_factors": "72f7c658ecfb57e02117ea83b28af2beef52f4c0a9e77ffa01b680abdec33aac"
+ },
+ {
+  "shape": [
+   6,
+   23,
+   29
+  ],
+  "rank": 2414,
+  "previous": 2450,
+  "gain": 36,
+  "kind": "oblique",
+  "omega": 2.817165798131674,
+  "omega_previous": 2.82251976046113,
+  "source": "product \u27e82\u00d78\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x23x29_2414_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   6,
+   23,
+   29
+  ],
+  "deletions": "J@3:1|4:-1|6:-1|7:1|12:1|13:-1|15:1|16:-1,K@7:1|8:-1|9:-1|11:-1|13:1|14:-1|15:-1|17:-1|25:1|26:-1|27:-1|29:-1",
+  "scheme": "6x23x29_m2414_Q.json.gz",
+  "bytes": 2500490,
+  "scheme_file": true,
+  "sha256_factors": "3b2af6f6d5ed9bedd873fb58f452ece826346053b5307b85b56ed2ca136a8c5e"
+ },
+ {
+  "shape": [
+   6,
+   23,
+   30
+  ],
+  "rank": 2457,
+  "previous": 2480,
+  "gain": 23,
+  "kind": "oblique",
+  "omega": 2.8120582002179764,
+  "omega_previous": 2.8154144545429745,
+  "source": "product \u27e82\u00d78\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x23x30_2457_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   6,
+   23,
+   30
+  ],
+  "deletions": "J@3:1|4:1|6:-1|7:-1|12:1|13:1|15:1|16:1",
+  "scheme": "6x23x30_m2457_Q.json.gz",
+  "bytes": 1542299,
+  "scheme_file": true,
+  "sha256_factors": "eb73e62c8b07142480f061290b8bc75e34582ce92fb64e9786349390727c61d6"
+ },
+ {
+  "shape": [
+   6,
+   24,
+   29
+  ],
+  "rank": 2490,
+  "previous": 2496,
+  "gain": 6,
+  "kind": "oblique",
+  "omega": 2.8139386931123727,
+  "omega_previous": 2.81480472712722,
+  "source": "product \u27e82\u00d78\u00d75\u27e9 \u2297 \u27e83\u00d73\u00d76\u27e9",
+  "folder": "6x24x29_2490_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   6,
+   24,
+   29
+  ],
+  "deletions": "K0",
+  "scheme": "6x24x29_m2490_Q.json.gz",
+  "bytes": 1515932,
+  "scheme_file": true,
+  "sha256_factors": "b323fef6861215a4daf5dba257daf4b156663530bb351ff031ddd45747bb49aa"
+ },
+ {
+  "shape": [
+   6,
+   26,
+   29
+  ],
+  "rank": 2751,
+  "previous": 2767,
+  "gain": 16,
+  "kind": "oblique",
+  "omega": 2.8227076975928305,
+  "omega_previous": 2.8247746267540808,
+  "source": "product \u27e82\u00d77\u00d75\u27e9 \u2297 \u27e83\u00d74\u00d76\u27e9",
+  "folder": "6x26x29_2751_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   6,
+   26,
+   29
+  ],
+  "deletions": "K@19:1|20:1|22:1,J@0:1|4:1|16:1|20:1,J@0:1|4:1|16:1|20:1",
+  "scheme": "6x26x29_m2751_Q.json.gz",
+  "bytes": 571040,
+  "scheme_file": true,
+  "sha256_factors": "7086ca2639800b341e41711b5a0a4820176ad685ce9570a5aa854c25b5ffa1e9"
+ },
+ {
+  "shape": [
+   6,
+   26,
+   32
+  ],
+  "rank": 3021,
+  "previous": 3026,
+  "gain": 5,
+  "kind": "oblique",
+  "omega": 2.8230603107918237,
+  "omega_previous": 2.823642905511874,
+  "source": "product \u27e82\u00d75\u00d78\u27e9 \u2297 \u27e83\u00d76\u00d74\u27e9",
+  "folder": "6x26x32_3021_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5
+  ],
+  "stored_as": [
+   6,
+   26,
+   32
+  ],
+  "deletions": "J@7:1|11:1|13:-1|17:-1|25:1|29:1,J@6:1|11:-1|23:1,J@9:1|11:1|15:-1|23:-1|27:1,J@6:1|8:1|11:-1|13:-1|23:1|25:1",
+  "scheme": "6x26x32_m3021_Q.json.gz",
+  "bytes": 822149,
+  "scheme_file": true,
+  "sha256_factors": "5f1a83462f17b4fb15437c2134577059d082adebb60c0cb27262c68c34448476"
+ },
+ {
+  "shape": [
+   6,
+   27,
+   29
+  ],
+  "rank": 2839,
+  "previous": 2840,
+  "gain": 1,
+  "kind": "oblique",
+  "omega": 2.821280390487565,
+  "omega_previous": 2.821405350572945,
+  "source": "product \u27e82\u00d75\u00d77\u27e9 \u2297 \u27e83\u00d76\u00d74\u27e9",
+  "folder": "6x27x29_2839_rational",
+  "ring": "rational",
+  "primes": [
+   3
+  ],
+  "stored_as": [
+   6,
+   29,
+   27
+  ],
+  "deletions": "J@19:1|20:1|22:1,K@0:1|4:1|16:1|20:1",
+  "scheme": "6x27x29_m2839_Q.json.gz",
+  "bytes": 428170,
+  "scheme_file": true,
+  "sha256_factors": "c1d2b5e5a2a2ae8d234a8ed48f010313a1563e51ce221abb3be92b9704bc7bc7"
+ },
+ {
+  "shape": [
+   6,
+   27,
+   32
+  ],
+  "rank": 3117,
+  "previous": 3128,
+  "gain": 11,
+  "kind": "oblique",
+  "omega": 2.8215762193816714,
+  "omega_previous": 2.822811815684899,
+  "source": "product \u27e82\u00d75\u00d78\u27e9 \u2297 \u27e83\u00d76\u00d74\u27e9",
+  "folder": "6x27x32_3117_rational",
+  "ring": "rational",
+  "primes": [
+   3,
+   5
+  ],
+  "stored_as": [
+   6,
+   27,
+   32
+  ],
+  "deletions": "J@7:1|11:1|13:-1|17:-1|25:1|29:1,J@6:1|11:-1|23:1,J@9:1|11:1|15:-1|23:-1|27:1",
+  "scheme": "6x27x32_m3117_Q.json.gz",
+  "bytes": 771907,
+  "scheme_file": true,
+  "sha256_factors": "be97c73e4d1a50410e6738cc5420589dff8486800cddedbcf634a9b96cba0db9"
+ },
+ {
+  "shape": [
+   6,
+   28,
+   29
+  ],
+  "rank": 2907,
+  "previous": 2930,
+  "gain": 23,
+  "kind": "oblique",
+  "omega": 2.817559612911678,
+  "omega_previous": 2.8203439352486965,
+  "source": "product \u27e82\u00d75\u00d77\u27e9 \u2297 \u27e83\u00d76\u00d74\u27e9",
+  "folder": "6x28x29_2907_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   6,
+   29,
+   28
+  ],
+  "deletions": "J@19:1|21:1|22:1|23:1",
+  "scheme": "6x28x29_m2907_Q.json.gz",
+  "bytes": 385911,
+  "scheme_file": true,
+  "sha256_factors": "5732d7377ec5a307f003c6574b14224ad9b6fd5d3a06d038690e53a98bf4edf7"
+ },
+ {
+  "shape": [
+   6,
+   29,
+   31
+  ],
+  "rank": 3252,
+  "previous": 3254,
+  "gain": 2,
+  "kind": "oblique",
+  "omega": 2.823339510023099,
+  "omega_previous": 2.823554154758425,
+  "source": "product \u27e82\u00d75\u00d78\u27e9 \u2297 \u27e83\u00d76\u00d74\u27e9",
+  "folder": "6x29x31_3252_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   6,
+   29,
+   31
+  ],
+  "deletions": "J@7:1|11:1|13:-1|17:-1|25:1|29:1,K@4:1|6:-1|8:-1|10:1|16:1|18:-1|20:1|22:-1",
+  "scheme": "6x29x31_m3252_Q.json.gz",
+  "bytes": 1117655,
+  "scheme_file": true,
+  "sha256_factors": "57b6501bc755e54c99417a40ce92c436b8d35061733cc78598190de5d4e8ff5a"
+ },
+ {
+  "shape": [
+   6,
+   29,
+   32
+  ],
+  "rank": 3318,
+  "previous": 3334,
+  "gain": 16,
+  "kind": "oblique",
+  "omega": 2.819935212642725,
+  "omega_previous": 2.8216085027367126,
+  "source": "product \u27e82\u00d75\u00d78\u27e9 \u2297 \u27e83\u00d76\u00d74\u27e9",
+  "folder": "6x29x32_3318_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   6,
+   29,
+   32
+  ],
+  "deletions": "J@7:1|11:1|13:-1|17:-1|25:1|29:1",
+  "scheme": "6x29x32_m3318_Q.json.gz",
+  "bytes": 830390,
+  "scheme_file": true,
+  "sha256_factors": "1ff751901a262687f9a137602b14348ac7b0198b5966e8d3eec0971ff3f3ad2c"
+ },
+ {
+  "shape": [
+   7,
+   21,
+   23
+  ],
+  "rank": 2121,
+  "previous": 2139,
+  "gain": 18,
+  "kind": "oblique",
+  "omega": 2.827853292505237,
+  "omega_previous": 2.830973215212973,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d77\u00d74\u27e9",
+  "folder": "7x21x23_2121_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   7,
+   21,
+   23
+  ],
+  "deletions": "I@4:1|7:-1,I@1:1|6:1,K@10:1|11:1|14:1|15:1|18:1|19:1",
+  "scheme": "7x21x23_m2121_Q.json.gz",
+  "bytes": 343303,
+  "scheme_file": true,
+  "sha256_factors": "fe8288b1804357a84faf35f78019bbcdc29ae3198b5b6cd1d7ca9eedc5dd7b36"
+ },
+ {
+  "shape": [
+   7,
+   21,
+   24
+  ],
+  "rank": 2168,
+  "previous": 2205,
+  "gain": 37,
+  "kind": "oblique",
+  "omega": 2.821169052734341,
+  "omega_previous": 2.827384069001955,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d77\u00d74\u27e9",
+  "folder": "7x21x24_2168_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   7,
+   21,
+   24
+  ],
+  "deletions": "I@4:1|7:-1,I@1:1|6:1",
+  "scheme": "7x21x24_m2168_Q.json.gz",
+  "bytes": 257010,
+  "scheme_file": true,
+  "sha256_factors": "0bb0557e8204bcdecc9ac982c850a41c3fa7eb6c4b1a3abf58e71b23b23905a9"
+ },
+ {
+  "shape": [
+   7,
+   21,
+   30
+  ],
+  "rank": 2764,
+  "previous": 2769,
+  "gain": 5,
+  "kind": "oblique",
+  "omega": 2.832977936833361,
+  "omega_previous": 2.8336240586083434,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d77\u00d75\u27e9",
+  "folder": "7x21x30_2764_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   7,
+   21,
+   30
+  ],
+  "deletions": "I@1:1|4:-1,I@0:1|2:-1",
+  "scheme": "7x21x30_m2764_Q.json.gz",
+  "bytes": 902501,
+  "scheme_file": true,
+  "sha256_factors": "c9c6d67376aebecd4bc924a1523955cfff099ab68d6adac540f76bca2e1cca9d"
+ },
+ {
+  "shape": [
+   8,
+   21,
+   23
+  ],
+  "rank": 2335,
+  "previous": 2342,
+  "gain": 7,
+  "kind": "oblique",
+  "omega": 2.8170493705577235,
+  "omega_previous": 2.818136623734823,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d77\u00d74\u27e9",
+  "folder": "8x21x23_2335_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   8,
+   21,
+   23
+  ],
+  "deletions": "I@4:1|7:-1,K@0:1|1:-1|4:-1|5:1|8:1|9:-1|16:-1|17:1",
+  "scheme": "8x21x23_m2335_Q.json.gz",
+  "bytes": 486243,
+  "scheme_file": true,
+  "sha256_factors": "8a13757cfbe6ebec43d1ff898c9b1623934bd5116e197253b936b56b0b764095"
+ },
+ {
+  "shape": [
+   8,
+   21,
+   24
+  ],
+  "rank": 2376,
+  "previous": 2388,
+  "gain": 12,
+  "kind": "oblique",
+  "omega": 2.8088979782791443,
+  "omega_previous": 2.810718425119444,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d77\u00d74\u27e9",
+  "folder": "8x21x24_2376_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   8,
+   21,
+   24
+  ],
+  "deletions": "I@4:1|7:-1",
+  "scheme": "8x21x24_m2376_Q.json.gz",
+  "bytes": 295395,
+  "scheme_file": true,
+  "sha256_factors": "e36da7878e45a80a96bdaed5474b4133598b29764bbe2288c35a2dcf949f258d"
+ },
+ {
+  "shape": [
+   9,
+   11,
+   30
+  ],
+  "rank": 1799,
+  "previous": 1800,
+  "gain": 1,
+  "kind": "oblique",
+  "omega": 2.8119142912992343,
+  "omega_previous": 2.812122778500635,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d74\u00d75\u27e9",
+  "folder": "9x11x30_1799_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   9,
+   11,
+   30
+  ],
+  "deletions": "J@2:1|3:1|6:-1|7:-1",
+  "scheme": "9x11x30_m1799_Q.json.gz",
+  "bytes": 163414,
+  "scheme_file": true,
+  "sha256_factors": "3a12b4e2f3c408c32f01d56a1a9d182e9b5808df667728f6963d493c0d4e1ddc"
+ },
+ {
+  "shape": [
+   9,
+   14,
+   29
+  ],
+  "rank": 2198,
+  "previous": 2207,
+  "gain": 9,
+  "kind": "oblique",
+  "omega": 2.814126975471033,
+  "omega_previous": 2.8156213007852573,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d75\u00d75\u27e9",
+  "folder": "9x14x29_2198_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   9,
+   14,
+   29
+  ],
+  "deletions": "J@2:1|12:-1,K@9:1|19:1|24:1",
+  "scheme": "9x14x29_m2198_Q.json.gz",
+  "bytes": 212691,
+  "scheme_file": true,
+  "sha256_factors": "678dd984e63ae21b0d1757f4395501021c52fd822217a7f80b146eb78845694e"
+ },
+ {
+  "shape": [
+   9,
+   14,
+   30
+  ],
+  "rank": 2239,
+  "previous": 2240,
+  "gain": 1,
+  "kind": "oblique",
+  "omega": 2.809276119429364,
+  "omega_previous": 2.8094387401418484,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d75\u00d75\u27e9",
+  "folder": "9x14x30_2239_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   9,
+   14,
+   30
+  ],
+  "deletions": "J@7:1|12:-1",
+  "scheme": "9x14x30_m2239_Q.json.gz",
+  "bytes": 196021,
+  "scheme_file": true,
+  "sha256_factors": "3256a9cca3acad5867c3068153c58b905444ffe1067983bad8237ad92d94b761"
+ },
+ {
+  "shape": [
+   9,
+   16,
+   17
+  ],
+  "rank": 1491,
+  "previous": 1510,
+  "gain": 19,
+  "kind": "oblique",
+  "omega": 2.809372304551041,
+  "omega_previous": 2.814240652035628,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d76\u00d73\u27e9",
+  "folder": "9x16x17_1491_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5
+  ],
+  "stored_as": [
+   9,
+   16,
+   17
+  ],
+  "deletions": "J0,K0,J@0:1|3:-1|4:-1|6:1|9:-1|10:-1|12:1|15:-1|16:-1",
+  "scheme": "9x16x17_m1491_Q.json.gz",
+  "bytes": 1128690,
+  "scheme_file": true,
+  "sha256_factors": "afac0cd5b0911e5a27d766295755e0eea60681dc6b37b82255575c9ba0911da7"
+ },
+ {
+  "shape": [
+   9,
+   16,
+   23
+  ],
+  "rank": 1972,
+  "previous": 1981,
+  "gain": 9,
+  "kind": "oblique",
+  "omega": 2.8080872393734513,
+  "omega_previous": 2.8097726207833214,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d76\u00d74\u27e9",
+  "folder": "9x16x23_1972_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5
+  ],
+  "stored_as": [
+   9,
+   16,
+   23
+  ],
+  "deletions": "J@10:1|16:-1,J@4:1|15:1/2,K@2:1|3:1|10:-1|11:-1|14:-1|15:-1",
+  "scheme": "9x16x23_m1972_Q.json.gz",
+  "bytes": 466153,
+  "scheme_file": true,
+  "sha256_factors": "2adba4c20b6310791e8f01c8884586d09f3330abd54f3530a8bea1891b2659cc"
+ },
+ {
+  "shape": [
+   9,
+   16,
+   24
+  ],
+  "rank": 2006,
+  "previous": 2010,
+  "gain": 4,
+  "kind": "oblique",
+  "omega": 2.79971353752041,
+  "omega_previous": 2.800446992975491,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d76\u00d74\u27e9",
+  "folder": "9x16x24_2006_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5
+  ],
+  "stored_as": [
+   9,
+   16,
+   24
+  ],
+  "deletions": "J@10:1|16:-1,J@4:1|15:-1/2",
+  "scheme": "9x16x24_m2006_Q.json.gz",
+  "bytes": 216027,
+  "scheme_file": true,
+  "sha256_factors": "fd7c32673dafb397207397826991734afedfcfdb2c8691f3a05ee28fb4a69140"
+ },
+ {
+  "shape": [
+   9,
+   17,
+   23
+  ],
+  "rank": 2063,
+  "previous": 2097,
+  "gain": 34,
+  "kind": "oblique",
+  "omega": 2.803813349681293,
+  "omega_previous": 2.8098187331044393,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d76\u00d74\u27e9",
+  "folder": "9x17x23_2063_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   9,
+   17,
+   23
+  ],
+  "deletions": "J@10:1|16:-1,K@2:1|3:1|10:1|11:1|14:-1|15:-1",
+  "scheme": "9x17x23_m2063_Q.json.gz",
+  "bytes": 510887,
+  "scheme_file": true,
+  "sha256_factors": "51036dbca98ac466bb641a5ef6bb9b470f81a4a731b66b51c77a4d6bf14badf1"
+ },
+ {
+  "shape": [
+   9,
+   17,
+   29
+  ],
+  "rank": 2608,
+  "previous": 2618,
+  "gain": 10,
+  "kind": "oblique",
+  "omega": 2.8101649168461273,
+  "omega_previous": 2.811532079774818,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d76\u00d75\u27e9",
+  "folder": "9x17x29_2608_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   9,
+   17,
+   29
+  ],
+  "deletions": "J@10:1|16:-1,K@6:1|16:1|21:1",
+  "scheme": "9x17x29_m2608_Q.json.gz",
+  "bytes": 301342,
+  "scheme_file": true,
+  "sha256_factors": "3ea54dc9129248e349b9129395ab7e49a6642a723c826f87aef0a1e90d49e11e"
+ },
+ {
+  "shape": [
+   9,
+   19,
+   29
+  ],
+  "rank": 2943,
+  "previous": 2951,
+  "gain": 8,
+  "kind": "oblique",
+  "omega": 2.8160381494766016,
+  "omega_previous": 2.8169952441997625,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d77\u00d75\u27e9",
+  "folder": "9x19x29_2943_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   29
+  ],
+  "stored_as": [
+   9,
+   19,
+   29
+  ],
+  "deletions": "J@0:1|2:1|3:1|5:1|6:1|14:-1|16:-1|17:-1|19:-1|20:-1,K@13:1|14:-1|23:1|24:-1|28:-1|29:1,J@1:1|2:1|4:1|5:1|6:2|8:2|9:2|11:2|12:2|13:1|15:1|16:1|18:1|19:1",
+  "scheme": "9x19x29_m2943_Q.json.gz",
+  "bytes": 2485544,
+  "scheme_file": true,
+  "sha256_factors": "a0f2ee971124ebf0cb21c721b8bfb2f9b375f5b49f3b21a558208bb68b10c748"
+ },
+ {
+  "shape": [
+   9,
+   20,
+   23
+  ],
+  "rank": 2421,
+  "previous": 2455,
+  "gain": 34,
+  "kind": "oblique",
+  "omega": 2.8067413356060467,
+  "omega_previous": 2.8117648687379604,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d77\u00d74\u27e9",
+  "folder": "9x20x23_2421_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   9,
+   20,
+   23
+  ],
+  "deletions": "J@10:1|17:-1,K@0:1|2:1|3:-1|12:-1|14:-1|15:1|16:-1|18:-1|19:1|20:1|22:1|23:-1",
+  "scheme": "9x20x23_m2421_Q.json.gz",
+  "bytes": 438722,
+  "scheme_file": true,
+  "sha256_factors": "22c10b6be0c9f162ba265de6a908a9a99d79d94528c7f440661991dcc891a8ca"
+ },
+ {
+  "shape": [
+   9,
+   20,
+   24
+  ],
+  "rank": 2466,
+  "previous": 2496,
+  "gain": 30,
+  "kind": "oblique",
+  "omega": 2.799071574916111,
+  "omega_previous": 2.803405118221269,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d77\u00d74\u27e9",
+  "folder": "9x20x24_2466_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   9,
+   20,
+   24
+  ],
+  "deletions": "J@10:1|17:-1",
+  "scheme": "9x20x24_m2466_Q.json.gz",
+  "bytes": 330233,
+  "scheme_file": true,
+  "sha256_factors": "179c755252cc9ed5422b5c2ceb76245b7df141addf311bd6aaecb848196d4015"
+ },
+ {
+  "shape": [
+   9,
+   20,
+   29
+  ],
+  "rank": 3041,
+  "previous": 3042,
+  "gain": 1,
+  "kind": "oblique",
+  "omega": 2.810644260160793,
+  "omega_previous": 2.810759485197061,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d77\u00d75\u27e9",
+  "folder": "9x20x29_3041_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5
+  ],
+  "stored_as": [
+   9,
+   20,
+   29
+  ],
+  "deletions": "J@0:1|2:1|3:1|5:1|6:1|14:-1|16:-1|17:-1|19:-1|20:-1,K@13:1|14:-1|23:1|24:-1|28:-1|29:1",
+  "scheme": "9x20x29_m3041_Q.json.gz",
+  "bytes": 2268986,
+  "scheme_file": true,
+  "sha256_factors": "e79353efff861c301cade295a2d4ab0404c4fdab6e346598f0150b834f726713"
+ },
+ {
+  "shape": [
+   9,
+   21,
+   22
+  ],
+  "rank": 2438,
+  "previous": 2475,
+  "gain": 37,
+  "kind": "oblique",
+  "omega": 2.8077992392343143,
+  "omega_previous": 2.8132220445333065,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d77\u00d74\u27e9",
+  "folder": "9x21x22_2438_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   9,
+   21,
+   22
+  ],
+  "deletions": "K0,K@3:1|4:-1|5:1|6:-1|7:1|8:-1|9:1|10:-1|11:1|12:-1|13:1|14:-1|19:-1|20:1|21:-1|22:1",
+  "scheme": "9x21x22_m2438_Q.json.gz",
+  "bytes": 921172,
+  "scheme_file": true,
+  "sha256_factors": "b2d37191180cd7c15000818f27f281ed7d5eac7ebcf630f3c79e6681f5bf2b5c"
+ },
+ {
+  "shape": [
+   9,
+   21,
+   23
+  ],
+  "rank": 2490,
+  "previous": 2499,
+  "gain": 9,
+  "kind": "oblique",
+  "omega": 2.800458208317249,
+  "omega_previous": 2.8017502594627453,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d77\u00d74\u27e9",
+  "folder": "9x21x23_2490_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   9,
+   21,
+   23
+  ],
+  "deletions": "K0",
+  "scheme": "9x21x23_m2490_Q.json.gz",
+  "bytes": 432009,
+  "scheme_file": true,
+  "sha256_factors": "5e72fbdf6455666ab40dbe6dceda9c527eb5b892bce35da49182dcdb9f7af43a"
+ },
+ {
+  "shape": [
+   9,
+   21,
+   29
+  ],
+  "rank": 3121,
+  "previous": 3136,
+  "gain": 15,
+  "kind": "oblique",
+  "omega": 2.803764211802228,
+  "omega_previous": 2.805435003533371,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d77\u00d75\u27e9",
+  "folder": "9x21x29_3121_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   9,
+   21,
+   29
+  ],
+  "deletions": "K0",
+  "scheme": "9x21x29_m3121_Q.json.gz",
+  "bytes": 1275900,
+  "scheme_file": true,
+  "sha256_factors": "7bfbcc0f788af677bc43e66a55941cf1e383f47036bc8caa9d2516dc6e66ea8e"
+ },
+ {
+  "shape": [
+   9,
+   22,
+   29
+  ],
+  "rank": 3348,
+  "previous": 3397,
+  "gain": 49,
+  "kind": "oblique",
+  "omega": 2.8130296881596903,
+  "omega_previous": 2.818065595166,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d78\u00d75\u27e9",
+  "folder": "9x22x29_3348_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5
+  ],
+  "stored_as": [
+   9,
+   22,
+   29
+  ],
+  "deletions": "J@13:1|21:-1,K@4:1|9:1|29:1,J@5:1|20:1/2",
+  "scheme": "9x22x29_m3348_Q.json.gz",
+  "bytes": 449083,
+  "scheme_file": true,
+  "sha256_factors": "2476b7ce8a7f245681ba92756e5a6dd3e79bcbe1491644b6cbc365daf16dcc76"
+ },
+ {
+  "shape": [
+   9,
+   22,
+   30
+  ],
+  "rank": 3402,
+  "previous": 3430,
+  "gain": 28,
+  "kind": "oblique",
+  "omega": 2.8075788289293224,
+  "omega_previous": 2.810408727349479,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d78\u00d75\u27e9",
+  "folder": "9x22x30_3402_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5
+  ],
+  "stored_as": [
+   9,
+   22,
+   30
+  ],
+  "deletions": "J@13:1|21:-1,J@5:1|20:1/2",
+  "scheme": "9x22x30_m3402_Q.json.gz",
+  "bytes": 351178,
+  "scheme_file": true,
+  "sha256_factors": "d8d54c1dd12430963f44c2dcfd793940b17eb117df7006e5e43cb2ce606f1c7f"
+ },
+ {
+  "shape": [
+   9,
+   23,
+   23
+  ],
+  "rank": 2790,
+  "previous": 2821,
+  "gain": 31,
+  "kind": "oblique",
+  "omega": 2.810674530577282,
+  "omega_previous": 2.8145891119091115,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e83\u00d76\u00d74\u27e9",
+  "folder": "9x23x23_2790_rational",
+  "ring": "rational",
+  "primes": [
+   3
+  ],
+  "stored_as": [
+   9,
+   23,
+   23
+  ],
+  "deletions": "J@19:1|20:1|22:1,K@16:1|19:-1",
+  "scheme": "9x23x23_m2790_Q.json.gz",
+  "bytes": 239534,
+  "scheme_file": true,
+  "sha256_factors": "36b4f974a9495b27d027f2ee2ce5714e26bebfe631ae93b37e46c4cb9eef1d3e"
+ },
+ {
+  "shape": [
+   9,
+   23,
+   24
+  ],
+  "rank": 2853,
+  "previous": 2856,
+  "gain": 3,
+  "kind": "oblique",
+  "omega": 2.804490274762739,
+  "omega_previous": 2.8048607366323433,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e83\u00d76\u00d74\u27e9",
+  "folder": "9x23x24_2853_integer",
+  "ring": "integer",
+  "primes": [],
+  "stored_as": [
+   9,
+   24,
+   23
+  ],
+  "deletions": "K@16:1|19:-1",
+  "scheme": "9x23x24_m2853_Q.json.gz",
+  "bytes": 227877,
+  "scheme_file": true,
+  "sha256_factors": "e545bded14605b08a6eb218a2f6c01ad3e46ecb6de3c2df632c1d272c5cc3017"
+ },
+ {
+  "shape": [
+   9,
+   23,
+   28
+  ],
+  "rank": 3330,
+  "previous": 3390,
+  "gain": 60,
+  "kind": "oblique",
+  "omega": 2.808124422666489,
+  "omega_previous": 2.814307149313216,
+  "source": "product \u27e83\u00d76\u00d74\u27e9 \u2297 \u27e83\u00d74\u00d77\u27e9",
+  "folder": "9x23x28_3330_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   9,
+   23,
+   28
+  ],
+  "deletions": "J@13:1|15:1|17:1|19:1",
+  "scheme": "9x23x28_m3330_Q.json.gz",
+  "bytes": 332718,
+  "scheme_file": true,
+  "sha256_factors": "d66d42c77c74a9d14d4ba0111ffc5fc76f04a7ea299ab7925cf1daa43f98d01d"
+ },
+ {
+  "shape": [
+   9,
+   23,
+   29
+  ],
+  "rank": 3462,
+  "previous": 3504,
+  "gain": 42,
+  "kind": "oblique",
+  "omega": 2.810202771598346,
+  "omega_previous": 2.814360942650575,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d78\u00d75\u27e9",
+  "folder": "9x23x29_3462_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   9,
+   23,
+   29
+  ],
+  "deletions": "J@13:1|21:-1,K@4:1|9:1|29:1",
+  "scheme": "9x23x29_m3462_Q.json.gz",
+  "bytes": 473468,
+  "scheme_file": true,
+  "sha256_factors": "1eb7ae4f57f8c026cd666a652177eec127c1831f481f65f080f7ba9d59f42b91"
+ },
+ {
+  "shape": [
+   9,
+   23,
+   30
+  ],
+  "rank": 3519,
+  "previous": 3580,
+  "gain": 61,
+  "kind": "oblique",
+  "omega": 2.80490399968466,
+  "omega_previous": 2.8108071736088025,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d78\u00d75\u27e9",
+  "folder": "9x23x30_3519_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   9,
+   23,
+   30
+  ],
+  "deletions": "J@15:1|23:-1",
+  "scheme": "9x23x30_m3519_Q.json.gz",
+  "bytes": 386402,
+  "scheme_file": true,
+  "sha256_factors": "df0868dd5b12bc2d792bce2af6ba893a19b90ecc1ee80778dbe7479b02514eab"
+ },
+ {
+  "shape": [
+   9,
+   25,
+   29
+  ],
+  "rank": 3788,
+  "previous": 3821,
+  "gain": 33,
+  "kind": "oblique",
+  "omega": 2.8142622408772007,
+  "omega_previous": 2.8172248738650447,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d79\u00d75\u27e9",
+  "folder": "9x25x29_3788_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5
+  ],
+  "stored_as": [
+   9,
+   25,
+   29
+  ],
+  "deletions": "J@17:1|26:-1,K@2:1|12:1|17:-1,J@8:1|25:-1/2",
+  "scheme": "9x25x29_m3788_Q.json.gz",
+  "bytes": 501916,
+  "scheme_file": true,
+  "sha256_factors": "79078f8d62801d266a6ece6592c48cf5f9f18c413ebce782c0121c612c2aa0df"
+ },
+ {
+  "shape": [
+   9,
+   25,
+   30
+  ],
+  "rank": 3838,
+  "previous": 3870,
+  "gain": 32,
+  "kind": "oblique",
+  "omega": 2.807903355039685,
+  "omega_previous": 2.8107284074513346,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d79\u00d75\u27e9",
+  "folder": "9x25x30_3838_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5
+  ],
+  "stored_as": [
+   9,
+   25,
+   30
+  ],
+  "deletions": "J@17:1|26:-1,J@8:1|25:1/2",
+  "scheme": "9x25x30_m3838_Q.json.gz",
+  "bytes": 414680,
+  "scheme_file": true,
+  "sha256_factors": "03c8f9b6aea05298168b745862223714196dab5af8942c2f7d542e6c3866acce"
+ },
+ {
+  "shape": [
+   9,
+   26,
+   29
+  ],
+  "rank": 3928,
+  "previous": 3964,
+  "gain": 36,
+  "kind": "oblique",
+  "omega": 2.8140921409406747,
+  "omega_previous": 2.8171943585815544,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d79\u00d75\u27e9",
+  "folder": "9x26x29_3928_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   9,
+   26,
+   29
+  ],
+  "deletions": "J@17:1|26:-1,K@2:1|12:1|17:-1",
+  "scheme": "9x26x29_m3928_Q.json.gz",
+  "bytes": 535860,
+  "scheme_file": true,
+  "sha256_factors": "9d25f2a8223617256e4fd71d861b4a9dec50654ccd67d8dd01e9bc37d89e8ea6"
+ },
+ {
+  "shape": [
+   9,
+   26,
+   30
+  ],
+  "rank": 3981,
+  "previous": 4020,
+  "gain": 39,
+  "kind": "oblique",
+  "omega": 2.8078601063576816,
+  "omega_previous": 2.8111623718978134,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d79\u00d75\u27e9",
+  "folder": "9x26x30_3981_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   9,
+   26,
+   30
+  ],
+  "deletions": "J@17:1|26:-1",
+  "scheme": "9x26x30_m3981_Q.json.gz",
+  "bytes": 445489,
+  "scheme_file": true,
+  "sha256_factors": "f8395efa45aaf131ca6eb723ed8504a7e9e03d75ad48fb6452432df6da6b8973"
+ },
+ {
+  "shape": [
+   9,
+   27,
+   29
+  ],
+  "rank": 4041,
+  "previous": 4044,
+  "gain": 3,
+  "kind": "oblique",
+  "omega": 2.8117085605827725,
+  "omega_previous": 2.811959830945466,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e83\u00d79\u00d75\u27e9",
+  "folder": "9x27x29_4041_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   9,
+   27,
+   29
+  ],
+  "deletions": "K0",
+  "scheme": "9x27x29_m4041_Q.json.gz",
+  "bytes": 504604,
+  "scheme_file": true,
+  "sha256_factors": "993ccda92e37d271c5ea6b18d523c81ca73deabaa7290dfa4e92a383f6486a1f"
+ },
+ {
+  "shape": [
+   9,
+   29,
+   31
+  ],
+  "rank": 4685,
+  "previous": 4743,
+  "gain": 58,
+  "kind": "oblique",
+  "omega": 2.817840988515135,
+  "omega_previous": 2.821942979112636,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e83\u00d78\u00d75\u27e9",
+  "folder": "9x29x31_4685_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   9,
+   31,
+   29
+  ],
+  "deletions": "K@14:1|24:1,J@23:1|31:-1",
+  "scheme": "9x29x31_m4685_Q.json.gz",
+  "bytes": 332717,
+  "scheme_file": true,
+  "sha256_factors": "1fd803f0b5a2976182d778bff4b63859db20a840fcd5013bcb2051d07f16190f"
+ },
+ {
+  "shape": [
+   9,
+   29,
+   32
+  ],
+  "rank": 4769,
+  "previous": 4830,
+  "gain": 61,
+  "kind": "oblique",
+  "omega": 2.813837712049416,
+  "omega_previous": 2.8180601265342013,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e83\u00d78\u00d75\u27e9",
+  "folder": "9x29x32_4769_integer",
+  "ring": "integer",
+  "primes": [],
+  "stored_as": [
+   9,
+   32,
+   29
+  ],
+  "deletions": "K@14:1|24:1",
+  "scheme": "9x29x32_m4769_Q.json.gz",
+  "bytes": 329209,
+  "scheme_file": true,
+  "sha256_factors": "2fafc813dcfa043beeec1b61307632d69afe55ecf68c2a0c69bd535558984c32"
+ },
+ {
+  "shape": [
+   9,
+   30,
+   31
+  ],
+  "rank": 4779,
+  "previous": 4798,
+  "gain": 19,
+  "kind": "oblique",
+  "omega": 2.8138627619402845,
+  "omega_previous": 2.815180631209601,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e83\u00d78\u00d75\u27e9",
+  "folder": "9x30x31_4779_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   9,
+   31,
+   30
+  ],
+  "deletions": "J@21:1|29:-1",
+  "scheme": "9x30x31_m4779_Q.json.gz",
+  "bytes": 349915,
+  "scheme_file": true,
+  "sha256_factors": "ac7b580bb9e5cc4aed18915165170cf8ceff56a8f7620eef817a5df724b4aea2"
+ },
+ {
+  "shape": [
+   11,
+   12,
+   23
+  ],
+  "rank": 1815,
+  "previous": 1830,
+  "gain": 15,
+  "kind": "oblique",
+  "omega": 2.8075194344548815,
+  "omega_previous": 2.810598829002427,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e84\u00d74\u00d74\u27e9",
+  "folder": "11x12x23_1815_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   11,
+   12,
+   23
+  ],
+  "deletions": "I@5:1|6:1|7:-1|9:-1|10:-1|11:1,K@1:1|5:-1|13:-1",
+  "scheme": "11x12x23_m1815_Q.json.gz",
+  "bytes": 291391,
+  "scheme_file": true,
+  "sha256_factors": "9d2b19b7df443c40966e5802225f5e4f6a64e951314e04929c0eac462aedd054"
+ },
+ {
+  "shape": [
+   11,
+   12,
+   24
+  ],
+  "rank": 1848,
+  "previous": 1870,
+  "gain": 22,
+  "kind": "oblique",
+  "omega": 2.7994022530908778,
+  "omega_previous": 2.8038066704417384,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e84\u00d74\u00d74\u27e9",
+  "folder": "11x12x24_1848_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   12,
+   11,
+   24
+  ],
+  "deletions": "J@5:1|6:-1|9:-1|10:1",
+  "scheme": "11x12x24_m1848_Q.json.gz",
+  "bytes": 308887,
+  "scheme_file": true,
+  "sha256_factors": "ff7d07b4631545f7acf743c5db75c7f9c4239847269c261a5c836e1f83a42d6b"
+ },
+ {
+  "shape": [
+   11,
+   12,
+   30
+  ],
+  "rank": 2341,
+  "previous": 2360,
+  "gain": 19,
+  "kind": "oblique",
+  "omega": 2.8096333120810293,
+  "omega_previous": 2.8125606773179865,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e84\u00d74\u00d75\u27e9",
+  "folder": "11x12x30_2341_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   12,
+   11,
+   30
+  ],
+  "deletions": "J@2:1|3:-1|10:-1|11:1",
+  "scheme": "11x12x30_m2341_Q.json.gz",
+  "bytes": 299693,
+  "scheme_file": true,
+  "sha256_factors": "8183f51f71e0d4aa73e1c1d8d109d69bcded2dc0ba17651e46c89ebb5299ae37"
+ },
+ {
+  "shape": [
+   11,
+   15,
+   29
+  ],
+  "rank": 2856,
+  "previous": 2876,
+  "gain": 20,
+  "kind": "oblique",
+  "omega": 2.8172845684717474,
+  "omega_previous": 2.819755309643108,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e84\u00d75\u00d75\u27e9",
+  "folder": "11x15x29_2856_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   11,
+   15,
+   29
+  ],
+  "deletions": "I@4:1|8:-1,K@0:1|5:-1|15:-1",
+  "scheme": "11x15x29_m2856_Q.json.gz",
+  "bytes": 320389,
+  "scheme_file": true,
+  "sha256_factors": "c2bae6ef27bf6022abf7e7fa2945d454bc6939e3ce464451a0a9afe6b8aba486"
+ },
+ {
+  "shape": [
+   11,
+   16,
+   22
+  ],
+  "rank": 2357,
+  "previous": 2360,
+  "gain": 3,
+  "kind": "oblique",
+  "omega": 2.8197494560257628,
+  "omega_previous": 2.8202113543534395,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e84\u00d74\u00d74\u27e9",
+  "folder": "11x16x22_2357_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   11,
+   16,
+   22
+  ],
+  "deletions": "K@16:1|17:1|18:1,K@16:1|17:2|18:-1,I@0:1|2:1|3:1|4:1|6:1|7:1|8:1|10:1|11:1",
+  "scheme": "11x16x22_m2357_Q.json.gz",
+  "bytes": 289406,
+  "scheme_file": true,
+  "sha256_factors": "834079c73b69b926d4f483347e794227bccf2467617b2679c1eded57da2ba220"
+ },
+ {
+  "shape": [
+   11,
+   17,
+   18
+  ],
+  "rank": 2042,
+  "previous": 2043,
+  "gain": 1,
+  "kind": "oblique",
+  "omega": 2.815380194386736,
+  "omega_previous": 2.815561046671204,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e84\u00d76\u00d73\u27e9",
+  "folder": "11x17x18_2042_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   11,
+   17,
+   18
+  ],
+  "deletions": "I@5:1|9:-1,J@5:1|11:1",
+  "scheme": "11x17x18_m2042_Q.json.gz",
+  "bytes": 251799,
+  "scheme_file": true,
+  "sha256_factors": "1bca64089e5f140d3fa9c5f4fceb29b1809b9a1463429b8a76a1132863c8f4ca"
+ },
+ {
+  "shape": [
+   11,
+   17,
+   21
+  ],
+  "rank": 2371,
+  "previous": 2425,
+  "gain": 54,
+  "kind": "oblique",
+  "omega": 2.817090455633537,
+  "omega_previous": 2.8252540810384135,
+  "source": "product \u27e83\u00d76\u00d73\u27e9 \u2297 \u27e84\u00d73\u00d77\u27e9",
+  "folder": "11x17x21_2371_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   11,
+   17,
+   21
+  ],
+  "deletions": "I@0:1|2:1|3:-1|8:-1|10:-1|11:1,J@7:1|13:1|16:1",
+  "scheme": "11x17x21_m2371_Q.json.gz",
+  "bytes": 431672,
+  "scheme_file": true,
+  "sha256_factors": "1d5926174b1c03e5ae911c2188dff40fcc2c7d20e779ef322025b2cc310a7c94"
+ },
+ {
+  "shape": [
+   11,
+   18,
+   21
+  ],
+  "rank": 2439,
+  "previous": 2443,
+  "gain": 4,
+  "kind": "oblique",
+  "omega": 2.8079468806128434,
+  "omega_previous": 2.808536841410976,
+  "source": "product \u27e83\u00d76\u00d73\u27e9 \u2297 \u27e84\u00d73\u00d77\u27e9",
+  "folder": "11x18x21_2439_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   11,
+   18,
+   21
+  ],
+  "deletions": "I@4:1|6:-1|7:-1|8:-1|10:1|11:1",
+  "scheme": "11x18x21_m2439_Q.json.gz",
+  "bytes": 355008,
+  "scheme_file": true,
+  "sha256_factors": "4d06f5b344e947614d8dd6c7d78b728406d6f700e9d10b1894d6768724a44fa7"
+ },
+ {
+  "shape": [
+   12,
+   12,
+   23
+  ],
+  "rank": 1896,
+  "previous": 1904,
+  "gain": 8,
+  "kind": "oblique",
+  "omega": 2.793540529477831,
+  "omega_previous": 2.795098964809849,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e84\u00d74\u00d74\u27e9",
+  "folder": "12x12x23_1896_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   12,
+   12,
+   23
+  ],
+  "deletions": "K0",
+  "scheme": "12x12x23_m1896_Q.json.gz",
+  "bytes": 270736,
+  "scheme_file": true,
+  "sha256_factors": "36bb7d6670e2ff9a6c4152688828accc9ab78242f775505e866f7949f4e0d45b"
+ },
+ {
+  "shape": [
+   12,
+   14,
+   29
+  ],
+  "rank": 2896,
+  "previous": 2898,
+  "gain": 2,
+  "kind": "oblique",
+  "omega": 2.8162201837321317,
+  "omega_previous": 2.81646409431449,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e84\u00d75\u00d75\u27e9",
+  "folder": "12x14x29_2896_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   12,
+   14,
+   29
+  ],
+  "deletions": "K0,J@5:1|10:-1",
+  "scheme": "12x14x29_m2896_Q.json.gz",
+  "bytes": 332791,
+  "scheme_file": true,
+  "sha256_factors": "2fd3a161a90b0d309662d143c1f1b594ae50da3f92dc9af385a8d090bcf6a159"
+ },
+ {
+  "shape": [
+   12,
+   15,
+   17
+  ],
+  "rank": 1834,
+  "previous": 1836,
+  "gain": 2,
+  "kind": "oblique",
+  "omega": 2.808657605173011,
+  "omega_previous": 2.8090649918858097,
+  "source": "product \u27e82\u00d75\u00d76\u27e9 \u2297 \u27e86\u00d73\u00d73\u27e9",
+  "folder": "12x15x17_1834_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   12,
+   15,
+   17
+  ],
+  "deletions": "K@12:1|13:1",
+  "scheme": "12x15x17_m1834_Q.json.gz",
+  "bytes": 118422,
+  "scheme_file": true,
+  "sha256_factors": "c63f88c80657df860f8c4e75858c21573109849e3852e6863d0496e1f482eb17"
+ },
+ {
+  "shape": [
+   12,
+   15,
+   29
+  ],
+  "rank": 3007,
+  "previous": 3008,
+  "gain": 1,
+  "kind": "oblique",
+  "omega": 2.8067038958603487,
+  "omega_previous": 2.806820423523817,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e84\u00d75\u00d75\u27e9",
+  "folder": "12x15x29_3007_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   12,
+   15,
+   29
+  ],
+  "deletions": "K0",
+  "scheme": "12x15x29_m3007_Q.json.gz",
+  "bytes": 348911,
+  "scheme_file": true,
+  "sha256_factors": "da4392be127dde667902abdf3ebfd0ba941a708278aa25515c0d824b630aba8c"
+ },
+ {
+  "shape": [
+   12,
+   16,
+   23
+  ],
+  "rank": 2536,
+  "previous": 2552,
+  "gain": 16,
+  "kind": "oblique",
+  "omega": 2.801746588654533,
+  "omega_previous": 2.8039946537241915,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e84\u00d74\u00d74\u27e9",
+  "folder": "12x16x23_2536_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   12,
+   16,
+   23
+  ],
+  "deletions": "K@16:1|18:-1|19:1",
+  "scheme": "12x16x23_m2536_Q.json.gz",
+  "bytes": 217470,
+  "scheme_file": true,
+  "sha256_factors": "eaf7201e31de4fdb00ca5b11222174893cc3d96ba0855468d044bc1bf53b5b8f"
+ },
+ {
+  "shape": [
+   12,
+   17,
+   17
+  ],
+  "rank": 2057,
+  "previous": 2058,
+  "gain": 1,
+  "kind": "oblique",
+  "omega": 2.807762941375915,
+  "omega_previous": 2.807941817660649,
+  "source": "product \u27e83\u00d73\u00d76\u27e9 \u2297 \u27e84\u00d76\u00d73\u27e9",
+  "folder": "12x17x17_2057_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3
+  ],
+  "stored_as": [
+   12,
+   17,
+   17
+  ],
+  "deletions": "J@11:1|17:-1,K@3:1|9:-1|12:-1",
+  "scheme": "12x17x17_m2057_Q.json.gz",
+  "bytes": 272932,
+  "scheme_file": true,
+  "sha256_factors": "babaee831a40c757eb113896021aae37bffb880bb2e32b096178964cb9fe8aaa"
+ },
+ {
+  "shape": [
+   12,
+   17,
+   20
+  ],
+  "rank": 2398,
+  "previous": 2421,
+  "gain": 23,
+  "kind": "oblique",
+  "omega": 2.808225387684066,
+  "omega_previous": 2.8116698636178143,
+  "source": "product \u27e83\u00d76\u00d73\u27e9 \u2297 \u27e84\u00d73\u00d77\u27e9",
+  "folder": "12x17x20_2398_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   12,
+   17,
+   20
+  ],
+  "deletions": "K@13:1|20:-1,J@1:1|4:-1|7:1|13:-1",
+  "scheme": "12x17x20_m2398_Q.json.gz",
+  "bytes": 262166,
+  "scheme_file": true,
+  "sha256_factors": "c77a2f560f6475f87ed9416b527b5a845f38f7b3411d24067c747aa3538175ae"
+ },
+ {
+  "shape": [
+   12,
+   17,
+   23
+  ],
+  "rank": 2771,
+  "previous": 2779,
+  "gain": 8,
+  "kind": "oblique",
+  "omega": 2.8131033714663065,
+  "omega_previous": 2.814126443305636,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e84\u00d76\u00d73\u27e9",
+  "folder": "12x17x23_2771_rational",
+  "ring": "rational",
+  "primes": [
+   3
+  ],
+  "stored_as": [
+   12,
+   23,
+   17
+  ],
+  "deletions": "K@10:1|13:1,J@19:1|20:-1|23:-1",
+  "scheme": "12x17x23_m2771_Q.json.gz",
+  "bytes": 208020,
+  "scheme_file": true,
+  "sha256_factors": "8cd61345ea62391529d1667200938e6938c1fd138b8cab3e2cd4abfbe80761a4"
+ },
+ {
+  "shape": [
+   12,
+   17,
+   24
+  ],
+  "rank": 2832,
+  "previous": 2846,
+  "gain": 14,
+  "kind": "oblique",
+  "omega": 2.8067005051780693,
+  "omega_previous": 2.808441756218207,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e84\u00d76\u00d73\u27e9",
+  "folder": "12x17x24_2832_integer",
+  "ring": "integer",
+  "primes": [],
+  "stored_as": [
+   12,
+   24,
+   17
+  ],
+  "deletions": "K@12:1|13:-1",
+  "scheme": "12x17x24_m2832_Q.json.gz",
+  "bytes": 211883,
+  "scheme_file": true,
+  "sha256_factors": "abaebf3a82690aae965c2ce9bc2a21c9985492697671a460d2bd086184c18287"
+ },
+ {
+  "shape": [
+   13,
+   14,
+   15
+  ],
+  "rank": 1643,
+  "previous": 1644,
+  "gain": 1,
+  "kind": "oblique",
+  "omega": 2.807466840550509,
+  "omega_previous": 2.807697548287115,
+  "source": "catalog \u27e815\u00d715\u00d715:1977\u27e9",
+  "folder": "13x14x15_1643_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   17
+  ],
+  "stored_as": [
+   13,
+   14,
+   15
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:-5|8:1|9:1|10:1|11:1|12:1|13:1|14:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:-5|8:1|9:1|10:1|11:1|12:1|13:1|14:1,I@3:1|11:1",
+  "scheme": "13x14x15_m1643_Q.json.gz",
+  "bytes": 172115,
+  "scheme_file": true,
+  "sha256_factors": "af11ade7319c964ba8a085a6d23b1c693e65f18a1fed498e0a82bcb87d54da66"
+ },
+ {
+  "shape": [
+   15,
+   17,
+   28
+  ],
+  "rank": 4140,
+  "previous": 4146,
+  "gain": 6,
+  "kind": "oblique",
+  "omega": 2.815737099029728,
+  "omega_previous": 2.816226724788451,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e85\u00d77\u00d73\u27e9",
+  "folder": "15x17x28_4140_integer",
+  "ring": "integer",
+  "primes": [],
+  "stored_as": [
+   15,
+   28,
+   17
+  ],
+  "deletions": "K@3:1|15:1",
+  "scheme": "15x17x28_m4140_Q.json.gz",
+  "bytes": 569472,
+  "scheme_file": true,
+  "sha256_factors": "e79228a642a9cedc03bc30ab74bb561a4c2cbdda6ae56b804c72f2adb4ad6db3"
+ },
+ {
+  "shape": [
+   15,
+   19,
+   19
+  ],
+  "rank": 3175,
+  "previous": 3229,
+  "gain": 54,
+  "kind": "oblique",
+  "omega": 2.8137013925646044,
+  "omega_previous": 2.8195865852004087,
+  "source": "LITA \u27e819\u00d719\u00d719:3633\u27e9",
+  "folder": "15x19x19_3175_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   7
+  ],
+  "stored_as": [
+   15,
+   19,
+   19
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:-7|10:1|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1,I@4:1|14:-1,I@1:1|10:-1,I@1:1|10:-1",
+  "scheme": "15x19x19_m3175_Q.json.gz",
+  "bytes": 284612,
+  "scheme_file": true,
+  "sha256_factors": "9d24c85ecd1b5b660c690f7cde994be7acc7d6319440dc353214ff31df268e2b"
+ },
+ {
+  "shape": [
+   15,
+   23,
+   28
+  ],
+  "rank": 5488,
+  "previous": 5526,
+  "gain": 38,
+  "kind": "oblique",
+  "omega": 2.8151334254174127,
+  "omega_previous": 2.8173894819417518,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e85\u00d77\u00d74\u27e9",
+  "folder": "15x23x28_5488_integer",
+  "ring": "integer",
+  "primes": [],
+  "stored_as": [
+   15,
+   28,
+   23
+  ],
+  "deletions": "K@5:1|21:1",
+  "scheme": "15x23x28_m5488_Q.json.gz",
+  "bytes": 365753,
+  "scheme_file": true,
+  "sha256_factors": "d1e0250a9f22b9f30a3735fe857f1d155254b47d3dbd54ee6edc4df53096466a"
+ },
+ {
+  "shape": [
+   15,
+   28,
+   29
+  ],
+  "rank": 6733,
+  "previous": 6766,
+  "gain": 33,
+  "kind": "oblique",
+  "omega": 2.81096850339994,
+  "omega_previous": 2.8125276533956565,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e85\u00d77\u00d75\u27e9",
+  "folder": "15x28x29_6733_integer",
+  "ring": "integer",
+  "primes": [],
+  "stored_as": [
+   15,
+   28,
+   29
+  ],
+  "deletions": "K@10:1|20:1",
+  "scheme": "15x28x29_m6733_Q.json.gz",
+  "bytes": 575376,
+  "scheme_file": true,
+  "sha256_factors": "cb069ef21496820ae1f1912cea7cf70046ef24e6b075e9f6406bec12be546d6a"
+ },
+ {
+  "shape": [
+   15,
+   29,
+   31
+  ],
+  "rank": 7517,
+  "previous": 7555,
+  "gain": 38,
+  "kind": "oblique",
+  "omega": 2.8156303433945977,
+  "omega_previous": 2.8172211405844076,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e85\u00d78\u00d75\u27e9",
+  "folder": "15x29x31_7517_dyadic",
+  "ring": "dyadic",
+  "primes": [
+   2
+  ],
+  "stored_as": [
+   15,
+   31,
+   29
+  ],
+  "deletions": "K@0:1|2:-1|4:1,J@17:1|19:-1|25:-1|27:1",
+  "scheme": "15x29x31_m7517_Q.json.gz",
+  "bytes": 754760,
+  "scheme_file": true,
+  "sha256_factors": "ab761e1dadd95fa6427265de9208ab00dfed9678c8de15118252b1e881fba85b"
+ },
+ {
+  "shape": [
+   15,
+   29,
+   32
+  ],
+  "rank": 7636,
+  "previous": 7720,
+  "gain": 84,
+  "kind": "oblique",
+  "omega": 2.811199792684918,
+  "omega_previous": 2.814639798204939,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e85\u00d78\u00d75\u27e9",
+  "folder": "15x29x32_7636_integer",
+  "ring": "integer",
+  "primes": [],
+  "stored_as": [
+   15,
+   32,
+   29
+  ],
+  "deletions": "K@10:1|12:-1|14:1|20:1|22:-1|24:1",
+  "scheme": "15x29x32_m7636_Q.json.gz",
+  "bytes": 689047,
+  "scheme_file": true,
+  "sha256_factors": "613085965ebc661e73fb7ba51e9a00de597e32ac48c1cd15e6276532464a54cf"
+ },
+ {
+  "shape": [
+   16,
+   18,
+   19
+  ],
+  "rank": 3068,
+  "previous": 3102,
+  "gain": 34,
+  "kind": "oblique",
+  "omega": 2.7983299254724714,
+  "omega_previous": 2.802171218525541,
+  "source": "LITA \u27e819\u00d719\u00d719:3633\u27e9",
+  "folder": "16x18x19_3068_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   7
+  ],
+  "stored_as": [
+   16,
+   18,
+   19
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:-7|10:1|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:-7|10:1|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1,I@6:1|16:1,I@9:1|15:-1",
+  "scheme": "16x18x19_m3068_Q.json.gz",
+  "bytes": 431767,
+  "scheme_file": true,
+  "sha256_factors": "1a8ec27970b2906f12dc12adb0f02193587fd5d54e6d7cfff48c61fdaf18a0d1"
+ },
+ {
+  "shape": [
+   17,
+   17,
+   18
+  ],
+  "rank": 2887,
+  "previous": 2905,
+  "gain": 18,
+  "kind": "oblique",
+  "omega": 2.7935587930248635,
+  "omega_previous": 2.7957379338550328,
+  "source": "LITA \u27e819\u00d719\u00d719:3633\u27e9",
+  "folder": "17x17x18_2887_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   7
+  ],
+  "stored_as": [
+   17,
+   18,
+   17
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:-7|10:1|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:-7|10:1|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1,I@6:1|16:1,K@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:-7|10:1|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1,K@0:1|10:1",
+  "scheme": "17x17x18_m2887_Q.json.gz",
+  "bytes": 386210,
+  "scheme_file": true,
+  "sha256_factors": "80149fcdf7876fe9bd441517b8a9e2f3c9b0d7105431f331412ac9c70cf72808"
+ },
+ {
+  "shape": [
+   17,
+   17,
+   19
+  ],
+  "rank": 3064,
+  "previous": 3106,
+  "gain": 42,
+  "kind": "oblique",
+  "omega": 2.7967489591777315,
+  "omega_previous": 2.8014922010447663,
+  "source": "LITA \u27e819\u00d719\u00d719:3633\u27e9",
+  "folder": "17x17x19_3064_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   7
+  ],
+  "stored_as": [
+   17,
+   17,
+   19
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:-7|10:1|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:-7|10:1|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1,I@6:1|16:1,J@1:1|11:-1",
+  "scheme": "17x17x19_m3064_Q.json.gz",
+  "bytes": 393094,
+  "scheme_file": true,
+  "sha256_factors": "c389eb003b87f38bdac8f05743725043a28404fceb6c8c876a16c0946eb34777"
+ },
+ {
+  "shape": [
+   17,
+   20,
+   20
+  ],
+  "rank": 3771,
+  "previous": 3779,
+  "gain": 8,
+  "kind": "oblique",
+  "omega": 2.7995680744915914,
+  "omega_previous": 2.8002885107898683,
+  "source": "LITA \u27e820\u00d720\u00d720:3994\u27e9",
+  "folder": "17x20x20_3771_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   7,
+   29
+  ],
+  "stored_as": [
+   17,
+   20,
+   20
+  ],
+  "deletions": "I@1:1|11:1,I@0:1|9:-1,I@0:1|8:-1/2",
+  "scheme": "17x20x20_m3771_Q.json.gz",
+  "bytes": 2274083,
+  "scheme_file": true,
+  "sha256_factors": "edb48f10ba28f18edcb42e74c933a58e8ea565d2f4f8242f8bccd3df9489a88d"
+ },
+ {
+  "shape": [
+   17,
+   20,
+   21
+  ],
+  "rank": 3973,
+  "previous": 3997,
+  "gain": 24,
+  "kind": "oblique",
+  "omega": 2.801816619207858,
+  "omega_previous": 2.8038527801065625,
+  "source": "LITA \u27e821\u00d721\u00d721:4723\u27e9",
+  "folder": "17x20x21_3973_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   7,
+   29
+  ],
+  "stored_as": [
+   17,
+   20,
+   21
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:-8|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:-8|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1,I@3:1|14:1,I@13:1|14:-1,I@10:1|13:-1",
+  "scheme": "17x20x21_m3973_Q.json.gz",
+  "bytes": 540527,
+  "scheme_file": true,
+  "sha256_factors": "25df5569945b809ce3e06124a73eb46105fa7654febc2215ab9429e9eca2e610"
+ },
+ {
+  "shape": [
+   17,
+   21,
+   21
+  ],
+  "rank": 4197,
+  "previous": 4258,
+  "gain": 61,
+  "kind": "oblique",
+  "omega": 2.8049374019792324,
+  "omega_previous": 2.8097891721583204,
+  "source": "LITA \u27e821\u00d721\u00d721:4723\u27e9",
+  "folder": "17x21x21_4197_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   7,
+   29
+  ],
+  "stored_as": [
+   17,
+   21,
+   21
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:-8|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1,I@8:1|19:-1,I@5:1|15:-1,I@5:1|15:-1",
+  "scheme": "17x21x21_m4197_Q.json.gz",
+  "bytes": 483379,
+  "scheme_file": true,
+  "sha256_factors": "fa057b192296fe4206757af435d251327b788e6c05a083e270465a9ca0c23042"
+ },
+ {
+  "shape": [
+   18,
+   20,
+   21
+  ],
+  "rank": 4056,
+  "previous": 4073,
+  "gain": 17,
+  "kind": "oblique",
+  "omega": 2.7908297051549913,
+  "omega_previous": 2.7922347227285615,
+  "source": "LITA \u27e821\u00d721\u00d721:4723\u27e9",
+  "folder": "18x20x21_4056_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   7,
+   29
+  ],
+  "stored_as": [
+   18,
+   20,
+   21
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:-8|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:-8|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1,I@3:1|14:1,I@13:1|14:-1",
+  "scheme": "18x20x21_m4056_Q.json.gz",
+  "bytes": 547660,
+  "scheme_file": true,
+  "sha256_factors": "8312c98b0a27d19c62e2e74612988cfde7d1ba02c0aafbf9e9d24be339af8e75"
+ },
+ {
+  "shape": [
+   18,
+   22,
+   22
+  ],
+  "rank": 4807,
+  "previous": 4869,
+  "gain": 62,
+  "kind": "oblique",
+  "omega": 2.8033735893041447,
+  "omega_previous": 2.8076112689412573,
+  "source": "LITA \u27e822\u00d722\u00d722:5141\u27e9",
+  "folder": "18x22x22_4807_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   11,
+   29
+  ],
+  "stored_as": [
+   18,
+   22,
+   22
+  ],
+  "deletions": "I@1:1|12:1,I@0:1|10:-1,I@0:1|9:-1/2,I@8:1|10:-5/2",
+  "scheme": "18x22x22_m4807_Q.json.gz",
+  "bytes": 2892007,
+  "scheme_file": true,
+  "sha256_factors": "2762140d5fbd4a0e57934b095624a690e6e2ae86b198dd50448e93fb6816b9c3"
+ },
+ {
+  "shape": [
+   18,
+   22,
+   23
+  ],
+  "rank": 5048,
+  "previous": 5052,
+  "gain": 4,
+  "kind": "oblique",
+  "omega": 2.8058022537981473,
+  "omega_previous": 2.806062894536943,
+  "source": "LITA \u27e823\u00d723\u00d723:6009\u27e9",
+  "folder": "18x22x23_5048_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   11
+  ],
+  "stored_as": [
+   18,
+   22,
+   23
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,I@4:1|16:1,I@13:1|15:-1,I@2:1|14:1,I@10:1|13:-1",
+  "scheme": "18x22x23_m5048_Q.json.gz",
+  "bytes": 716110,
+  "scheme_file": true,
+  "sha256_factors": "38e2c4895fec72d4a69fe476a3a6d3b05905ea4f2b1488ca771c6581f68a550b"
+ },
+ {
+  "shape": [
+   18,
+   28,
+   29
+  ],
+  "rank": 7965,
+  "previous": 7992,
+  "gain": 27,
+  "kind": "oblique",
+  "omega": 2.810093439357767,
+  "omega_previous": 2.8111520868401225,
+  "source": "product \u27e83\u00d74\u00d76\u27e9 \u2297 \u27e86\u00d77\u00d75\u27e9",
+  "folder": "18x28x29_7965_integer",
+  "ring": "integer",
+  "primes": [],
+  "stored_as": [
+   18,
+   28,
+   29
+  ],
+  "deletions": "K@11:1|13:1|21:1|23:1",
+  "scheme": "18x28x29_m7965_Q.json.gz",
+  "bytes": 735035,
+  "scheme_file": true,
+  "sha256_factors": "b648ebfa63b185ac94d28de146cc0c14fba1d03cddfc8a1584475bad2c8156c8"
+ },
+ {
+  "shape": [
+   19,
+   19,
+   20
+  ],
+  "rank": 3833,
+  "previous": 3854,
+  "gain": 21,
+  "kind": "oblique",
+  "omega": 2.7861896639313213,
+  "omega_previous": 2.7880345789420486,
+  "source": "LITA \u27e821\u00d721\u00d721:4723\u27e9",
+  "folder": "19x19x20_3833_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   7,
+   29
+  ],
+  "stored_as": [
+   19,
+   20,
+   19
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:-8|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:-8|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1,I@3:1|14:1,K@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:-8|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1,K@4:1|15:1",
+  "scheme": "19x19x20_m3833_Q.json.gz",
+  "bytes": 572701,
+  "scheme_file": true,
+  "sha256_factors": "cc3b7192558b5e3f953049f08f75c20787628991686d00ed0e76c091e52daa3c"
+ },
+ {
+  "shape": [
+   19,
+   19,
+   21
+  ],
+  "rank": 4051,
+  "previous": 4092,
+  "gain": 41,
+  "kind": "oblique",
+  "omega": 2.7895488867384928,
+  "omega_previous": 2.7929306059346706,
+  "source": "LITA \u27e821\u00d721\u00d721:4723\u27e9",
+  "folder": "19x19x21_4051_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   7,
+   29
+  ],
+  "stored_as": [
+   19,
+   19,
+   21
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:-8|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:-8|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1,I@3:1|14:1,J@8:1|19:-1",
+  "scheme": "19x19x21_m4051_Q.json.gz",
+  "bytes": 626511,
+  "scheme_file": true,
+  "sha256_factors": "3a0a78cbf619ed265edba13b386ceba40126529f64df87f02cda38877a1c779c"
+ },
+ {
+  "shape": [
+   19,
+   20,
+   21
+  ],
+  "rank": 4128,
+  "previous": 4141,
+  "gain": 13,
+  "kind": "oblique",
+  "omega": 2.7799105659049257,
+  "omega_previous": 2.780960443561027,
+  "source": "LITA \u27e821\u00d721\u00d721:4723\u27e9",
+  "folder": "19x20x21_4128_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   7,
+   29
+  ],
+  "stored_as": [
+   19,
+   20,
+   21
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:-8|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:-8|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1,I@3:1|14:1",
+  "scheme": "19x20x21_m4128_Q.json.gz",
+  "bytes": 562943,
+  "scheme_file": true,
+  "sha256_factors": "892b418225055b6a8e17510bf37e78850952f2be1ec332c8af73ccbab8949822"
+ },
+ {
+  "shape": [
+   19,
+   21,
+   21
+  ],
+  "rank": 4370,
+  "previous": 4378,
+  "gain": 8,
+  "kind": "oblique",
+  "omega": 2.7838157757293565,
+  "omega_previous": 2.7844231792591385,
+  "source": "LITA \u27e821\u00d721\u00d721:4723\u27e9",
+  "folder": "19x21x21_4370_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   7,
+   29
+  ],
+  "stored_as": [
+   19,
+   21,
+   21
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:-8|11:1|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1,I@8:1|19:-1",
+  "scheme": "19x21x21_m4370_Q.json.gz",
+  "bytes": 484245,
+  "scheme_file": true,
+  "sha256_factors": "ea71ca8615f365a75c56d4ae95fcc997927372cdf9cddcdef148ad52e04336ff"
+ },
+ {
+  "shape": [
+   19,
+   22,
+   22
+  ],
+  "rank": 4894,
+  "previous": 4905,
+  "gain": 11,
+  "kind": "oblique",
+  "omega": 2.7926619215265145,
+  "omega_previous": 2.7933999225523984,
+  "source": "LITA \u27e822\u00d722\u00d722:5141\u27e9",
+  "folder": "19x22x22_4894_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11
+  ],
+  "stored_as": [
+   19,
+   22,
+   22
+  ],
+  "deletions": "I@1:1|12:1,I@0:1|10:-1,I@0:1|9:-1/2",
+  "scheme": "19x22x22_m4894_Q.json.gz",
+  "bytes": 3420821,
+  "scheme_file": true,
+  "sha256_factors": "302a416bdf29d4e42fa44b9182302b23128d733328a58a74daf0f361c1666073"
+ },
+ {
+  "shape": [
+   19,
+   22,
+   23
+  ],
+  "rank": 5141,
+  "previous": 5173,
+  "gain": 32,
+  "kind": "oblique",
+  "omega": 2.7952324440517087,
+  "omega_previous": 2.797262275397643,
+  "source": "LITA \u27e823\u00d723\u00d723:6009\u27e9",
+  "folder": "19x22x23_5141_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   11
+  ],
+  "stored_as": [
+   19,
+   22,
+   23
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,I@4:1|16:1,I@13:1|15:-1,I@2:1|14:1",
+  "scheme": "19x22x23_m5141_Q.json.gz",
+  "bytes": 737300,
+  "scheme_file": true,
+  "sha256_factors": "307b7306c7bb208fcc08e4b4bc79dae2a436a0e74ac45dae4a5fdc792cf35ceb"
+ },
+ {
+  "shape": [
+   19,
+   23,
+   23
+  ],
+  "rank": 5409,
+  "previous": 5480,
+  "gain": 71,
+  "kind": "oblique",
+  "omega": 2.798292188245533,
+  "omega_previous": 2.802537526249617,
+  "source": "LITA \u27e823\u00d723\u00d723:6009\u27e9",
+  "folder": "19x23x23_5409_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   11
+  ],
+  "stored_as": [
+   19,
+   23,
+   23
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,I@3:1|15:-1,I@4:1|16:-1,I@6:1|18:-1",
+  "scheme": "19x23x23_m5409_Q.json.gz",
+  "bytes": 645347,
+  "scheme_file": true,
+  "sha256_factors": "cfa77b248340ff09ab1babd9458720ca4566706524c6e141dcea82fe79c900e9"
+ },
+ {
+  "shape": [
+   20,
+   22,
+   23
+  ],
+  "rank": 5235,
+  "previous": 5255,
+  "gain": 20,
+  "kind": "oblique",
+  "omega": 2.785579831724015,
+  "omega_previous": 2.786820250984193,
+  "source": "LITA \u27e823\u00d723\u00d723:6009\u27e9",
+  "folder": "20x22x23_5235_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   11
+  ],
+  "stored_as": [
+   20,
+   22,
+   23
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,I@4:1|16:1,I@13:1|15:-1",
+  "scheme": "20x22x23_m5235_Q.json.gz",
+  "bytes": 758670,
+  "scheme_file": true,
+  "sha256_factors": "84b804aca5ed519e977abfeffc28fcff29d88bb2d0607e7829060747d43dd5c9"
+ },
+ {
+  "shape": [
+   20,
+   24,
+   24
+  ],
+  "rank": 6126,
+  "previous": 6221,
+  "gain": 95,
+  "kind": "oblique",
+  "omega": 2.797405863028872,
+  "omega_previous": 2.802342428634301,
+  "source": "LITA \u27e824\u00d724\u00d724:6488\u27e9",
+  "folder": "20x24x24_6126_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   29,
+   37
+  ],
+  "stored_as": [
+   20,
+   24,
+   24
+  ],
+  "deletions": "I@1:1|13:1,I@0:1|11:-1,I@0:1|10:-1/2,I@9:1|11:-5/2",
+  "scheme": "20x24x24_m6126_Q.json.gz",
+  "bytes": 4704710,
+  "scheme_file": true,
+  "sha256_factors": "fbd6e25e9c914fe88e32ff8fc9aa62d5084929cd11c808ea60de734d6f38529e"
+ },
+ {
+  "shape": [
+   21,
+   21,
+   23
+  ],
+  "rank": 5231,
+  "previous": 5277,
+  "gain": 46,
+  "kind": "oblique",
+  "omega": 2.784645712448293,
+  "omega_previous": 2.787493103504365,
+  "source": "LITA \u27e823\u00d723\u00d723:6009\u27e9",
+  "folder": "21x21x23_5231_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   11
+  ],
+  "stored_as": [
+   21,
+   21,
+   23
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,I@4:1|16:1,J@7:1|19:-1",
+  "scheme": "21x21x23_m5231_Q.json.gz",
+  "bytes": 841024,
+  "scheme_file": true,
+  "sha256_factors": "79d3ad16148ee4a4f4263c75048be1fe055c49bee513d60a3721fa696acc918c"
+ },
+ {
+  "shape": [
+   21,
+   22,
+   22
+  ],
+  "rank": 5057,
+  "previous": 5060,
+  "gain": 3,
+  "kind": "oblique",
+  "omega": 2.7730221031523357,
+  "omega_previous": 2.773214934985117,
+  "source": "LITA \u27e822\u00d722\u00d722:5141\u27e9",
+  "folder": "21x22x22_5057_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   11
+  ],
+  "stored_as": [
+   21,
+   22,
+   22
+  ],
+  "deletions": "I@1:1|12:1",
+  "scheme": "21x22x22_m5057_Q.json.gz",
+  "bytes": 3096252,
+  "scheme_file": true,
+  "sha256_factors": "fa099fdb0bb69f77e1f5d0398405ccb6baaa770c469c46229d212d6975ad1e4a"
+ },
+ {
+  "shape": [
+   21,
+   22,
+   23
+  ],
+  "rank": 5316,
+  "previous": 5333,
+  "gain": 17,
+  "kind": "oblique",
+  "omega": 2.775888812966143,
+  "omega_previous": 2.776921960548511,
+  "source": "LITA \u27e823\u00d723\u00d723:6009\u27e9",
+  "folder": "21x22x23_5316_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   11
+  ],
+  "stored_as": [
+   21,
+   22,
+   23
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,I@4:1|16:1",
+  "scheme": "21x22x23_m5316_Q.json.gz",
+  "bytes": 778878,
+  "scheme_file": true,
+  "sha256_factors": "a2723dc8e78caf126910b778f8e08cbd5c147b2caff136c1ddc6473cb9d285b3"
+ },
+ {
+  "shape": [
+   21,
+   23,
+   23
+  ],
+  "rank": 5600,
+  "previous": 5608,
+  "gain": 8,
+  "kind": "oblique",
+  "omega": 2.779403727037064,
+  "omega_previous": 2.7798634609189214,
+  "source": "LITA \u27e823\u00d723\u00d723:6009\u27e9",
+  "folder": "21x23x23_5600_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   11
+  ],
+  "stored_as": [
+   21,
+   23,
+   23
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:-9|12:1|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1,I@3:1|15:-1",
+  "scheme": "21x23x23_m5600_Q.json.gz",
+  "bytes": 661331,
+  "scheme_file": true,
+  "sha256_factors": "b2df7d41f5db23f8dcd727a592248fb8b0ba72584593882415d18f3996380c68"
+ },
+ {
+  "shape": [
+   21,
+   24,
+   24
+  ],
+  "rank": 6223,
+  "previous": 6331,
+  "gain": 108,
+  "kind": "oblique",
+  "omega": 2.78790058531443,
+  "omega_previous": 2.793391524473221,
+  "source": "LITA \u27e824\u00d724\u00d724:6488\u27e9",
+  "folder": "21x24x24_6223_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   37
+  ],
+  "stored_as": [
+   21,
+   24,
+   24
+  ],
+  "deletions": "I@1:1|13:1,I@0:1|11:-1,I@0:1|10:-1/2",
+  "scheme": "21x24x24_m6223_Q.json.gz",
+  "bytes": 5375791,
+  "scheme_file": true,
+  "sha256_factors": "9d1f1016ae9c270b9cc627156663a1b995033cc551e953ea78b030cafa562d92"
+ },
+ {
+  "shape": [
+   21,
+   25,
+   25
+  ],
+  "rank": 6831,
+  "previous": 6911,
+  "gain": 80,
+  "kind": "oblique",
+  "omega": 2.793388887505913,
+  "omega_previous": 2.7970725827626057,
+  "source": "LITA \u27e825\u00d725\u00d725:7507\u27e9",
+  "folder": "21x25x25_6831_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   37
+  ],
+  "stored_as": [
+   21,
+   25,
+   25
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:-10|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1,I@6:1|19:-1,I@5:1|17:-1,I@5:1|18:-1",
+  "scheme": "21x25x25_m6831_Q.json.gz",
+  "bytes": 2063786,
+  "scheme_file": true,
+  "sha256_factors": "d7f7ba11ddfd35876c854897de86a3a93ec144318f96c97279d720c203ec531b"
+ },
+ {
+  "shape": [
+   22,
+   24,
+   24
+  ],
+  "rank": 6304,
+  "previous": 6352,
+  "gain": 48,
+  "kind": "oblique",
+  "omega": 2.7782790130080217,
+  "omega_previous": 2.780687793845951,
+  "source": "LITA \u27e824\u00d724\u00d724:6488\u27e9",
+  "folder": "22x24x24_6304_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   37
+  ],
+  "stored_as": [
+   22,
+   24,
+   24
+  ],
+  "deletions": "I@1:1|13:1,I@0:1|11:-1",
+  "scheme": "22x24x24_m6304_Q.json.gz",
+  "bytes": 4628143,
+  "scheme_file": true,
+  "sha256_factors": "2a326d87eae0258debb1723b098bd1a36b89471aa088e37d1a52dd3377e70dae"
+ },
+ {
+  "shape": [
+   22,
+   24,
+   25
+  ],
+  "rank": 6615,
+  "previous": 6650,
+  "gain": 35,
+  "kind": "oblique",
+  "omega": 2.781551729668014,
+  "omega_previous": 2.7832202812954185,
+  "source": "LITA \u27e825\u00d725\u00d725:7507\u27e9",
+  "folder": "22x24x25_6615_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   37
+  ],
+  "stored_as": [
+   22,
+   24,
+   25
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:-10|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:-10|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1,I@5:1|18:1,I@17:1|19:-1",
+  "scheme": "22x24x25_m6615_Q.json.gz",
+  "bytes": 1009046,
+  "scheme_file": true,
+  "sha256_factors": "c0baf2f154e6ba173099d587d8ba13731baff0882c8dfbd9ce43f355fdfd7785"
+ },
+ {
+  "shape": [
+   22,
+   25,
+   25
+  ],
+  "rank": 6935,
+  "previous": 6997,
+  "gain": 62,
+  "kind": "oblique",
+  "omega": 2.7845085864148884,
+  "omega_previous": 2.7873107558921597,
+  "source": "LITA \u27e825\u00d725\u00d725:7507\u27e9",
+  "folder": "22x25x25_6935_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   37
+  ],
+  "stored_as": [
+   22,
+   25,
+   25
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:-10|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1,I@6:1|19:-1,I@5:1|17:-1",
+  "scheme": "22x25x25_m6935_Q.json.gz",
+  "bytes": 789370,
+  "scheme_file": true,
+  "sha256_factors": "a77741001ace27da53f0b3d08e494b4b40f5c5b0c0120ef5cce7c2db2e59df3e"
+ },
+ {
+  "shape": [
+   22,
+   26,
+   26
+  ],
+  "rank": 7662,
+  "previous": 7819,
+  "gain": 157,
+  "kind": "oblique",
+  "omega": 2.792903837286682,
+  "omega_previous": 2.7992376955964464,
+  "source": "LITA \u27e826\u00d726\u00d726:8051\u27e9",
+  "folder": "22x26x26_7662_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   11,
+   29,
+   41
+  ],
+  "stored_as": [
+   22,
+   26,
+   26
+  ],
+  "deletions": "I@1:1|14:1,I@0:1|12:-1,I@10:1|11:-1/2,I@10:1|22:-5/2",
+  "scheme": "22x26x26_m7662_Q.json.gz",
+  "bytes": 6840050,
+  "scheme_file": true,
+  "sha256_factors": "8ae28588552d743bce852f93a050e81d640af46ec97eca4055b89a7ed249d5ab"
+ },
+ {
+  "shape": [
+   23,
+   23,
+   24
+  ],
+  "rank": 6325,
+  "previous": 6344,
+  "gain": 19,
+  "kind": "oblique",
+  "omega": 2.7787785483622653,
+  "omega_previous": 2.779730851136154,
+  "source": "LITA \u27e824\u00d724\u00d724:6488\u27e9",
+  "folder": "23x23x24_6325_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   37
+  ],
+  "stored_as": [
+   23,
+   24,
+   23
+  ],
+  "deletions": "I@1:1|13:1,K@1:1|13:-1",
+  "scheme": "23x23x24_m6325_Q.json.gz",
+  "bytes": 5170414,
+  "scheme_file": true,
+  "sha256_factors": "b2bdbd5de4cb0aa9ece0f37020af0089c7a655c2d1b56f2bbc5f976cfd4374b4"
+ },
+ {
+  "shape": [
+   23,
+   23,
+   25
+  ],
+  "rank": 6605,
+  "previous": 6662,
+  "gain": 57,
+  "kind": "oblique",
+  "omega": 2.7805188711910307,
+  "omega_previous": 2.783235285745994,
+  "source": "LITA \u27e825\u00d725\u00d725:7507\u27e9",
+  "folder": "23x23x25_6605_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   37
+  ],
+  "stored_as": [
+   23,
+   23,
+   25
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:-10|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:-10|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1,I@5:1|18:1,J@6:1|19:-1",
+  "scheme": "23x23x25_m6605_Q.json.gz",
+  "bytes": 1014154,
+  "scheme_file": true,
+  "sha256_factors": "2f04248d423b06d43ee78949e3d6eb54370c62e0acc6b2fbd40fc6859ef274b5"
+ },
+ {
+  "shape": [
+   23,
+   24,
+   24
+  ],
+  "rank": 6396,
+  "previous": 6424,
+  "gain": 28,
+  "kind": "oblique",
+  "omega": 2.769846919791968,
+  "omega_previous": 2.771227566092624,
+  "source": "LITA \u27e824\u00d724\u00d724:6488\u27e9",
+  "folder": "23x24x24_6396_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   37
+  ],
+  "stored_as": [
+   23,
+   24,
+   24
+  ],
+  "deletions": "I@1:1|13:1",
+  "scheme": "23x24x24_m6396_Q.json.gz",
+  "bytes": 5205327,
+  "scheme_file": true,
+  "sha256_factors": "9b4465ea9558fbdad363ed84ef4d1c43d232a97d6f4e6202abdfa4803e1179b9"
+ },
+ {
+  "shape": [
+   23,
+   24,
+   25
+  ],
+  "rank": 6698,
+  "previous": 6734,
+  "gain": 36,
+  "kind": "oblique",
+  "omega": 2.772504991103287,
+  "omega_previous": 2.774191974321615,
+  "source": "LITA \u27e825\u00d725\u00d725:7507\u27e9",
+  "folder": "23x24x25_6698_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   37
+  ],
+  "stored_as": [
+   23,
+   24,
+   25
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:-10|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:-10|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1,I@5:1|18:1",
+  "scheme": "23x24x25_m6698_Q.json.gz",
+  "bytes": 1011707,
+  "scheme_file": true,
+  "sha256_factors": "8067079b22cbf8fcc9fc71379c4d837772ba0337d2b02cbfd77725e28bc00f79"
+ },
+ {
+  "shape": [
+   23,
+   25,
+   25
+  ],
+  "rank": 7036,
+  "previous": 7078,
+  "gain": 42,
+  "kind": "oblique",
+  "omega": 2.7761101814890767,
+  "omega_previous": 2.777975240153026,
+  "source": "LITA \u27e825\u00d725\u00d725:7507\u27e9",
+  "folder": "23x25x25_7036_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   37
+  ],
+  "stored_as": [
+   23,
+   25,
+   25
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:-10|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1,I@6:1|19:-1",
+  "scheme": "23x25x25_m7036_Q.json.gz",
+  "bytes": 850120,
+  "scheme_file": true,
+  "sha256_factors": "dcdfb984c732a1a4bdb04fee8647cfc4f3483b56451b024125d2cc37c2b94a96"
+ },
+ {
+  "shape": [
+   23,
+   26,
+   26
+  ],
+  "rank": 7766,
+  "previous": 7876,
+  "gain": 110,
+  "kind": "oblique",
+  "omega": 2.7842314735192812,
+  "omega_previous": 2.7886032260559914,
+  "source": "LITA \u27e826\u00d726\u00d726:8051\u27e9",
+  "folder": "23x26x26_7766_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   11,
+   41
+  ],
+  "stored_as": [
+   23,
+   26,
+   26
+  ],
+  "deletions": "I@1:1|14:1,I@0:1|12:-1,I@10:1|11:-1/2",
+  "scheme": "23x26x26_m7766_Q.json.gz",
+  "bytes": 7165208,
+  "scheme_file": true,
+  "sha256_factors": "44a45d2166b44a3a9129b71de9a3afb7088de7a356e76b33dd2e5dafe17e957c"
+ },
+ {
+  "shape": [
+   23,
+   27,
+   27
+  ],
+  "rank": 8484,
+  "previous": 8655,
+  "gain": 171,
+  "kind": "oblique",
+  "omega": 2.7898985698922805,
+  "omega_previous": 2.796053028836304,
+  "source": "LITA \u27e827\u00d727\u00d727:9233\u27e9",
+  "folder": "23x27x27_8484_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   11,
+   41
+  ],
+  "stored_as": [
+   23,
+   27,
+   27
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:-11|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1,I@5:1|19:-1,I@0:1|13:-1,I@1:1|14:-1",
+  "scheme": "23x27x27_m8484_Q.json.gz",
+  "bytes": 2476692,
+  "scheme_file": true,
+  "sha256_factors": "9ccd3bd10cf0bf8a07835bf62686753143ebd91cefccf692e7dce01bf3ea875f"
+ },
+ {
+  "shape": [
+   24,
+   24,
+   25
+  ],
+  "rank": 6809,
+  "previous": 6820,
+  "gain": 11,
+  "kind": "oblique",
+  "omega": 2.765331311157765,
+  "omega_previous": 2.7658370682769213,
+  "source": "LITA \u27e825\u00d725\u00d725:7507\u27e9",
+  "folder": "24x24x25_6809_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   37
+  ],
+  "stored_as": [
+   24,
+   24,
+   25
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:-10|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:-10|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1",
+  "scheme": "24x24x25_m6809_Q.json.gz",
+  "bytes": 1033791,
+  "scheme_file": true,
+  "sha256_factors": "92c09fa9cdd825441cf996ded02c9b72b7b9cc8b81585898734f13cc4dbfdf91"
+ },
+ {
+  "shape": [
+   24,
+   25,
+   25
+  ],
+  "rank": 7146,
+  "previous": 7157,
+  "gain": 11,
+  "kind": "oblique",
+  "omega": 2.7686629238590355,
+  "omega_previous": 2.769142802271227,
+  "source": "LITA \u27e825\u00d725\u00d725:7507\u27e9",
+  "folder": "24x25x25_7146_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   37
+  ],
+  "stored_as": [
+   24,
+   25,
+   25
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:-10|13:1|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1",
+  "scheme": "24x25x25_m7146_Q.json.gz",
+  "bytes": 888868,
+  "scheme_file": true,
+  "sha256_factors": "80b6985011d9a378f9a5ac2e3c546f7771845e07efaff0e3c21b4c3b6162cf50"
+ },
+ {
+  "shape": [
+   24,
+   26,
+   26
+  ],
+  "rank": 7852,
+  "previous": 7943,
+  "gain": 91,
+  "kind": "oblique",
+  "omega": 2.775416277921663,
+  "omega_previous": 2.7789821334279377,
+  "source": "LITA \u27e826\u00d726\u00d726:8051\u27e9",
+  "folder": "24x26x26_7852_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   11,
+   41
+  ],
+  "stored_as": [
+   24,
+   26,
+   26
+  ],
+  "deletions": "I@1:1|14:1,I@0:1|12:-1",
+  "scheme": "24x26x26_m7852_Q.json.gz",
+  "bytes": 7105266,
+  "scheme_file": true,
+  "sha256_factors": "8c0f19288b989a55a3ba1a0538ed71b998156447e461117cfc0ee19cced9f85b"
+ },
+ {
+  "shape": [
+   24,
+   26,
+   27
+  ],
+  "rank": 8215,
+  "previous": 8345,
+  "gain": 130,
+  "kind": "oblique",
+  "omega": 2.7785847268586332,
+  "omega_previous": 2.7834246856192992,
+  "source": "LITA \u27e827\u00d727\u00d727:9233\u27e9",
+  "folder": "24x26x27_8215_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   11,
+   41
+  ],
+  "stored_as": [
+   24,
+   26,
+   27
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:-11|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:-11|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1,I@3:1|17:1,I@13:1|16:-1",
+  "scheme": "24x26x27_m8215_Q.json.gz",
+  "bytes": 3360395,
+  "scheme_file": true,
+  "sha256_factors": "d1c6f8a7199eaba4f97f93bec7df0c1c5662592e41e245194cae5c18ad98232a"
+ },
+ {
+  "shape": [
+   24,
+   27,
+   27
+  ],
+  "rank": 8598,
+  "previous": 8655,
+  "gain": 57,
+  "kind": "oblique",
+  "omega": 2.7818436612180184,
+  "omega_previous": 2.7838726545073116,
+  "source": "LITA \u27e827\u00d727\u00d727:9233\u27e9",
+  "folder": "24x27x27_8598_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   11,
+   41
+  ],
+  "stored_as": [
+   24,
+   27,
+   27
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:-11|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1,I@5:1|19:-1,I@10:1|24:-1",
+  "scheme": "24x27x27_m8598_Q.json.gz",
+  "bytes": 2798286,
+  "scheme_file": true,
+  "sha256_factors": "987774cb207830002feb8c2dc287f1ae4d1802a70f1c96a5a32d7bb67d18930a"
+ },
+ {
+  "shape": [
+   24,
+   28,
+   28
+  ],
+  "rank": 9429,
+  "previous": 9611,
+  "gain": 182,
+  "kind": "oblique",
+  "omega": 2.789407122268086,
+  "omega_previous": 2.795234392225091,
+  "source": "LITA \u27e828\u00d728\u00d728:9846\u27e9",
+  "folder": "24x28x28_9429_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11,
+   29
+  ],
+  "stored_as": [
+   24,
+   28,
+   28
+  ],
+  "deletions": "I@1:1|15:1,I@0:1|13:-1,I@0:1|12:-1/2,I@11:1|13:-5/2",
+  "scheme": null,
+  "bytes": 11630093,
+  "scheme_file": false,
+  "sha256_factors": "2419c643b3efe0c578ace4fd497baedce8d50001747ab95e58fccc60b9b21ff7",
+  "rebuild": "rebuild.sh",
+  "rebuilds_to": "24x28x28_m9429_Q.json"
+ },
+ {
+  "shape": [
+   25,
+   25,
+   26
+  ],
+  "rank": 7874,
+  "previous": 7943,
+  "gain": 69,
+  "kind": "oblique",
+  "omega": 2.7758236198967103,
+  "omega_previous": 2.778523181078103,
+  "source": "LITA \u27e826\u00d726\u00d726:8051\u27e9",
+  "folder": "25x25x26_7874_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   11,
+   41
+  ],
+  "stored_as": [
+   25,
+   25,
+   26
+  ],
+  "deletions": "I@1:1|14:1,J@11:1|24:1",
+  "scheme": "25x25x26_m7874_Q.json.gz",
+  "bytes": 6966078,
+  "scheme_file": true,
+  "sha256_factors": "5a8a509caf02117a4c70d2a40f9f24e3d0b03b42326958d9f7d24b1e07c4bdb6"
+ },
+ {
+  "shape": [
+   25,
+   25,
+   27
+  ],
+  "rank": 8206,
+  "previous": 8345,
+  "gain": 139,
+  "kind": "oblique",
+  "omega": 2.77778977149917,
+  "omega_previous": 2.7829667819306185,
+  "source": "LITA \u27e827\u00d727\u00d727:9233\u27e9",
+  "folder": "25x25x27_8206_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   11,
+   41
+  ],
+  "stored_as": [
+   25,
+   25,
+   27
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:-11|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:-11|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1,I@3:1|17:1,J@10:1|24:-1",
+  "scheme": "25x25x27_m8206_Q.json.gz",
+  "bytes": 3170279,
+  "scheme_file": true,
+  "sha256_factors": "cfbdbc5f2182f8c0b2f3be4c1eb6ca13f587f2caf08a1c8f01983f1c9addad58"
+ },
+ {
+  "shape": [
+   25,
+   26,
+   26
+  ],
+  "rank": 7951,
+  "previous": 7997,
+  "gain": 46,
+  "kind": "oblique",
+  "omega": 2.7676392670608294,
+  "omega_previous": 2.7694169939025572,
+  "source": "LITA \u27e826\u00d726\u00d726:8051\u27e9",
+  "folder": "25x26x26_7951_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   11,
+   41
+  ],
+  "stored_as": [
+   25,
+   26,
+   26
+  ],
+  "deletions": "I@1:1|14:1",
+  "scheme": "25x26x26_m7951_Q.json.gz",
+  "bytes": 7356992,
+  "scheme_file": true,
+  "sha256_factors": "884a00ca8eb0e70a155fc8bbf7bb6dd3860d72418cb48ebc58dd6989df4d91d3"
+ },
+ {
+  "shape": [
+   25,
+   26,
+   27
+  ],
+  "rank": 8307,
+  "previous": 8345,
+  "gain": 38,
+  "kind": "oblique",
+  "omega": 2.770397006775629,
+  "omega_previous": 2.771798044332989,
+  "source": "LITA \u27e827\u00d727\u00d727:9233\u27e9",
+  "folder": "25x26x27_8307_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   11,
+   41
+  ],
+  "stored_as": [
+   25,
+   26,
+   27
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:-11|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:-11|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1,I@3:1|17:1",
+  "scheme": "25x26x27_m8307_Q.json.gz",
+  "bytes": 3240036,
+  "scheme_file": true,
+  "sha256_factors": "59acf57312356fc710b6958552c6954c023634f2fb4910179e7136f26743a137"
+ },
+ {
+  "shape": [
+   25,
+   27,
+   27
+  ],
+  "rank": 8708,
+  "previous": 8743,
+  "gain": 35,
+  "kind": "oblique",
+  "omega": 2.774155729939291,
+  "omega_previous": 2.775382339153137,
+  "source": "LITA \u27e827\u00d727\u00d727:9233\u27e9",
+  "folder": "25x27x27_8708_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   11,
+   41
+  ],
+  "stored_as": [
+   25,
+   27,
+   27
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:-11|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1,I@5:1|19:-1",
+  "scheme": "25x27x27_m8708_Q.json.gz",
+  "bytes": 2930742,
+  "scheme_file": true,
+  "sha256_factors": "4b3ab1a36db5c681b83b8dafd6c4f8200b0fee765d6897204d697f09fa18ac89"
+ },
+ {
+  "shape": [
+   25,
+   28,
+   28
+  ],
+  "rank": 9541,
+  "previous": 9658,
+  "gain": 117,
+  "kind": "oblique",
+  "omega": 2.7814700449066625,
+  "omega_previous": 2.785169711325021,
+  "source": "LITA \u27e828\u00d728\u00d728:9846\u27e9",
+  "folder": "25x28x28_9541_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11
+  ],
+  "stored_as": [
+   25,
+   28,
+   28
+  ],
+  "deletions": "I@1:1|15:1,I@0:1|13:-1,I@0:1|12:-1/2",
+  "scheme": null,
+  "bytes": 13262318,
+  "scheme_file": false,
+  "sha256_factors": "2d6589a65b7f1ea3d13605a097b7796f40b9a035e654f4a78015df6ff33d1e4c",
+  "rebuild": "rebuild.sh",
+  "rebuilds_to": "25x28x28_m9541_Q.json"
+ },
+ {
+  "shape": [
+   25,
+   29,
+   29
+  ],
+  "rank": 10367,
+  "previous": 10555,
+  "gain": 188,
+  "kind": "oblique",
+  "omega": 2.7868829563381086,
+  "omega_previous": 2.792299761181249,
+  "source": "LITA \u27e829\u00d729\u00d729:11203\u27e9",
+  "folder": "25x29x29_10367_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11
+  ],
+  "stored_as": [
+   25,
+   29,
+   29
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:-12|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1,I@0:1|15:-1,I@11:1|26:-1,I@3:1|17:-1",
+  "scheme": "25x29x29_m10367_Q.json.gz",
+  "bytes": 1244034,
+  "scheme_file": true,
+  "sha256_factors": "e049baee783552cec7c88b28190cf9f9d7a103ebda0e5c0fdb87b79bf91274fe"
+ },
+ {
+  "shape": [
+   26,
+   26,
+   27
+  ],
+  "rank": 8426,
+  "previous": 8437,
+  "gain": 11,
+  "kind": "oblique",
+  "omega": 2.763671991196436,
+  "omega_previous": 2.7640708785727597,
+  "source": "LITA \u27e827\u00d727\u00d727:9233\u27e9",
+  "folder": "26x26x27_8426_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   11,
+   41
+  ],
+  "stored_as": [
+   26,
+   26,
+   27
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:-11|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:-11|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1",
+  "scheme": "26x26x27_m8426_Q.json.gz",
+  "bytes": 3345936,
+  "scheme_file": true,
+  "sha256_factors": "dbd06f5f71719b9ab71b92aea1d15a6f3139e2fee50610dc32983a79c6fb7999"
+ },
+ {
+  "shape": [
+   26,
+   27,
+   27
+  ],
+  "rank": 8817,
+  "previous": 8828,
+  "gain": 11,
+  "kind": "oblique",
+  "omega": 2.7668981223028752,
+  "omega_previous": 2.767277870943327,
+  "source": "LITA \u27e827\u00d727\u00d727:9233\u27e9",
+  "folder": "26x27x27_8817_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   11,
+   41
+  ],
+  "stored_as": [
+   26,
+   27,
+   27
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:-11|14:1|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1",
+  "scheme": "26x27x27_m8817_Q.json.gz",
+  "bytes": 3198463,
+  "scheme_file": true,
+  "sha256_factors": "860fec1a078f979252dcf32a5d7947c1b0bdd264a638d6dfb879897c0ae7c7db"
+ },
+ {
+  "shape": [
+   26,
+   28,
+   28
+  ],
+  "rank": 9632,
+  "previous": 9730,
+  "gain": 98,
+  "kind": "oblique",
+  "omega": 2.7733457382069857,
+  "omega_previous": 2.7764063586032846,
+  "source": "LITA \u27e828\u00d728\u00d728:9846\u27e9",
+  "folder": "26x28x28_9632_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11
+  ],
+  "stored_as": [
+   26,
+   28,
+   28
+  ],
+  "deletions": "I@1:1|15:1,I@0:1|13:-1",
+  "scheme": "26x28x28_m9632_Q.json.gz",
+  "bytes": 9384490,
+  "scheme_file": true,
+  "sha256_factors": "5f24b20c2fe24f96b09e70ca6f94d0a805e72c527e71d728f614a9402aa8c303"
+ },
+ {
+  "shape": [
+   26,
+   28,
+   29
+  ],
+  "rank": 10056,
+  "previous": 10191,
+  "gain": 135,
+  "kind": "oblique",
+  "omega": 2.776550867547753,
+  "omega_previous": 2.7805685557676365,
+  "source": "LITA \u27e829\u00d729\u00d729:11203\u27e9",
+  "folder": "26x28x29_10056_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11
+  ],
+  "stored_as": [
+   26,
+   28,
+   29
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:-12|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:-12|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1,I@7:1|22:1,I@7:1|22:1",
+  "scheme": "26x28x29_m10056_Q.json.gz",
+  "bytes": 1631847,
+  "scheme_file": true,
+  "sha256_factors": "605e0066773e510bb16748ddd20ce981a0940c0203de69a8e584284e8ac36964"
+ },
+ {
+  "shape": [
+   26,
+   29,
+   29
+  ],
+  "rank": 10488,
+  "previous": 10555,
+  "gain": 67,
+  "kind": "oblique",
+  "omega": 2.779428370626529,
+  "omega_previous": 2.78134014893264,
+  "source": "LITA \u27e829\u00d729\u00d729:11203\u27e9",
+  "folder": "26x29x29_10488_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11
+  ],
+  "stored_as": [
+   26,
+   29,
+   29
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:-12|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1,I@0:1|15:-1,I@8:1|23:-1",
+  "scheme": "26x29x29_m10488_Q.json.gz",
+  "bytes": 1230218,
+  "scheme_file": true,
+  "sha256_factors": "9aab819e917920cbdc00d0a918cdfc01e1bead2e273363bdea4fd35ac4d1c7c8"
+ },
+ {
+  "shape": [
+   26,
+   30,
+   30
+  ],
+  "rank": 11443,
+  "previous": 11699,
+  "gain": 256,
+  "kind": "oblique",
+  "omega": 2.7866830321897744,
+  "omega_previous": 2.7932806758039366,
+  "source": "LITA \u27e830\u00d730\u00d730:11889\u27e9",
+  "folder": "26x30x30_11443_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   7,
+   13,
+   29
+  ],
+  "stored_as": [
+   26,
+   30,
+   30
+  ],
+  "deletions": "I@1:1|16:1,I@0:1|14:-1,I@4:1|13:-1/2,I@0:1|12:-2/5",
+  "scheme": null,
+  "bytes": 18949741,
+  "scheme_file": false,
+  "sha256_factors": "45b391678f3eddfa1ccdf2245a5207e808248c817ac43be1dcaeac8ad750c6d3",
+  "rebuild": "rebuild.sh",
+  "rebuilds_to": "26x30x30_m11443_Q.json"
+ },
+ {
+  "shape": [
+   27,
+   27,
+   28
+  ],
+  "rank": 9655,
+  "previous": 9730,
+  "gain": 75,
+  "kind": "oblique",
+  "omega": 2.773683121945529,
+  "omega_previous": 2.776022322446159,
+  "source": "LITA \u27e828\u00d728\u00d728:9846\u27e9",
+  "folder": "27x27x28_9655_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11
+  ],
+  "stored_as": [
+   27,
+   27,
+   28
+  ],
+  "deletions": "I@1:1|15:1,J@10:1|24:1",
+  "scheme": "27x27x28_m9655_Q.json.gz",
+  "bytes": 9291882,
+  "scheme_file": true,
+  "sha256_factors": "f46dd694726aa61d96dd3b9fd1b878e746e81207fdcf369e82b32179da8c8f37"
+ },
+ {
+  "shape": [
+   27,
+   27,
+   29
+  ],
+  "rank": 10053,
+  "previous": 10191,
+  "gain": 138,
+  "kind": "oblique",
+  "omega": 2.776078283713282,
+  "omega_previous": 2.780185299104302,
+  "source": "LITA \u27e829\u00d729\u00d729:11203\u27e9",
+  "folder": "27x27x29_10053_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11
+  ],
+  "stored_as": [
+   27,
+   27,
+   29
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:-12|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:-12|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1,I@7:1|22:1,J@1:1|16:-1",
+  "scheme": "27x27x29_m10053_Q.json.gz",
+  "bytes": 1677667,
+  "scheme_file": true,
+  "sha256_factors": "4e6a44c0ab3796096cdcee7f74090232ecd45f508a54396030156d78d230213b"
+ },
+ {
+  "shape": [
+   27,
+   28,
+   28
+  ],
+  "rank": 9738,
+  "previous": 9788,
+  "gain": 50,
+  "kind": "oblique",
+  "omega": 2.7661338308899137,
+  "omega_previous": 2.7676763795011685,
+  "source": "LITA \u27e828\u00d728\u00d728:9846\u27e9",
+  "folder": "27x28x28_9738_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11
+  ],
+  "stored_as": [
+   27,
+   28,
+   28
+  ],
+  "deletions": "I@1:1|15:1",
+  "scheme": "27x28x28_m9738_Q.json.gz",
+  "bytes": 9689647,
+  "scheme_file": true,
+  "sha256_factors": "0df2cde43490fa84038ef3dbeb53abd1ea441ccada12f040b130064eb41f9e7e"
+ },
+ {
+  "shape": [
+   27,
+   28,
+   29
+  ],
+  "rank": 10164,
+  "previous": 10191,
+  "gain": 27,
+  "kind": "oblique",
+  "omega": 2.769273458452688,
+  "omega_previous": 2.770069703441902,
+  "source": "LITA \u27e829\u00d729\u00d729:11203\u27e9",
+  "folder": "27x28x29_10164_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11
+  ],
+  "stored_as": [
+   27,
+   28,
+   29
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:-12|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:-12|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1,I@7:1|22:1",
+  "scheme": "27x28x29_m10164_Q.json.gz",
+  "bytes": 1656131,
+  "scheme_file": true,
+  "sha256_factors": "2e5e5261a8e4968c061259c8e9a7f7168c517e0376fe4f448e3d1b168b731e85"
+ },
+ {
+  "shape": [
+   27,
+   29,
+   29
+  ],
+  "rank": 10605,
+  "previous": 10648,
+  "gain": 43,
+  "kind": "oblique",
+  "omega": 2.7722885945480633,
+  "omega_previous": 2.7734988598121104,
+  "source": "LITA \u27e829\u00d729\u00d729:11203\u27e9",
+  "folder": "27x29x29_10605_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11
+  ],
+  "stored_as": [
+   27,
+   29,
+   29
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:-12|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1,I@0:1|15:-1",
+  "scheme": "27x29x29_m10605_Q.json.gz",
+  "bytes": 1238355,
+  "scheme_file": true,
+  "sha256_factors": "6a25dbfe3407e08f34ad929897810314c7071141f509d6724866caf0077c6fbb"
+ },
+ {
+  "shape": [
+   27,
+   30,
+   30
+  ],
+  "rank": 11559,
+  "previous": 11699,
+  "gain": 140,
+  "kind": "oblique",
+  "omega": 2.779264719812006,
+  "omega_previous": 2.7828412906994386,
+  "source": "LITA \u27e830\u00d730\u00d730:11889\u27e9",
+  "folder": "27x30x30_11559_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   7,
+   13
+  ],
+  "stored_as": [
+   27,
+   30,
+   30
+  ],
+  "deletions": "I@1:1|16:1,I@0:1|14:-1,I@4:1|13:-1/2",
+  "scheme": null,
+  "bytes": 13159452,
+  "scheme_file": false,
+  "sha256_factors": "a4c2070e58fbdfa8a206a8191400856b84c670846917b2baa059f3817264e2ac",
+  "rebuild": "rebuild.sh",
+  "rebuilds_to": "27x30x30_m11559_Q.json"
+ },
+ {
+  "shape": [
+   27,
+   31,
+   31
+  ],
+  "rank": 12508,
+  "previous": 12710,
+  "gain": 202,
+  "kind": "oblique",
+  "omega": 2.784621869693647,
+  "omega_previous": 2.789350601418097,
+  "source": "LITA \u27e831\u00d731\u00d731:13433\u27e9",
+  "folder": "27x31x31_12508_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   7,
+   13
+  ],
+  "stored_as": [
+   27,
+   31,
+   31
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:1|15:-13|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1|29:1|30:1,I@5:1|21:-1,I@0:1|15:-1,I@6:1|22:-1",
+  "scheme": "27x31x31_m12508_Q.json.gz",
+  "bytes": 1491314,
+  "scheme_file": true,
+  "sha256_factors": "07303b227416e539280b60ca6caece64fc23d99372ee6c7df0ead835ca9e1eeb"
+ },
+ {
+  "shape": [
+   28,
+   28,
+   29
+  ],
+  "rank": 10279,
+  "previous": 10290,
+  "gain": 11,
+  "kind": "oblique",
+  "omega": 2.762598699572795,
+  "omega_previous": 2.762918556715064,
+  "source": "LITA \u27e829\u00d729\u00d729:11203\u27e9",
+  "folder": "28x28x29_10279_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11
+  ],
+  "stored_as": [
+   28,
+   29,
+   28
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:-12|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1,K@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:-12|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1",
+  "scheme": "28x28x29_m10279_Q.json.gz",
+  "bytes": 1664774,
+  "scheme_file": true,
+  "sha256_factors": "e1dea937728db7ad568996b7c62f93e3e8b44266cd1c1b5fe0138416f98e80f3"
+ },
+ {
+  "shape": [
+   28,
+   29,
+   29
+  ],
+  "rank": 10727,
+  "previous": 10739,
+  "gain": 12,
+  "kind": "oblique",
+  "omega": 2.765682065000284,
+  "omega_previous": 2.7660152536062386,
+  "source": "LITA \u27e829\u00d729\u00d729:11203\u27e9",
+  "folder": "28x29x29_10727_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   5,
+   11
+  ],
+  "stored_as": [
+   28,
+   29,
+   29
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:-12|15:1|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1",
+  "scheme": "28x29x29_m10727_Q.json.gz",
+  "bytes": 1426397,
+  "scheme_file": true,
+  "sha256_factors": "4963fcfc501228593466b8d3d8b1ba6368dfffee9413c49a3ff84cd2d2015e9f"
+ },
+ {
+  "shape": [
+   28,
+   30,
+   30
+  ],
+  "rank": 11659,
+  "previous": 11765,
+  "gain": 106,
+  "kind": "oblique",
+  "omega": 2.77184132501963,
+  "omega_previous": 2.774520446704837,
+  "source": "LITA \u27e830\u00d730\u00d730:11889\u27e9",
+  "folder": "28x30x30_11659_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   7,
+   13
+  ],
+  "stored_as": [
+   28,
+   30,
+   30
+  ],
+  "deletions": "I@1:1|16:1,I@0:1|14:-1",
+  "scheme": null,
+  "bytes": 12935566,
+  "scheme_file": false,
+  "sha256_factors": "e88621483c502fd8060468b2ba3e5a88e94a3f47036070385d89e5a3ace85aec",
+  "rebuild": "rebuild.sh",
+  "rebuilds_to": "28x30x30_m11659_Q.json"
+ },
+ {
+  "shape": [
+   28,
+   30,
+   31
+  ],
+  "rank": 12142,
+  "previous": 12289,
+  "gain": 147,
+  "kind": "oblique",
+  "omega": 2.7748792851132,
+  "omega_previous": 2.7784300599916505,
+  "source": "LITA \u27e831\u00d731\u00d731:13433\u27e9",
+  "folder": "28x30x31_12142_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   7,
+   13
+  ],
+  "stored_as": [
+   30,
+   28,
+   31
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:1|15:-13|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1|29:1|30:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:1|15:-13|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1|29:1|30:1,J@10:1|26:-1,J@11:1|27:-1",
+  "scheme": "28x30x31_m12142_Q.json.gz",
+  "bytes": 2023368,
+  "scheme_file": true,
+  "sha256_factors": "05c2601919448fafc2507c43ae43ac3986dd30c1db32fd5f95ca08c8b2cdb1eb"
+ },
+ {
+  "shape": [
+   28,
+   31,
+   31
+  ],
+  "rank": 12637,
+  "previous": 12710,
+  "gain": 73,
+  "kind": "oblique",
+  "omega": 2.777711363483574,
+  "omega_previous": 2.7794054709508473,
+  "source": "LITA \u27e831\u00d731\u00d731:13433\u27e9",
+  "folder": "28x31x31_12637_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   7,
+   13
+  ],
+  "stored_as": [
+   28,
+   31,
+   31
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:1|15:-13|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1|29:1|30:1,I@5:1|21:-1,I@0:1|15:-1",
+  "scheme": "28x31x31_m12637_Q.json.gz",
+  "bytes": 1671921,
+  "scheme_file": true,
+  "sha256_factors": "5073d6e0e10f4eca7147b7f32a8161d6371e86fb2dd108942fdc2f85806bf4e3"
+ },
+ {
+  "shape": [
+   28,
+   32,
+   32
+  ],
+  "rank": 13722,
+  "previous": 13994,
+  "gain": 272,
+  "kind": "oblique",
+  "omega": 2.784603304941169,
+  "omega_previous": 2.7903405129700807,
+  "source": "LITA \u27e832\u00d732\u00d732:14196\u27e9",
+  "folder": "28x32x32_13722_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   7,
+   13,
+   29,
+   53
+  ],
+  "stored_as": [
+   28,
+   32,
+   32
+  ],
+  "deletions": "I@1:1|17:1,I@0:1|15:-1,I@0:1|14:-1/2,I@13:1|15:-5/2",
+  "scheme": null,
+  "bytes": 23312045,
+  "scheme_file": false,
+  "sha256_factors": "0183879278faee9e480102156efe0a01f25e27cb20f1119b3685fc3c6b9fbf7d",
+  "rebuild": "rebuild.sh",
+  "rebuilds_to": "28x32x32_m13722_Q.json"
+ },
+ {
+  "shape": [
+   29,
+   29,
+   30
+  ],
+  "rank": 11684,
+  "previous": 11765,
+  "gain": 81,
+  "kind": "oblique",
+  "omega": 2.7721499406809027,
+  "omega_previous": 2.774194765496845,
+  "source": "LITA \u27e830\u00d730\u00d730:11889\u27e9",
+  "folder": "29x29x30_11684_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   7,
+   13
+  ],
+  "stored_as": [
+   29,
+   29,
+   30
+  ],
+  "deletions": "I@1:1|16:1,J@13:1|28:1",
+  "scheme": null,
+  "bytes": 12557028,
+  "scheme_file": false,
+  "sha256_factors": "0f4fb2a45c377cfc6d13d7e93a2e8e907c78173c67bf3e6ca7829351220efd1b",
+  "rebuild": "rebuild.sh",
+  "rebuilds_to": "29x29x30_m11684_Q.json"
+ },
+ {
+  "shape": [
+   29,
+   29,
+   31
+  ],
+  "rank": 12147,
+  "previous": 12289,
+  "gain": 142,
+  "kind": "oblique",
+  "omega": 2.7746760771771255,
+  "omega_previous": 2.7781049715406088,
+  "source": "LITA \u27e831\u00d731\u00d731:13433\u27e9",
+  "folder": "29x29x31_12147_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   7,
+   13
+  ],
+  "stored_as": [
+   29,
+   29,
+   31
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:1|15:-13|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1|29:1|30:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:1|15:-13|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1|29:1|30:1,J@10:1|26:-1,I@5:1|21:1",
+  "scheme": "29x29x31_m12147_Q.json.gz",
+  "bytes": 1986895,
+  "scheme_file": true,
+  "sha256_factors": "8d7dc98689a93e3ac7343c21a01fd09c2b96466c3db86d5a3df64eab3b57b14a"
+ },
+ {
+  "shape": [
+   29,
+   30,
+   30
+  ],
+  "rank": 11773,
+  "previous": 11827,
+  "gain": 54,
+  "kind": "oblique",
+  "omega": 2.7651472678757063,
+  "omega_previous": 2.766497243805927,
+  "source": "LITA \u27e830\u00d730\u00d730:11889\u27e9",
+  "folder": "29x30x30_11773_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   7,
+   13
+  ],
+  "stored_as": [
+   29,
+   30,
+   30
+  ],
+  "deletions": "I@1:1|16:1",
+  "scheme": null,
+  "bytes": 13011689,
+  "scheme_file": false,
+  "sha256_factors": "de1345e784b02907b6274802ee81478d73b5d1077ddafadfb6cd3cf6a33b9425",
+  "rebuild": "rebuild.sh",
+  "rebuilds_to": "29x30x30_m11773_Q.json"
+ },
+ {
+  "shape": [
+   29,
+   30,
+   31
+  ],
+  "rank": 12263,
+  "previous": 12289,
+  "gain": 26,
+  "kind": "oblique",
+  "omega": 2.768250903831557,
+  "omega_previous": 2.7688736801867715,
+  "source": "LITA \u27e831\u00d731\u00d731:13433\u27e9",
+  "folder": "29x30x31_12263_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   7,
+   13
+  ],
+  "stored_as": [
+   30,
+   29,
+   31
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:1|15:-13|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1|29:1|30:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:1|15:-13|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1|29:1|30:1,J@11:1|27:-1",
+  "scheme": "29x30x31_m12263_Q.json.gz",
+  "bytes": 2162224,
+  "scheme_file": true,
+  "sha256_factors": "d5282a3e3d61f03cb2fb515f5cb1cb2839ad1ed171639b86507c0215f053bf98"
+ },
+ {
+  "shape": [
+   29,
+   31,
+   31
+  ],
+  "rank": 12762,
+  "previous": 12809,
+  "gain": 47,
+  "kind": "oblique",
+  "omega": 2.77107308269525,
+  "omega_previous": 2.772150546206331,
+  "source": "LITA \u27e831\u00d731\u00d731:13433\u27e9",
+  "folder": "29x31x31_12762_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   7,
+   13
+  ],
+  "stored_as": [
+   29,
+   31,
+   31
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:1|15:-13|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1|29:1|30:1,I@5:1|21:-1",
+  "scheme": "29x31x31_m12762_Q.json.gz",
+  "bytes": 1736129,
+  "scheme_file": true,
+  "sha256_factors": "91982625dc12421c1fe9d53e0459030889b31cef19fba43c42df42f6986af364"
+ },
+ {
+  "shape": [
+   29,
+   32,
+   32
+  ],
+  "rank": 13845,
+  "previous": 13994,
+  "gain": 149,
+  "kind": "oblique",
+  "omega": 2.777714705201002,
+  "omega_previous": 2.780832896642799,
+  "source": "LITA \u27e832\u00d732\u00d732:14196\u27e9",
+  "folder": "29x32x32_13845_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   5,
+   7,
+   13,
+   53
+  ],
+  "stored_as": [
+   29,
+   32,
+   32
+  ],
+  "deletions": "I@1:1|17:1,I@0:1|15:-1,I@0:1|14:-1/2",
+  "scheme": null,
+  "bytes": 26132666,
+  "scheme_file": false,
+  "sha256_factors": "a68bede95c1de1765889ad0c7b90c747f1c1ebf031b5c27f99dc03f2157fed10",
+  "rebuild": "rebuild.sh",
+  "rebuilds_to": "29x32x32_m13845_Q.json"
+ },
+ {
+  "shape": [
+   30,
+   30,
+   31
+  ],
+  "rank": 12383,
+  "previous": 12395,
+  "gain": 12,
+  "kind": "oblique",
+  "omega": 2.7619367486044912,
+  "omega_previous": 2.7622206188011793,
+  "source": "LITA \u27e831\u00d731\u00d731:13433\u27e9",
+  "folder": "30x30x31_12383_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   7,
+   13
+  ],
+  "stored_as": [
+   30,
+   30,
+   31
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:1|15:-13|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1|29:1|30:1,J@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:1|15:-13|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1|29:1|30:1",
+  "scheme": "30x30x31_m12383_Q.json.gz",
+  "bytes": 2069283,
+  "scheme_file": true,
+  "sha256_factors": "e432f571454659c4018e72126f91db34387f935cd76d8df8e696050b4631a2b8"
+ },
+ {
+  "shape": [
+   30,
+   31,
+   31
+  ],
+  "rank": 12893,
+  "previous": 12906,
+  "gain": 13,
+  "kind": "oblique",
+  "omega": 2.7649084075244446,
+  "omega_previous": 2.765202820094074,
+  "source": "LITA \u27e831\u00d731\u00d731:13433\u27e9",
+  "folder": "30x31x31_12893_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   3,
+   7,
+   13
+  ],
+  "stored_as": [
+   30,
+   31,
+   31
+  ],
+  "deletions": "I@0:1|1:1|2:1|3:1|4:1|5:1|6:1|7:1|8:1|9:1|10:1|11:1|12:1|13:1|14:1|15:-13|16:1|17:1|18:1|19:1|20:1|21:1|22:1|23:1|24:1|25:1|26:1|27:1|28:1|29:1|30:1",
+  "scheme": "30x31x31_m12893_Q.json.gz",
+  "bytes": 1761461,
+  "scheme_file": true,
+  "sha256_factors": "e3f0c118f60a24cec2067695c5d625ee2adba01913d9b786f72509fd6295d7c8"
+ },
+ {
+  "shape": [
+   30,
+   32,
+   32
+  ],
+  "rank": 13951,
+  "previous": 14064,
+  "gain": 113,
+  "kind": "oblique",
+  "omega": 2.770815448451602,
+  "omega_previous": 2.7731576749888056,
+  "source": "LITA \u27e832\u00d732\u00d732:14196\u27e9",
+  "folder": "30x32x32_13951_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   7,
+   13,
+   53
+  ],
+  "stored_as": [
+   30,
+   32,
+   32
+  ],
+  "deletions": "I@1:1|17:1,I@0:1|15:-1",
+  "scheme": null,
+  "bytes": 16979711,
+  "scheme_file": false,
+  "sha256_factors": "747ce9ac9cb698d430f36b018f56ab5e5ff8ed144b6b3c13d421086e8a33a75e",
+  "rebuild": "rebuild.sh",
+  "rebuilds_to": "30x32x32_m13951_Q.json"
+ },
+ {
+  "shape": [
+   31,
+   31,
+   32
+  ],
+  "rank": 13977,
+  "previous": 14064,
+  "gain": 87,
+  "kind": "oblique",
+  "omega": 2.771076828894564,
+  "omega_previous": 2.772878278495773,
+  "source": "LITA \u27e832\u00d732\u00d732:14196\u27e9",
+  "folder": "31x31x32_13977_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   7,
+   13,
+   53
+  ],
+  "stored_as": [
+   31,
+   31,
+   32
+  ],
+  "deletions": "I@1:1|17:1,J@13:1|29:1",
+  "scheme": null,
+  "bytes": 16532171,
+  "scheme_file": false,
+  "sha256_factors": "8d6cf9ff898c098ec7db8c317104ebababec7b4a34e9db8042f997266cc435c8",
+  "rebuild": "rebuild.sh",
+  "rebuilds_to": "31x31x32_m13977_Q.json"
+ },
+ {
+  "shape": [
+   31,
+   32,
+   32
+  ],
+  "rank": 14072,
+  "previous": 14130,
+  "gain": 58,
+  "kind": "oblique",
+  "omega": 2.7645497253303306,
+  "omega_previous": 2.7657401760157785,
+  "source": "LITA \u27e832\u00d732\u00d732:14196\u27e9",
+  "folder": "31x32x32_14072_rational",
+  "ring": "rational",
+  "primes": [
+   2,
+   7,
+   13,
+   53
+  ],
+  "stored_as": [
+   31,
+   32,
+   32
+  ],
+  "deletions": "I@1:1|17:1",
+  "scheme": null,
+  "bytes": 17149071,
+  "scheme_file": false,
+  "sha256_factors": "6cea9f32838df49fe1fd2cab15218a8b0cbf1815bf0b9038420de3d5f73f71a0",
+  "rebuild": "rebuild.sh",
+  "rebuilds_to": "31x32x32_m14072_Q.json"
+ }
+]

@@ -1,2 +1,8 @@
 .DS_Store
 tools/kronexact/target/
+external/
+cache/
+oblique/*/*_Q.json
+constructions/*/*_Q.json
+oblique/*/rebuild.log
+constructions/*/rebuild.log

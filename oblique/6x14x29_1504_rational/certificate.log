@@ -1,0 +1,11 @@
+prod2/src/P_2x5x5_3x3x6_6x15x30.json: <6x15x30:1600> loaded (0.0 s); path paths/6x14x29_m1504_obldc0cd6fb250a42ff.path.json (sequence "J@4:1|5:-1,K@2:1|4:1|5:-1")
+  primes [2305843009213693951, 2305843009213693921, 2305843009213693907]
+  stage 0: delete J@4:1|5:-1: 1600 -> 1584 products, <6x14x30>
+  stage 0 step 0: direction 1: 47 dependencies on 1104 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 1195 nonzero coefficients, largest numerator or denominator 1); 1584 -> 1537 products (47 pivots, 0 left with a zero factor) (0.5 s)
+  stage 1: delete K@2:1|4:1|5:-1: 1537 -> 1534 products, <6x14x29>
+  stage 1 step 0: direction 1: 17 dependencies on 918 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 2988 nonzero coefficients, largest numerator or denominator 4); 1534 -> 1508 products (17 pivots, 9 left with a zero factor) (0.3 s)
+  stage 1 step 1: direction 2: 4 dependencies on 57 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 53 nonzero coefficients, largest numerator or denominator 1); 1508 -> 1504 products (4 pivots, 0 left with a zero factor) (0.0 s)
+  u 18487 nonzeros, 1356 fractions, largest numerator 1, largest denominator 2; v 94573 nonzeros, 93721 fractions, largest numerator 11, largest denominator 12; w 38330 nonzeros, 37422 fractions, largest numerator 3, largest denominator 2; denominator primes [2, 3] -> rational
+  [output] <6x14x29:1504> 0 of 5934096 Brent equations fail; common denominators [2, 12, 2], partial sums below 2^19 (0.0 s)
+  [output, one coefficient of product 752 changed] 432 equations fail -> REJECTED
+  RESULT: output with 1504 products VERIFIES EXACTLY; corrupted copy REJECTED; written exact/6x14x29_m1504_Q.json (1.0 s)

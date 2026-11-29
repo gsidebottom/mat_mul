@@ -1,0 +1,5 @@
+plans/9x23x32.plan.json: built <9x23x32:3841> (0.6 s)
+  u 56640 nonzeros, 3116 fractions, largest numerator 1, largest denominator 2; v 131432 nonzeros, 130448 fractions, largest numerator 1, largest denominator 4; w 104910 nonzeros, 103456 fractions, largest numerator 1, largest denominator 2; denominator primes [2] -> dyadic
+  [output] <9x23x32:3841> 0 of 43877376 Brent equations fail; common denominators [2, 4, 2], partial sums below 2^16 (0.2 s)
+  [output, one coefficient of product 1920 changed] 560 equations fail -> REJECTED
+  RESULT: output with 3841 products VERIFIES EXACTLY; corrupted copy REJECTED; written out/9x23x32_m3841_Q.json (1.5 s)

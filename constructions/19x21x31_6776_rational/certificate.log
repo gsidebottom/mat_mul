@@ -1,0 +1,5 @@
+plans/19x21x31.plan.json: built <19x21x31:6776> (0.2 s)
+  u 236398 nonzeros, 50620 fractions, largest numerator 314984, largest denominator 1421; v 124806 nonzeros, 48732 fractions, largest numerator 9827, largest denominator 112; w 156187 nonzeros, 73545 fractions, largest numerator 9827, largest denominator 224; denominator primes [2, 7, 29] -> rational
+  [output] <19x21x31:6776> 0 of 152992161 Brent equations fail; common denominators [22736, 112, 224], partial sums below 2^78 (0.1 s)
+  [output, one coefficient of product 3388 changed] 420 equations fail -> REJECTED
+  RESULT: output with 6776 products VERIFIES EXACTLY; corrupted copy REJECTED; written out/19x21x31_m6776_Q.json (0.7 s)

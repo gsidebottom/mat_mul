@@ -1,0 +1,673 @@
+11x12x23_m1815_Q.json.gz: <11x12x23:1815> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 72 wrong entries -> REJECTED; PASS (2.3 s)
+    [scheme] <11x12x23:1815> 0 of 9217296 Brent equations fail; common denominators [2, 8, 2], partial sums below 2^17 (0.1 s)
+    [scheme, one coefficient of product 907 changed] 480 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+11x12x24_m1848_Q.json.gz: <12x11x24:1848> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 81 wrong entries -> REJECTED; PASS (2.4 s)
+    [scheme] <12x11x24:1848> 0 of 10036224 Brent equations fail; common denominators [8, 8, 2], partial sums below 2^18 (0.1 s)
+    [scheme, one coefficient of product 924 changed] 1824 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+11x12x30_m2341_Q.json.gz: <12x11x30:2341> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 9 wrong entries -> REJECTED; PASS (2.2 s)
+    [scheme] <12x11x30:2341> 0 of 15681600 Brent equations fail; common denominators [4, 4, 2], partial sums below 2^16 (0.0 s)
+    [scheme, one coefficient of product 1170 changed] 320 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+11x15x29_m2856_Q.json.gz: <11x15x29:2856> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 35 wrong entries -> REJECTED; PASS (2.1 s)
+    [scheme] <11x15x29:2856> 0 of 22896225 Brent equations fail; common denominators [1, 12, 6], partial sums below 2^21 (0.0 s)
+    [scheme, one coefficient of product 1428 changed] 496 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+11x16x22_m2357_Q.json.gz: <11x16x22:2357> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 28 wrong entries -> REJECTED; PASS (2.0 s)
+    [scheme] <11x16x22:2357> 0 of 14992384 Brent equations fail; common denominators [2, 2, 9], partial sums below 2^21 (0.1 s)
+    [scheme, one coefficient of product 1178 changed] 432 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+11x17x18_m2042_Q.json.gz: <11x17x18:2042> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 54 wrong entries -> REJECTED; PASS (2.4 s)
+    [scheme] <11x17x18:2042> 0 of 11329956 Brent equations fail; common denominators [2, 4, 2], partial sums below 2^16 (0.1 s)
+    [scheme, one coefficient of product 1021 changed] 768 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+11x17x21_m2371_Q.json.gz: <11x17x21:2371> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 35 wrong entries -> REJECTED; PASS (3.0 s)
+    [scheme] <11x17x21:2371> 0 of 15421329 Brent equations fail; common denominators [24, 2, 12], partial sums below 2^24 (0.1 s)
+    [scheme, one coefficient of product 1185 changed] 560 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+11x18x21_m2439_Q.json.gz: <11x18x21:2439> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 44 wrong entries -> REJECTED; PASS (3.0 s)
+    [scheme] <11x18x21:2439> 0 of 17288964 Brent equations fail; common denominators [8, 2, 12], partial sums below 2^19 (0.1 s)
+    [scheme, one coefficient of product 1219 changed] 1200 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+12x12x23_m1896_Q.json.gz: <12x12x23:1896> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 75 wrong entries -> REJECTED; PASS (2.3 s)
+    [scheme] <12x12x23:1896> 0 of 10969344 Brent equations fail; common denominators [2, 8, 2], partial sums below 2^16 (0.1 s)
+    [scheme, one coefficient of product 948 changed] 2808 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+12x14x29_m2896_Q.json.gz: <12x14x29:2896> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 86 wrong entries -> REJECTED; PASS (2.3 s)
+    [scheme] <12x14x29:2896> 0 of 23736384 Brent equations fail; common denominators [2, 4, 2], partial sums below 2^16 (0.0 s)
+    [scheme, one coefficient of product 1448 changed] 288 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+12x15x17_m1834_Q.json.gz: <12x15x17:1834> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 27 wrong entries -> REJECTED; PASS (1.4 s)
+    [scheme] <12x15x17:1834> 0 of 9363600 Brent equations fail; common denominators [2, 2, 4], partial sums below 2^14 (0.0 s)
+    [scheme, one coefficient of product 917 changed] 160 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+12x15x29_m3007_Q.json.gz: <12x15x29:3007> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 16 wrong entries -> REJECTED; PASS (2.5 s)
+    [scheme] <12x15x29:3007> 0 of 27248400 Brent equations fail; common denominators [1, 4, 2], partial sums below 2^13 (0.0 s)
+    [scheme, one coefficient of product 1503 changed] 480 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+12x16x23_m2536_Q.json.gz: <12x16x23:2536> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 6 wrong entries -> REJECTED; PASS (1.6 s)
+    [scheme] <12x16x23:2536> 0 of 19501056 Brent equations fail; common denominators [2, 2, 1], partial sums below 2^16 (0.0 s)
+    [scheme, one coefficient of product 1268 changed] 48 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+12x17x17_m2057_Q.json.gz: <12x17x17:2057> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 36 wrong entries -> REJECTED; PASS (2.5 s)
+    [scheme] <12x17x17:2057> 0 of 12027024 Brent equations fail; common denominators [2, 12, 2], partial sums below 2^18 (0.1 s)
+    [scheme, one coefficient of product 1028 changed] 204 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+12x17x20_m2398_Q.json.gz: <12x17x20:2398> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 27 wrong entries -> REJECTED; PASS (2.2 s)
+    [scheme] <12x17x20:2398> 0 of 16646400 Brent equations fail; common denominators [4, 2, 2], partial sums below 2^18 (0.0 s)
+    [scheme, one coefficient of product 1199 changed] 920 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+12x17x23_m2771_Q.json.gz: <12x23x17:2771> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 18 wrong entries -> REJECTED; PASS (1.8 s)
+    [scheme] <12x23x17:2771> 0 of 22014864 Brent equations fail; common denominators [3, 1, 1], partial sums below 2^16 (0.0 s)
+    [scheme, one coefficient of product 1385 changed] 360 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+12x17x24_m2832_Q.json.gz: <12x24x17:2832> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 16 wrong entries -> REJECTED; PASS (1.8 s)
+    [scheme] <12x24x17:2832> 0 of 23970816 Brent equations fail; common denominators [1, 1, 1], partial sums below 2^14 (0.0 s)
+    [scheme, one coefficient of product 1416 changed] 224 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+13x14x15_m1643_Q.json.gz: <13x14x15:1643> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 63 wrong entries -> REJECTED; PASS (1.4 s)
+    [scheme] <13x14x15:1643> 0 of 7452900 Brent equations fail; common denominators [5440, 40, 40], partial sums below 2^64 (0.1 s)
+    [scheme, one coefficient of product 821 changed] 2838 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+15x17x28_m4140_Q.json.gz: <15x28x17:4140> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (4.4 s)
+    [scheme] <15x28x17:4140> 0 of 50979600 Brent equations fail; common denominators [1, 1, 1], partial sums below 2^18 (0.2 s)
+    [scheme, one coefficient of product 2070 changed] 1440 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+15x19x19_m3175_Q.json.gz: <15x19x19:3175> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 10 wrong entries -> REJECTED; PASS (2.4 s)
+    [scheme] <15x19x19:3175> 0 of 29322225 Brent equations fail; common denominators [8400, 84, 168], partial sums below 2^73 (0.1 s)
+    [scheme, one coefficient of product 1587 changed] 287 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+15x23x28_m5488_Q.json.gz: <15x28x23:5488> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (2.7 s)
+    [scheme] <15x28x23:5488> 0 of 93315600 Brent equations fail; common denominators [1, 1, 1], partial sums below 2^14 (0.1 s)
+    [scheme, one coefficient of product 2744 changed] 48 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+15x28x29_m6733_Q.json.gz: <15x28x29:6733> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 6 wrong entries -> REJECTED; PASS (4.9 s)
+    [scheme] <15x28x29:6733> 0 of 148352400 Brent equations fail; common denominators [1, 1, 1], partial sums below 2^13 (0.1 s)
+    [scheme, one coefficient of product 3366 changed] 288 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+15x29x31_m7517_Q.json.gz: <15x31x29:7517> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 9 wrong entries -> REJECTED; PASS (6.5 s)
+    [scheme] <15x31x29:7517> 0 of 181845225 Brent equations fail; common denominators [4, 1, 1], partial sums below 2^17 (0.2 s)
+    [scheme, one coefficient of product 3758 changed] 96 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+15x29x32_m7636_Q.json.gz: <15x32x29:7636> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 30 wrong entries -> REJECTED; PASS (5.9 s)
+    [scheme] <15x32x29:7636> 0 of 193766400 Brent equations fail; common denominators [1, 1, 1], partial sums below 2^13 (0.2 s)
+    [scheme, one coefficient of product 3818 changed] 192 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+16x18x19_m3068_Q.json.gz: <16x18x19:3068> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 14 wrong entries -> REJECTED; PASS (3.6 s)
+    [scheme] <16x18x19:3068> 0 of 29942784 Brent equations fail; common denominators [8400, 84, 168], partial sums below 2^74 (0.2 s)
+    [scheme, one coefficient of product 1534 changed] 920 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+17x17x18_m2887_Q.json.gz: <17x18x17:2887> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 52 wrong entries -> REJECTED; PASS (3.1 s)
+    [scheme] <17x18x17:2887> 0 of 27060804 Brent equations fail; common denominators [8400, 84, 168], partial sums below 2^73 (0.2 s)
+    [scheme, one coefficient of product 1443 changed] 300 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+17x17x19_m3064_Q.json.gz: <17x17x19:3064> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (3.3 s)
+    [scheme] <17x17x19:3064> 0 of 30151081 Brent equations fail; common denominators [16800, 42, 168], partial sums below 2^76 (0.1 s)
+    [scheme, one coefficient of product 1532 changed] 3816 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+17x20x20_m3771_Q.json.gz: <17x20x20:3771> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 13 wrong entries -> REJECTED; PASS (19.3 s)
+    [scheme] <17x20x20:3771> 0 of 46240000 Brent equations fail; common denominators [1455104, 1792, 17920], partial sums below 2^88 (7.5 s)
+    [scheme, one coefficient of product 1885 changed] 4550 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+17x20x21_m3973_Q.json.gz: <17x20x21:3973> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 10 wrong entries -> REJECTED; PASS (4.8 s)
+    [scheme] <17x20x21:3973> 0 of 50979600 Brent equations fail; common denominators [22736, 112, 224], partial sums below 2^79 (0.3 s)
+    [scheme, one coefficient of product 1986 changed] 4424 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+17x21x21_m4197_Q.json.gz: <17x21x21:4197> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 57 wrong entries -> REJECTED; PASS (4.0 s)
+    [scheme] <17x21x21:4197> 0 of 56205009 Brent equations fail; common denominators [22736, 112, 224], partial sums below 2^78 (0.2 s)
+    [scheme, one coefficient of product 2098 changed] 50 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+18x20x21_m4056_Q.json.gz: <18x20x21:4056> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (4.8 s)
+    [scheme] <18x20x21:4056> 0 of 57153600 Brent equations fail; common denominators [22736, 112, 224], partial sums below 2^79 (0.4 s)
+    [scheme, one coefficient of product 2028 changed] 1188 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+18x22x22_m4807_Q.json.gz: <18x22x22:4807> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 6 wrong entries -> REJECTED; PASS (26.8 s)
+    [scheme] <18x22x22:4807> 0 of 75898944 Brent equations fail; common denominators [912384, 1296, 75168], partial sums below 2^95 (12.7 s)
+    [scheme, one coefficient of product 2403 changed] 4548 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+18x22x23_m5048_Q.json.gz: <18x22x23:5048> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (6.7 s)
+    [scheme] <18x22x23:5048> 0 of 82955664 Brent equations fail; common denominators [25344, 144, 144], partial sums below 2^81 (0.5 s)
+    [scheme, one coefficient of product 2524 changed] 5307 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+18x28x29_m7965_Q.json.gz: <18x28x29:7965> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 6 wrong entries -> REJECTED; PASS (6.3 s)
+    [scheme] <18x28x29:7965> 0 of 213627456 Brent equations fail; common denominators [1, 1, 1], partial sums below 2^14 (0.2 s)
+    [scheme, one coefficient of product 3982 changed] 384 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+19x19x20_m3833_Q.json.gz: <19x20x19:3833> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 57 wrong entries -> REJECTED; PASS (4.5 s)
+    [scheme] <19x20x19:3833> 0 of 52128400 Brent equations fail; common denominators [22736, 224, 224], partial sums below 2^78 (0.3 s)
+    [scheme, one coefficient of product 1916 changed] 729 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+19x19x21_m4051_Q.json.gz: <19x19x21:4051> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (5.1 s)
+    [scheme] <19x19x21:4051> 0 of 57471561 Brent equations fail; common denominators [45472, 1680, 224], partial sums below 2^84 (0.4 s)
+    [scheme, one coefficient of product 2025 changed] 6545 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+19x20x21_m4128_Q.json.gz: <19x20x21:4128> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (5.2 s)
+    [scheme] <19x20x21:4128> 0 of 63680400 Brent equations fail; common denominators [22736, 112, 224], partial sums below 2^79 (0.4 s)
+    [scheme, one coefficient of product 2064 changed] 5856 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+19x21x21_m4370_Q.json.gz: <19x21x21:4370> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (4.5 s)
+    [scheme] <19x21x21:4370> 0 of 70207641 Brent equations fail; common denominators [22736, 112, 224], partial sums below 2^78 (0.2 s)
+    [scheme, one coefficient of product 2185 changed] 420 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+19x22x22_m4894_Q.json.gz: <19x22x22:4894> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (31.9 s)
+    [scheme] <19x22x22:4894> 0 of 84566416 Brent equations fail; common denominators [456192, 1296, 12960], partial sums below 2^90 (13.0 s)
+    [scheme, one coefficient of product 2447 changed] 3970 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+19x22x23_m5141_Q.json.gz: <19x22x23:5141> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 13 wrong entries -> REJECTED; PASS (7.0 s)
+    [scheme] <19x22x23:5141> 0 of 92428996 Brent equations fail; common denominators [25344, 144, 144], partial sums below 2^81 (0.5 s)
+    [scheme, one coefficient of product 2570 changed] 8268 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+19x23x23_m5409_Q.json.gz: <19x23x23:5409> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 10 wrong entries -> REJECTED; PASS (5.8 s)
+    [scheme] <19x23x23:5409> 0 of 101022601 Brent equations fail; common denominators [25344, 144, 288], partial sums below 2^81 (0.3 s)
+    [scheme, one coefficient of product 2704 changed] 490 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+20x22x23_m5235_Q.json.gz: <20x22x23:5235> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (7.3 s)
+    [scheme] <20x22x23:5235> 0 of 102414400 Brent equations fail; common denominators [25344, 144, 144], partial sums below 2^81 (0.5 s)
+    [scheme, one coefficient of product 2617 changed] 1296 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+20x24x24_m6126_Q.json.gz: <20x24x24:6126> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 10 wrong entries -> REJECTED; PASS (42.5 s)
+    [scheme] <20x24x24:6126> 0 of 132710400 Brent equations fail; common denominators [9590400, 3600, 208800], partial sums below 2^100 (38.2 s)
+    [scheme, one coefficient of product 3063 changed] 48960 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+21x21x23_m5231_Q.json.gz: <21x21x23:5231> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (7.0 s)
+    [scheme] <21x21x23:5231> 0 of 102880449 Brent equations fail; common denominators [50688, 72, 144], partial sums below 2^81 (0.6 s)
+    [scheme, one coefficient of product 2615 changed] 10925 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+21x22x22_m5057_Q.json.gz: <21x22x22:5057> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (25.3 s)
+    [scheme] <21x22x22:5057> 0 of 103306896 Brent equations fail; common denominators [228096, 1296, 2592], partial sums below 2^85 (47.7 s)
+    [scheme, one coefficient of product 2528 changed] 168 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+21x22x23_m5316_Q.json.gz: <21x22x23:5316> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (6.8 s)
+    [scheme] <21x22x23:5316> 0 of 112911876 Brent equations fail; common denominators [25344, 144, 144], partial sums below 2^81 (0.7 s)
+    [scheme, one coefficient of product 2658 changed] 1296 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+21x23x23_m5600_Q.json.gz: <21x23x23:5600> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 10 wrong entries -> REJECTED; PASS (6.5 s)
+    [scheme] <21x23x23:5600> 0 of 123409881 Brent equations fail; common denominators [25344, 144, 288], partial sums below 2^81 (0.4 s)
+    [scheme, one coefficient of product 2800 changed] 50 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+21x24x24_m6223_Q.json.gz: <21x24x24:6223> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (50.6 s)
+    [scheme] <21x24x24:6223> 0 of 146313216 Brent equations fail; common denominators [4795200, 3600, 36000], partial sums below 2^95 (42.5 s)
+    [scheme, one coefficient of product 3111 changed] 3848 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+21x25x25_m6831_Q.json.gz: <21x25x25:6831> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 10 wrong entries -> REJECTED; PASS (16.1 s)
+    [scheme] <21x25x25:6831> 0 of 172265625 Brent equations fail; common denominators [59940, 180, 360], partial sums below 2^85 (2.3 s)
+    [scheme, one coefficient of product 3415 changed] 40 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+22x24x24_m6304_Q.json.gz: <22x24x24:6304> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 10 wrong entries -> REJECTED; PASS (35.8 s)
+    [scheme] <22x24x24:6304> 0 of 160579584 Brent equations fail; common denominators [1198800, 3600, 7200], partial sums below 2^90 (127.3 s)
+    [scheme, one coefficient of product 3152 changed] 304128 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+22x24x25_m6615_Q.json.gz: <22x24x25:6615> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 16 wrong entries -> REJECTED; PASS (9.7 s)
+    [scheme] <22x24x25:6615> 0 of 174240000 Brent equations fail; common denominators [59940, 180, 180], partial sums below 2^85 (1.0 s)
+    [scheme, one coefficient of product 3307 changed] 10440 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+22x25x25_m6935_Q.json.gz: <22x25x25:6935> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 68 wrong entries -> REJECTED; PASS (7.8 s)
+    [scheme] <22x25x25:6935> 0 of 189062500 Brent equations fail; common denominators [59940, 180, 360], partial sums below 2^84 (0.6 s)
+    [scheme, one coefficient of product 3467 changed] 70 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+22x26x26_m7662_Q.json.gz: <22x26x26:7662> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 14 wrong entries -> REJECTED; PASS (51.5 s)
+    [scheme] <22x26x26:7662> 0 of 221176384 Brent equations fail; common denominators [7937600, 4840, 140360], partial sums below 2^101 (199.6 s)
+    [scheme, one coefficient of product 3831 changed] 30420 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+23x23x24_m6325_Q.json.gz: <23x24x23:6325> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (38.9 s)
+    [scheme] <23x24x23:6325> 0 of 161188416 Brent equations fail; common denominators [1198800, 3600, 7200], partial sums below 2^90 (149.0 s)
+    [scheme, one coefficient of product 3162 changed] 280900 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+23x23x25_m6605_Q.json.gz: <23x23x25:6605> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 75 wrong entries -> REJECTED; PASS (10.0 s)
+    [scheme] <23x23x25:6605> 0 of 174900625 Brent equations fail; common denominators [119880, 180, 360], partial sums below 2^89 (1.0 s)
+    [scheme, one coefficient of product 3302 changed] 1350 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+23x24x24_m6396_Q.json.gz: <23x24x24:6396> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (41.6 s)
+    [scheme] <23x24x24:6396> 0 of 175509504 Brent equations fail; common denominators [1198800, 3600, 7200], partial sums below 2^89 (166.9 s)
+    [scheme, one coefficient of product 3198 changed] 316800 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+23x24x25_m6698_Q.json.gz: <23x24x25:6698> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (10.9 s)
+    [scheme] <23x24x25:6698> 0 of 190440000 Brent equations fail; common denominators [59940, 180, 360], partial sums below 2^86 (1.3 s)
+    [scheme, one coefficient of product 3349 changed] 1404 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+23x25x25_m7036_Q.json.gz: <23x25x25:7036> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (9.6 s)
+    [scheme] <23x25x25:7036> 0 of 206640625 Brent equations fail; common denominators [59940, 180, 360], partial sums below 2^85 (0.7 s)
+    [scheme, one coefficient of product 3518 changed] 5472 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+23x26x26_m7766_Q.json.gz: <23x26x26:7766> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (69.2 s)
+    [scheme] <23x26x26:7766> 0 of 241740304 Brent equations fail; common denominators [3968800, 4840, 24200], partial sums below 2^96 (256.8 s)
+    [scheme, one coefficient of product 3883 changed] 196 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+23x27x27_m8484_Q.json.gz: <23x27x27:8484> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 547 wrong entries -> REJECTED; PASS (29.2 s)
+    [scheme] <23x27x27:8484> 0 of 281132289 Brent equations fail; common denominators [180400, 220, 4840], partial sums below 2^92 (5.2 s)
+    [scheme, one coefficient of product 4242 changed] 100 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+24x24x25_m6809_Q.json.gz: <24x24x25:6809> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 10 wrong entries -> REJECTED; PASS (11.7 s)
+    [scheme] <24x24x25:6809> 0 of 207360000 Brent equations fail; common denominators [59940, 180, 180], partial sums below 2^85 (1.9 s)
+    [scheme, one coefficient of product 3404 changed] 1508 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+24x25x25_m7146_Q.json.gz: <24x25x25:7146> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (14.3 s)
+    [scheme] <24x25x25:7146> 0 of 225000000 Brent equations fail; common denominators [59940, 180, 180], partial sums below 2^85 (1.7 s)
+    [scheme, one coefficient of product 3573 changed] 8816 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+24x26x26_m7852_Q.json.gz: <24x26x26:7852> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (80.5 s)
+    [scheme] <24x26x26:7852> 0 of 263218176 Brent equations fail; common denominators [1984400, 4840, 4840], partial sums below 2^92 (274.6 s)
+    [scheme, one coefficient of product 3926 changed] 100 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+24x26x27_m8215_Q.json.gz: <24x26x27:8215> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (49.1 s)
+    [scheme] <24x26x27:8215> 0 of 283855104 Brent equations fail; common denominators [180400, 220, 2420], partial sums below 2^97 (12.3 s)
+    [scheme, one coefficient of product 4107 changed] 9450 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+24x27x27_m8598_Q.json.gz: <24x27x27:8598> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (41.2 s)
+    [scheme] <24x27x27:8598> 0 of 306110016 Brent equations fail; common denominators [180400, 220, 4840], partial sums below 2^92 (6.7 s)
+    [scheme, one coefficient of product 4299 changed] 730 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+25x25x26_m7874_Q.json.gz: <25x25x26:7874> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 10 wrong entries -> REJECTED; PASS (77.2 s)
+    [scheme] <25x25x26:7874> 0 of 264062500 Brent equations fail; common denominators [1984400, 4840, 4840], partial sums below 2^91 (276.0 s)
+    [scheme, one coefficient of product 3937 changed] 196 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+25x25x27_m8206_Q.json.gz: <25x25x27:8206> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 674 wrong entries -> REJECTED; PASS (45.8 s)
+    [scheme] <25x25x27:8206> 0 of 284765625 Brent equations fail; common denominators [360800, 110, 2420], partial sums below 2^96 (10.9 s)
+    [scheme, one coefficient of product 4103 changed] 155 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+25x26x26_m7951_Q.json.gz: <25x26x26:7951> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 14 wrong entries -> REJECTED; PASS (82.8 s)
+    [scheme] <25x26x26:7951> 0 of 285610000 Brent equations fail; common denominators [1984400, 4840, 4840], partial sums below 2^91 (344.1 s)
+    [scheme, one coefficient of product 3975 changed] 196 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+25x26x27_m8307_Q.json.gz: <25x26x27:8307> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 10 wrong entries -> REJECTED; PASS (46.4 s)
+    [scheme] <25x26x27:8307> 0 of 308002500 Brent equations fail; common denominators [180400, 220, 2420], partial sums below 2^96 (13.4 s)
+    [scheme, one coefficient of product 4153 changed] 1736 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+25x27x27_m8708_Q.json.gz: <25x27x27:8708> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (45.6 s)
+    [scheme] <25x27x27:8708> 0 of 332150625 Brent equations fail; common denominators [180400, 220, 4840], partial sums below 2^92 (8.1 s)
+    [scheme, one coefficient of product 4354 changed] 540 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+25x29x29_m10367_Q.json.gz: <25x29x29:10367> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 10 wrong entries -> REJECTED; PASS (20.5 s)
+    [scheme] <25x29x29:10367> 0 of 442050625 Brent equations fail; common denominators [14520, 264, 528], partial sums below 2^87 (2.2 s)
+    [scheme, one coefficient of product 5183 changed] 7216 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+26x26x27_m8426_Q.json.gz: <26x26x27:8426> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 10 wrong entries -> REJECTED; PASS (52.5 s)
+    [scheme] <26x26x27:8426> 0 of 333135504 Brent equations fail; common denominators [180400, 220, 2420], partial sums below 2^91 (15.6 s)
+    [scheme, one coefficient of product 4213 changed] 1736 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+26x27x27_m8817_Q.json.gz: <26x27x27:8817> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 701 wrong entries -> REJECTED; PASS (49.0 s)
+    [scheme] <26x27x27:8817> 0 of 359254116 Brent equations fail; common denominators [180400, 220, 2420], partial sums below 2^91 (8.9 s)
+    [scheme, one coefficient of product 4408 changed] 560 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+26x28x28_m9632_Q.json.gz: <26x28x28:9632> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 14 wrong entries -> REJECTED; PASS (101.7 s)
+    [scheme] <26x28x28:9632> 0 of 415507456 Brent equations fail; common denominators [348480, 6336, 6336], partial sums below 2^91 (443.4 s)
+    [scheme, one coefficient of product 4816 changed] 196 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+26x28x29_m10056_Q.json.gz: <26x28x29:10056> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (25.7 s)
+    [scheme] <26x28x29:10056> 0 of 445716544 Brent equations fail; common denominators [14520, 264, 264], partial sums below 2^87 (5.1 s)
+    [scheme, one coefficient of product 5028 changed] 1860 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+26x29x29_m10488_Q.json.gz: <26x29x29:10488> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (17.0 s)
+    [scheme] <26x29x29:10488> 0 of 478121956 Brent equations fail; common denominators [14520, 264, 528], partial sums below 2^87 (1.9 s)
+    [scheme, one coefficient of product 5244 changed] 3080 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+27x27x28_m9655_Q.json.gz: <27x27x28:9655> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (100.1 s)
+    [scheme] <27x27x28:9655> 0 of 416649744 Brent equations fail; common denominators [696960, 6336, 6336], partial sums below 2^91 (414.4 s)
+    [scheme, one coefficient of product 4827 changed] 112 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+27x27x29_m10053_Q.json.gz: <27x27x29:10053> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (28.1 s)
+    [scheme] <27x27x29:10053> 0 of 446941881 Brent equations fail; common denominators [29040, 264, 528], partial sums below 2^89 (4.4 s)
+    [scheme, one coefficient of product 5026 changed] 1914 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+27x28x28_m9738_Q.json.gz: <27x28x28:9738> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 14 wrong entries -> REJECTED; PASS (106.3 s)
+    [scheme] <27x28x28:9738> 0 of 448084224 Brent equations fail; common denominators [348480, 6336, 6336], partial sums below 2^90 (439.8 s)
+    [scheme, one coefficient of product 4869 changed] 196 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+27x28x29_m10164_Q.json.gz: <27x28x29:10164> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (28.4 s)
+    [scheme] <27x28x29:10164> 0 of 480661776 Brent equations fail; common denominators [14520, 264, 528], partial sums below 2^88 (5.1 s)
+    [scheme, one coefficient of product 5082 changed] 1980 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+27x29x29_m10605_Q.json.gz: <27x29x29:10605> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (19.5 s)
+    [scheme] <27x29x29:10605> 0 of 515607849 Brent equations fail; common denominators [14520, 264, 528], partial sums below 2^87 (2.7 s)
+    [scheme, one coefficient of product 5302 changed] 6832 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+27x31x31_m12508_Q.json.gz: <27x31x31:12508> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (23.5 s)
+    [scheme] <27x31x31:12508> 0 of 673246809 Brent equations fail; common denominators [366912, 312, 624], partial sums below 2^93 (3.1 s)
+    [scheme, one coefficient of product 6254 changed] 4485 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+28x28x29_m10279_Q.json.gz: <28x29x28:10279> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 33 wrong entries -> REJECTED; PASS (29.0 s)
+    [scheme] <28x29x28:10279> 0 of 516925696 Brent equations fail; common denominators [14520, 264, 264], partial sums below 2^87 (5.7 s)
+    [scheme, one coefficient of product 5139 changed] 480 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+28x29x29_m10727_Q.json.gz: <28x29x29:10727> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (25.7 s)
+    [scheme] <28x29x29:10727> 0 of 554508304 Brent equations fail; common denominators [14520, 264, 264], partial sums below 2^87 (3.5 s)
+    [scheme, one coefficient of product 5363 changed] 600 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+28x30x31_m12142_Q.json.gz: <30x28x31:12142> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (34.0 s)
+    [scheme] <30x28x31:12142> 0 of 678081600 Brent equations fail; common denominators [733824, 156, 312], partial sums below 2^94 (9.7 s)
+    [scheme, one coefficient of product 6071 changed] 15340 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+28x31x31_m12637_Q.json.gz: <28x31x31:12637> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 133 wrong entries -> REJECTED; PASS (27.8 s)
+    [scheme] <28x31x31:12637> 0 of 724040464 Brent equations fail; common denominators [366912, 312, 624], partial sums below 2^94 (5.3 s)
+    [scheme, one coefficient of product 6318 changed] 90 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+29x29x31_m12147_Q.json.gz: <29x29x31:12147> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (36.2 s)
+    [scheme] <29x29x31:12147> 0 of 679697041 Brent equations fail; common denominators [733824, 156, 312], partial sums below 2^94 (9.8 s)
+    [scheme, one coefficient of product 6073 changed] 13080 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+29x30x31_m12263_Q.json.gz: <30x29x31:12263> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (37.1 s)
+    [scheme] <30x29x31:12263> 0 of 727380900 Brent equations fail; common denominators [733824, 156, 312], partial sums below 2^97 (8.8 s)
+    [scheme, one coefficient of product 6131 changed] 2294 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+29x31x31_m12762_Q.json.gz: <29x31x31:12762> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (30.8 s)
+    [scheme] <29x31x31:12762> 0 of 776681161 Brent equations fail; common denominators [366912, 312, 624], partial sums below 2^94 (5.7 s)
+    [scheme, one coefficient of product 6381 changed] 60 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+30x30x31_m12383_Q.json.gz: <30x30x31:12383> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (37.6 s)
+    [scheme] <30x30x31:12383> 0 of 778410000 Brent equations fail; common denominators [366912, 312, 312], partial sums below 2^93 (9.4 s)
+    [scheme, one coefficient of product 6191 changed] 2496 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+30x31x31_m12893_Q.json.gz: <30x31x31:12893> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 12 wrong entries -> REJECTED; PASS (31.6 s)
+    [scheme] <30x31x31:12893> 0 of 831168900 Brent equations fail; common denominators [366912, 312, 312], partial sums below 2^94 (6.2 s)
+    [scheme, one coefficient of product 6446 changed] 640 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+3x29x29_m1818_Q.json.gz: <3x29x29:1818> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 2 wrong entries -> REJECTED; PASS (0.8 s)
+    [scheme] <3x29x29:1818> 0 of 6365529 Brent equations fail; common denominators [3, 1, 2], partial sums below 2^16 (0.0 s)
+    [scheme, one coefficient of product 909 changed] 16 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+3x29x30_m1868_Q.json.gz: <3x30x29:1868> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 4 wrong entries -> REJECTED; PASS (0.8 s)
+    [scheme] <3x30x29:1868> 0 of 6812100 Brent equations fail; common denominators [1, 1, 2], partial sums below 2^13 (0.0 s)
+    [scheme, one coefficient of product 934 changed] 36 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+4x14x17_m642_Q.json.gz: <4x14x17:642> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 6 wrong entries -> REJECTED; PASS (0.1 s)
+    [scheme] <4x14x17:642> 0 of 906304 Brent equations fail; common denominators [4, 24, 1], partial sums below 2^20 (0.0 s)
+    [scheme, one coefficient of product 321 changed] 102 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+4x29x29_m2114_Q.json.gz: <4x29x29:2114> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (1.0 s)
+    [scheme] <4x29x29:2114> 0 of 11316496 Brent equations fail; common denominators [2, 1, 1], partial sums below 2^15 (0.0 s)
+    [scheme, one coefficient of product 1057 changed] 56 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+4x29x30_m2161_Q.json.gz: <4x29x30:2161> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 4 wrong entries -> REJECTED; PASS (0.9 s)
+    [scheme] <4x29x30:2161> 0 of 12110400 Brent equations fail; common denominators [2, 1, 1], partial sums below 2^14 (0.0 s)
+    [scheme, one coefficient of product 1080 changed] 48 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+5x17x30_m1673_Q.json.gz: <5x17x30:1673> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 24 wrong entries -> REJECTED; PASS (2.3 s)
+    [scheme] <5x17x30:1673> 0 of 6502500 Brent equations fail; common denominators [2, 4, 2], partial sums below 2^16 (0.0 s)
+    [scheme, one coefficient of product 836 changed] 90 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+5x18x30_m1727_Q.json.gz: <5x18x30:1727> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 26 wrong entries -> REJECTED; PASS (2.3 s)
+    [scheme] <5x18x30:1727> 0 of 7290000 Brent equations fail; common denominators [1, 4, 2], partial sums below 2^13 (0.0 s)
+    [scheme, one coefficient of product 863 changed] 320 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+5x21x29_m1982_Q.json.gz: <5x21x29:1982> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 103 wrong entries -> REJECTED; PASS (7.3 s)
+    [scheme] <5x21x29:1982> 0 of 9272025 Brent equations fail; common denominators [1, 4, 2], partial sums below 2^19 (0.2 s)
+    [scheme, one coefficient of product 991 changed] 3280 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+5x21x30_m2020_Q.json.gz: <5x21x30:2020> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 54 wrong entries -> REJECTED; PASS (7.0 s)
+    [scheme] <5x21x30:2020> 0 of 9922500 Brent equations fail; common denominators [1, 4, 2], partial sums below 2^16 (0.2 s)
+    [scheme, one coefficient of product 1010 changed] 4752 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+5x24x30_m2313_Q.json.gz: <5x24x30:2313> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 30 wrong entries -> REJECTED; PASS (12.6 s)
+    [scheme] <5x24x30:2313> 0 of 12960000 Brent equations fail; common denominators [1, 4, 2], partial sums below 2^18 (0.5 s)
+    [scheme, one coefficient of product 1156 changed] 4320 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x13x29_m1416_Q.json.gz: <6x13x29:1416> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 30 wrong entries -> REJECTED; PASS (2.2 s)
+    [scheme] <6x13x29:1416> 0 of 5116644 Brent equations fail; common denominators [5, 24, 2], partial sums below 2^21 (0.1 s)
+    [scheme, one coefficient of product 708 changed] 864 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x13x30_m1446_Q.json.gz: <6x13x30:1446> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 18 wrong entries -> REJECTED; PASS (2.2 s)
+    [scheme] <6x13x30:1446> 0 of 5475600 Brent equations fail; common denominators [5, 8, 2], partial sums below 2^16 (0.1 s)
+    [scheme, one coefficient of product 723 changed] 320 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x14x29_m1504_Q.json.gz: <6x14x29:1504> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 30 wrong entries -> REJECTED; PASS (2.5 s)
+    [scheme] <6x14x29:1504> 0 of 5934096 Brent equations fail; common denominators [2, 12, 2], partial sums below 2^19 (0.1 s)
+    [scheme, one coefficient of product 752 changed] 432 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x14x30_m1537_Q.json.gz: <6x14x30:1537> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 30 wrong entries -> REJECTED; PASS (2.3 s)
+    [scheme] <6x14x30:1537> 0 of 6350400 Brent equations fail; common denominators [2, 4, 2], partial sums below 2^14 (0.0 s)
+    [scheme, one coefficient of product 768 changed] 432 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x15x17_m979_Q.json.gz: <6x15x17:979> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (0.8 s)
+    [scheme] <6x15x17:979> 0 of 2340900 Brent equations fail; common denominators [1, 4, 2], partial sums below 2^11 (0.0 s)
+    [scheme, one coefficient of product 489 changed] 120 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x17x29_m1794_Q.json.gz: <6x17x29:1794> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 30 wrong entries -> REJECTED; PASS (5.0 s)
+    [scheme] <6x17x29:1794> 0 of 8749764 Brent equations fail; common denominators [2, 108, 2], partial sums below 2^22 (0.1 s)
+    [scheme, one coefficient of product 897 changed] 360 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x17x30_m1826_Q.json.gz: <6x17x30:1826> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 30 wrong entries -> REJECTED; PASS (2.9 s)
+    [scheme] <6x17x30:1826> 0 of 9363600 Brent equations fail; common denominators [2, 4, 2], partial sums below 2^14 (0.0 s)
+    [scheme, one coefficient of product 913 changed] 320 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x18x23_m1536_Q.json.gz: <6x18x23:1536> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 9 wrong entries -> REJECTED; PASS (1.7 s)
+    [scheme] <6x18x23:1536> 0 of 6170256 Brent equations fail; common denominators [1, 4, 2], partial sums below 2^12 (0.0 s)
+    [scheme, one coefficient of product 768 changed] 240 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x19x30_m2046_Q.json.gz: <6x19x30:2046> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 20 wrong entries -> REJECTED; PASS (11.0 s)
+    [scheme] <6x19x30:2046> 0 of 11696400 Brent equations fail; common denominators [92, 4, 2], partial sums below 2^23 (0.6 s)
+    [scheme, one coefficient of product 1023 changed] 5064 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x20x29_m2102_Q.json.gz: <6x20x29:2102> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 20 wrong entries -> REJECTED; PASS (14.7 s)
+    [scheme] <6x20x29:2102> 0 of 12110400 Brent equations fail; common denominators [8, 8, 2], partial sums below 2^22 (0.8 s)
+    [scheme, one coefficient of product 1051 changed] 8008 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x20x30_m2137_Q.json.gz: <6x20x30:2137> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 54 wrong entries -> REJECTED; PASS (10.2 s)
+    [scheme] <6x20x30:2137> 0 of 12960000 Brent equations fail; common denominators [8, 4, 2], partial sums below 2^20 (0.5 s)
+    [scheme, one coefficient of product 1068 changed] 4884 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x21x27_m2077_Q.json.gz: <6x21x27:2077> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 68 wrong entries -> REJECTED; PASS (28.5 s)
+    [scheme] <6x21x27:2077> 0 of 11573604 Brent equations fail; common denominators [1, 48593390223456, 6], partial sums below 2^70 (0.9 s)
+    [scheme, one coefficient of product 1038 changed] 17376 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x21x28_m2132_Q.json.gz: <6x21x28:2132> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 64 wrong entries -> REJECTED; PASS (16.0 s)
+    [scheme] <6x21x28:2132> 0 of 12446784 Brent equations fail; common denominators [1, 4320, 2], partial sums below 2^30 (0.6 s)
+    [scheme, one coefficient of product 1066 changed] 9888 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x21x29_m2173_Q.json.gz: <6x21x29:2173> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 52 wrong entries -> REJECTED; PASS (9.8 s)
+    [scheme] <6x21x29:2173> 0 of 13351716 Brent equations fail; common denominators [1, 8, 2], partial sums below 2^18 (0.3 s)
+    [scheme, one coefficient of product 1086 changed] 3968 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x22x29_m2325_Q.json.gz: <6x22x29:2325> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 33 wrong entries -> REJECTED; PASS (20.4 s)
+    [scheme] <6x22x29:2325> 0 of 14653584 Brent equations fail; common denominators [92, 24, 2], partial sums below 2^31 (2.2 s)
+    [scheme, one coefficient of product 1162 changed] 30294 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x22x30_m2366_Q.json.gz: <6x22x30:2366> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 27 wrong entries -> REJECTED; PASS (17.4 s)
+    [scheme] <6x22x30:2366> 0 of 15681600 Brent equations fail; common denominators [92, 24, 2], partial sums below 2^29 (1.9 s)
+    [scheme, one coefficient of product 1183 changed] 8352 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x23x24_m1995_Q.json.gz: <6x24x23:1995> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 8 wrong entries -> REJECTED; PASS (3.1 s)
+    [scheme] <6x24x23:1995> 0 of 10969344 Brent equations fail; common denominators [4, 2, 1], partial sums below 2^14 (0.0 s)
+    [scheme, one coefficient of product 997 changed] 800 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x23x29_m2414_Q.json.gz: <6x23x29:2414> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 24 wrong entries -> REJECTED; PASS (21.5 s)
+    [scheme] <6x23x29:2414> 0 of 16016004 Brent equations fail; common denominators [8, 48, 2], partial sums below 2^28 (2.0 s)
+    [scheme, one coefficient of product 1207 changed] 27378 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x23x30_m2457_Q.json.gz: <6x23x30:2457> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 27 wrong entries -> REJECTED; PASS (17.3 s)
+    [scheme] <6x23x30:2457> 0 of 17139600 Brent equations fail; common denominators [8, 4, 2], partial sums below 2^22 (1.5 s)
+    [scheme, one coefficient of product 1228 changed] 11664 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x24x29_m2490_Q.json.gz: <6x24x29:2490> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 26 wrong entries -> REJECTED; PASS (15.7 s)
+    [scheme] <6x24x29:2490> 0 of 17438976 Brent equations fail; common denominators [1, 24, 2], partial sums below 2^22 (1.0 s)
+    [scheme, one coefficient of product 1245 changed] 7512 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x26x29_m2751_Q.json.gz: <6x26x29:2751> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 6 wrong entries -> REJECTED; PASS (6.3 s)
+    [scheme] <6x26x29:2751> 0 of 20466576 Brent equations fail; common denominators [4, 1, 1], partial sums below 2^19 (0.2 s)
+    [scheme, one coefficient of product 1375 changed] 48 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x26x32_m3021_Q.json.gz: <6x26x32:3021> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 36 wrong entries -> REJECTED; PASS (9.6 s)
+    [scheme] <6x26x32:3021> 0 of 24920064 Brent equations fail; common denominators [30, 1, 1], partial sums below 2^23 (0.3 s)
+    [scheme, one coefficient of product 1510 changed] 2880 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x27x29_m2839_Q.json.gz: <6x29x27:2839> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 6 wrong entries -> REJECTED; PASS (5.3 s)
+    [scheme] <6x29x27:2839> 0 of 22071204 Brent equations fail; common denominators [3, 1, 1], partial sums below 2^18 (0.1 s)
+    [scheme, one coefficient of product 1419 changed] 792 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x27x32_m3117_Q.json.gz: <6x27x32:3117> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 36 wrong entries -> REJECTED; PASS (8.7 s)
+    [scheme] <6x27x32:3117> 0 of 26873856 Brent equations fail; common denominators [15, 1, 1], partial sums below 2^22 (0.2 s)
+    [scheme, one coefficient of product 1558 changed] 672 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x28x29_m2907_Q.json.gz: <6x29x28:2907> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 20 wrong entries -> REJECTED; PASS (5.0 s)
+    [scheme] <6x29x28:2907> 0 of 23736384 Brent equations fail; common denominators [4, 1, 1], partial sums below 2^18 (0.1 s)
+    [scheme, one coefficient of product 1453 changed] 2016 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x29x31_m3252_Q.json.gz: <6x29x31:3252> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 32 wrong entries -> REJECTED; PASS (10.6 s)
+    [scheme] <6x29x31:3252> 0 of 29095236 Brent equations fail; common denominators [6, 2, 1], partial sums below 2^23 (0.3 s)
+    [scheme, one coefficient of product 1626 changed] 1908 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x29x32_m3318_Q.json.gz: <6x29x32:3318> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 24 wrong entries -> REJECTED; PASS (9.2 s)
+    [scheme] <6x29x32:3318> 0 of 31002624 Brent equations fail; common denominators [6, 1, 1], partial sums below 2^20 (0.3 s)
+    [scheme, one coefficient of product 1659 changed] 846 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x7x23_m653_Q.json.gz: <6x7x23:653> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 6 wrong entries -> REJECTED; PASS (0.6 s)
+    [scheme] <6x7x23:653> 0 of 933156 Brent equations fail; common denominators [22, 24, 2], partial sums below 2^20 (0.0 s)
+    [scheme, one coefficient of product 326 changed] 160 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x7x24_m668_Q.json.gz: <6x7x24:668> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 9 wrong entries -> REJECTED; PASS (0.6 s)
+    [scheme] <6x7x24:668> 0 of 1016064 Brent equations fail; common denominators [22, 8, 2], partial sums below 2^17 (0.0 s)
+    [scheme, one coefficient of product 334 changed] 192 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x8x23_m729_Q.json.gz: <6x8x23:729> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 10 wrong entries -> REJECTED; PASS (0.7 s)
+    [scheme] <6x8x23:729> 0 of 1218816 Brent equations fail; common denominators [4, 12, 2], partial sums below 2^18 (0.0 s)
+    [scheme, one coefficient of product 364 changed] 264 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x8x24_m746_Q.json.gz: <6x8x24:746> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 9 wrong entries -> REJECTED; PASS (0.7 s)
+    [scheme] <6x8x24:746> 0 of 1327104 Brent equations fail; common denominators [4, 4, 2], partial sums below 2^14 (0.0 s)
+    [scheme, one coefficient of product 373 changed] 96 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+6x8x30_m937_Q.json.gz: <6x8x30:937> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 18 wrong entries -> REJECTED; PASS (0.7 s)
+    [scheme] <6x8x30:937> 0 of 2073600 Brent equations fail; common denominators [2, 4, 2], partial sums below 2^13 (0.0 s)
+    [scheme, one coefficient of product 468 changed] 1000 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+7x21x23_m2121_Q.json.gz: <7x21x23:2121> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 38 wrong entries -> REJECTED; PASS (4.4 s)
+    [scheme] <7x21x23:2121> 0 of 11431161 Brent equations fail; common denominators [1, 8, 2], partial sums below 2^16 (0.1 s)
+    [scheme, one coefficient of product 1060 changed] 280 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+7x21x24_m2168_Q.json.gz: <7x21x24:2168> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 18 wrong entries -> REJECTED; PASS (3.4 s)
+    [scheme] <7x21x24:2168> 0 of 12446784 Brent equations fail; common denominators [1, 8, 2], partial sums below 2^15 (0.1 s)
+    [scheme, one coefficient of product 1084 changed] 640 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+7x21x30_m2764_Q.json.gz: <7x21x30:2764> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 24 wrong entries -> REJECTED; PASS (10.4 s)
+    [scheme] <7x21x30:2764> 0 of 19448100 Brent equations fail; common denominators [1, 4, 2], partial sums below 2^20 (0.5 s)
+    [scheme, one coefficient of product 1382 changed] 2520 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+8x21x23_m2335_Q.json.gz: <8x21x23:2335> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 50 wrong entries -> REJECTED; PASS (6.6 s)
+    [scheme] <8x21x23:2335> 0 of 14930496 Brent equations fail; common denominators [1, 8, 2], partial sums below 2^18 (0.1 s)
+    [scheme, one coefficient of product 1167 changed] 404 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+8x21x24_m2376_Q.json.gz: <8x21x24:2376> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 36 wrong entries -> REJECTED; PASS (3.8 s)
+    [scheme] <8x21x24:2376> 0 of 16257024 Brent equations fail; common denominators [1, 8, 2], partial sums below 2^15 (0.1 s)
+    [scheme, one coefficient of product 1188 changed] 200 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x11x30_m1799_Q.json.gz: <9x11x30:1799> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 9 wrong entries -> REJECTED; PASS (2.1 s)
+    [scheme] <9x11x30:1799> 0 of 8820900 Brent equations fail; common denominators [4, 4, 2], partial sums below 2^15 (0.0 s)
+    [scheme, one coefficient of product 899 changed] 704 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x14x29_m2198_Q.json.gz: <9x14x29:2198> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 27 wrong entries -> REJECTED; PASS (2.5 s)
+    [scheme] <9x14x29:2198> 0 of 13351716 Brent equations fail; common denominators [2, 24, 2], partial sums below 2^20 (0.0 s)
+    [scheme, one coefficient of product 1099 changed] 156 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x14x30_m2239_Q.json.gz: <9x14x30:2239> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 18 wrong entries -> REJECTED; PASS (2.9 s)
+    [scheme] <9x14x30:2239> 0 of 14288400 Brent equations fail; common denominators [2, 4, 2], partial sums below 2^15 (0.0 s)
+    [scheme, one coefficient of product 1119 changed] 80 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x16x17_m1491_Q.json.gz: <9x16x17:1491> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 50 wrong entries -> REJECTED; PASS (9.1 s)
+    [scheme] <9x16x17:1491> 0 of 5992704 Brent equations fail; common denominators [36, 720, 2], partial sums below 2^30 (0.6 s)
+    [scheme, one coefficient of product 745 changed] 13376 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x16x23_m1972_Q.json.gz: <9x16x23:1972> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 59 wrong entries -> REJECTED; PASS (6.1 s)
+    [scheme] <9x16x23:1972> 0 of 10969344 Brent equations fail; common denominators [5, 48, 2], partial sums below 2^23 (0.1 s)
+    [scheme, one coefficient of product 986 changed] 1462 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x16x24_m2006_Q.json.gz: <9x16x24:2006> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 45 wrong entries -> REJECTED; PASS (4.0 s)
+    [scheme] <9x16x24:2006> 0 of 11943936 Brent equations fail; common denominators [5, 8, 2], partial sums below 2^16 (0.1 s)
+    [scheme, one coefficient of product 1003 changed] 2000 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x17x23_m2063_Q.json.gz: <9x17x23:2063> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 36 wrong entries -> REJECTED; PASS (6.1 s)
+    [scheme] <9x17x23:2063> 0 of 12383361 Brent equations fail; common denominators [2, 48, 2], partial sums below 2^21 (0.2 s)
+    [scheme, one coefficient of product 1031 changed] 9552 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x17x29_m2608_Q.json.gz: <9x17x29:2608> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 9 wrong entries -> REJECTED; PASS (3.8 s)
+    [scheme] <9x17x29:2608> 0 of 19686969 Brent equations fail; common denominators [2, 24, 2], partial sums below 2^19 (0.1 s)
+    [scheme, one coefficient of product 1304 changed] 80 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x19x29_m2943_Q.json.gz: <9x19x29:2943> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 30 wrong entries -> REJECTED; PASS (20.1 s)
+    [scheme] <9x19x29:2943> 0 of 24591681 Brent equations fail; common denominators [145, 24, 2], partial sums below 2^32 (2.6 s)
+    [scheme, one coefficient of product 1471 changed] 4012 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x20x23_m2421_Q.json.gz: <9x20x23:2421> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 36 wrong entries -> REJECTED; PASS (5.4 s)
+    [scheme] <9x20x23:2421> 0 of 17139600 Brent equations fail; common denominators [2, 96, 2], partial sums below 2^21 (0.1 s)
+    [scheme, one coefficient of product 1210 changed] 244 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x20x24_m2466_Q.json.gz: <9x20x24:2466> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 18 wrong entries -> REJECTED; PASS (4.4 s)
+    [scheme] <9x20x24:2466> 0 of 18662400 Brent equations fail; common denominators [2, 8, 2], partial sums below 2^16 (0.1 s)
+    [scheme, one coefficient of product 1233 changed] 600 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x20x29_m3041_Q.json.gz: <9x20x29:3041> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 30 wrong entries -> REJECTED; PASS (18.7 s)
+    [scheme] <9x20x29:3041> 0 of 27248400 Brent equations fail; common denominators [10, 48, 2], partial sums below 2^29 (3.0 s)
+    [scheme, one coefficient of product 1520 changed] 17696 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x21x22_m2438_Q.json.gz: <9x21x22:2438> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 54 wrong entries -> REJECTED; PASS (9.8 s)
+    [scheme] <9x21x22:2438> 0 of 17288964 Brent equations fail; common denominators [1, 96, 2], partial sums below 2^21 (0.2 s)
+    [scheme, one coefficient of product 1219 changed] 2676 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x21x23_m2490_Q.json.gz: <9x21x23:2490> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 34 wrong entries -> REJECTED; PASS (6.4 s)
+    [scheme] <9x21x23:2490> 0 of 18896409 Brent equations fail; common denominators [1, 16, 2], partial sums below 2^16 (0.1 s)
+    [scheme, one coefficient of product 1245 changed] 2544 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x21x29_m3121_Q.json.gz: <9x21x29:3121> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 86 wrong entries -> REJECTED; PASS (13.5 s)
+    [scheme] <9x21x29:3121> 0 of 30041361 Brent equations fail; common denominators [1, 4, 2], partial sums below 2^19 (1.1 s)
+    [scheme, one coefficient of product 1560 changed] 1440 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x22x29_m3348_Q.json.gz: <9x22x29:3348> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 14 wrong entries -> REJECTED; PASS (5.3 s)
+    [scheme] <9x22x29:3348> 0 of 32970564 Brent equations fail; common denominators [5, 48, 2], partial sums below 2^25 (0.1 s)
+    [scheme, one coefficient of product 1674 changed] 480 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x22x30_m3402_Q.json.gz: <9x22x30:3402> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 18 wrong entries -> REJECTED; PASS (4.9 s)
+    [scheme] <9x22x30:3402> 0 of 35283600 Brent equations fail; common denominators [5, 8, 2], partial sums below 2^17 (0.1 s)
+    [scheme, one coefficient of product 1701 changed] 232 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x23x23_m2790_Q.json.gz: <9x23x23:2790> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 6 wrong entries -> REJECTED; PASS (3.7 s)
+    [scheme] <9x23x23:2790> 0 of 22667121 Brent equations fail; common denominators [3, 1, 1], partial sums below 2^16 (0.1 s)
+    [scheme, one coefficient of product 1395 changed] 222 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x23x24_m2853_Q.json.gz: <9x24x23:2853> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 4 wrong entries -> REJECTED; PASS (3.9 s)
+    [scheme] <9x24x23:2853> 0 of 24681024 Brent equations fail; common denominators [1, 1, 1], partial sums below 2^14 (0.1 s)
+    [scheme, one coefficient of product 1426 changed] 480 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x23x28_m3330_Q.json.gz: <9x23x28:3330> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 6 wrong entries -> REJECTED; PASS (4.0 s)
+    [scheme] <9x23x28:3330> 0 of 33593616 Brent equations fail; common denominators [4, 2, 1], partial sums below 2^16 (0.1 s)
+    [scheme, one coefficient of product 1665 changed] 660 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x23x29_m3462_Q.json.gz: <9x23x29:3462> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 32 wrong entries -> REJECTED; PASS (5.7 s)
+    [scheme] <9x23x29:3462> 0 of 36036009 Brent equations fail; common denominators [2, 24, 2], partial sums below 2^21 (0.1 s)
+    [scheme, one coefficient of product 1731 changed] 248 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x23x30_m3519_Q.json.gz: <9x23x30:3519> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 18 wrong entries -> REJECTED; PASS (5.2 s)
+    [scheme] <9x23x30:3519> 0 of 38564100 Brent equations fail; common denominators [2, 4, 2], partial sums below 2^15 (0.1 s)
+    [scheme, one coefficient of product 1759 changed] 120 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x25x29_m3788_Q.json.gz: <9x25x29:3788> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 54 wrong entries -> REJECTED; PASS (6.2 s)
+    [scheme] <9x25x29:3788> 0 of 42575625 Brent equations fail; common denominators [5, 24, 2], partial sums below 2^22 (0.1 s)
+    [scheme, one coefficient of product 1894 changed] 320 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x25x30_m3838_Q.json.gz: <9x25x30:3838> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 9 wrong entries -> REJECTED; PASS (5.8 s)
+    [scheme] <9x25x30:3838> 0 of 45562500 Brent equations fail; common denominators [5, 8, 2], partial sums below 2^17 (0.1 s)
+    [scheme, one coefficient of product 1919 changed] 400 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x26x29_m3928_Q.json.gz: <9x26x29:3928> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 27 wrong entries -> REJECTED; PASS (6.4 s)
+    [scheme] <9x26x29:3928> 0 of 46049796 Brent equations fail; common denominators [2, 12, 2], partial sums below 2^20 (0.1 s)
+    [scheme, one coefficient of product 1964 changed] 2064 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x26x30_m3981_Q.json.gz: <9x26x30:3981> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 18 wrong entries -> REJECTED; PASS (5.9 s)
+    [scheme] <9x26x30:3981> 0 of 49280400 Brent equations fail; common denominators [2, 4, 2], partial sums below 2^15 (0.1 s)
+    [scheme, one coefficient of product 1990 changed] 240 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x27x29_m4041_Q.json.gz: <9x27x29:4041> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 36 wrong entries -> REJECTED; PASS (6.4 s)
+    [scheme] <9x27x29:4041> 0 of 49660209 Brent equations fail; common denominators [1, 4, 2], partial sums below 2^13 (0.2 s)
+    [scheme, one coefficient of product 2020 changed] 720 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x29x31_m4685_Q.json.gz: <9x31x29:4685> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 9 wrong entries -> REJECTED; PASS (3.7 s)
+    [scheme] <9x31x29:4685> 0 of 65464281 Brent equations fail; common denominators [2, 1, 1], partial sums below 2^16 (0.1 s)
+    [scheme, one coefficient of product 2342 changed] 46 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x29x32_m4769_Q.json.gz: <9x32x29:4769> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 3 wrong entries -> REJECTED; PASS (3.6 s)
+    [scheme] <9x32x29:4769> 0 of 69755904 Brent equations fail; common denominators [1, 1, 1], partial sums below 2^14 (0.1 s)
+    [scheme, one coefficient of product 2384 changed] 64 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+9x30x31_m4779_Q.json.gz: <9x31x30:4779> p=2147483647: correct; p=998244353: correct; p=18446744069414584321: correct; p=1000000007: correct; one coefficient changed: 6 wrong entries -> REJECTED; PASS (3.5 s)
+    [scheme] <9x31x30:4779> 0 of 70056900 Brent equations fail; common denominators [2, 1, 1], partial sums below 2^16 (0.1 s)
+    [scheme, one coefficient of product 2389 changed] 48 equations fail -> REJECTED
+    RESULT: VERIFIES EXACTLY; corrupted copy REJECTED
+ALL OBLIQUE SCHEMES PASS

@@ -1,0 +1,13 @@
+prod2/src/P_2x5x5_3x3x6_6x15x30.json: <6x15x30:1600> loaded (0.0 s); path paths/6x13x29_m1416_obl68af81fefb0c1604.path.json (sequence "J@4:1|5:-1,J@3:1|4:-1/2,K@24:1|25:1|29:1")
+  primes [2305843009213693951, 2305843009213693921, 2305843009213693907]
+  stage 0: delete J@4:1|5:-1: 1600 -> 1584 products, <6x14x30>
+  stage 0 step 0: direction 1: 47 dependencies on 1104 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 1195 nonzero coefficients, largest numerator or denominator 1); 1584 -> 1537 products (47 pivots, 0 left with a zero factor) (0.4 s)
+  stage 1: delete J@3:1|4:-1/2: 1537 -> 1497 products, <6x13x30>
+  stage 1 step 0: direction 1: 51 dependencies on 596 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 586 nonzero coefficients, largest numerator or denominator 1); 1497 -> 1446 products (51 pivots, 0 left with a zero factor) (0.2 s)
+  stage 2: delete K@24:1|25:1|29:1: 1446 -> 1444 products, <6x13x29>
+  stage 2 step 0: direction 1: 16 dependencies on 605 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 1804 nonzero coefficients, largest numerator or denominator 3); 1444 -> 1419 products (16 pivots, 9 left with a zero factor) (0.2 s)
+  stage 2 step 1: direction 2: 3 dependencies on 34 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 31 nonzero coefficients, largest numerator or denominator 1); 1419 -> 1416 products (3 pivots, 0 left with a zero factor) (0.0 s)
+  u 15976 nonzeros, 966 fractions, largest numerator 4, largest denominator 5; v 66863 nonzeros, 66792 fractions, largest numerator 25, largest denominator 24; w 36571 nonzeros, 35865 fractions, largest numerator 3, largest denominator 2; denominator primes [2, 3, 5] -> rational
+  [output] <6x13x29:1416> 0 of 5116644 Brent equations fail; common denominators [5, 24, 2], partial sums below 2^21 (0.0 s)
+  [output, one coefficient of product 708 changed] 864 equations fail -> REJECTED
+  RESULT: output with 1416 products VERIFIES EXACTLY; corrupted copy REJECTED; written exact/6x13x29_m1416_Q.json (1.0 s)

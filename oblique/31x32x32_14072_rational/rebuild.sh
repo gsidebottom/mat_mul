@@ -1,0 +1,4 @@
+#!/bin/sh
+# Rebuilds 31x32x32_m14072_Q.json (17.1 MB compressed, not stored) from path_1.json and certifies it exactly;
+# it must be identical to the scheme certified on 2026-11-29.  Inputs are fetched into cache/ on first use.
+exec python3 "$(dirname "$0")/../../tools/rebuild.py" "$(dirname "$0")" "$@"

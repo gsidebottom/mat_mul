@@ -1,0 +1,10 @@
+28x28x28_m9846_Q.json: <28x28x28:9846> loaded (1.8 s); path paths/27x27x28_m9655_obl40926879f509ddf8.path.json (sequence "I@1:1|15:1,J@10:1|24:1")
+  primes [2305843009213693951, 2305843009213693921, 2305843009213693907]
+  stage 0: delete I@1:1|15:1: 9846 -> 9804 products, <27x28x28>
+  stage 0 step 0: direction 2: 40 dependencies on 3440 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 5570 nonzero coefficients, largest numerator or denominator 9175); 9804 -> 9738 products (40 pivots, 26 left with a zero factor) (12.3 s)
+  stage 1: delete J@10:1|24:1: 9738 -> 9707 products, <27x27x28>
+  stage 1 step 0: direction 0: 27 dependencies on 3477 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 9236 nonzero coefficients, largest numerator or denominator 36682); 9707 -> 9655 products (27 pivots, 25 left with a zero factor) (6.3 s)
+  u 1500586 nonzeros, 1403494 fractions, largest numerator 1267393, largest denominator 3630; v 1608098 nonzeros, 1523248 fractions, largest numerator 633695, largest denominator 2112; w 1633821 nonzeros, 1555767 fractions, largest numerator 316897, largest denominator 2112; denominator primes [2, 3, 5, 11] -> rational
+  [output] <27x27x28:9655> 0 of 416649744 Brent equations fail; common denominators [696960, 6336, 6336], partial sums below 2^91 (179.1 s)
+  [output, one coefficient of product 4827 changed] 112 equations fail -> REJECTED
+  RESULT: output with 9655 products VERIFIES EXACTLY; corrupted copy REJECTED; written exact/27x27x28_m9655_Q.json (399.5 s)

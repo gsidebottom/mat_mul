@@ -261,6 +261,90 @@ fn project(sc: &Scheme, slot: usize, index: usize) -> Scheme {
     Scheme { n: n2, x }
 }
 
+/// Haotian He's oblique deletion (github.com/heht24-cyber/fmm-oblique-records), exactly: kronkill's
+/// `project_oblique` over Q, same survivors in the same order.  Token SLOT@VEC[~VEC], VEC = idx:rational|...
+/// (b = a when omitted).  Mode s gets E^T along its first index (E_J = I, E_{k,j} = -a_j / a_k, k the first
+/// index with a_k != 0), mode (s + 2) % 3 gets Pi = R_J (I - b a^T / (a^T b)) along its second index.
+fn project_oblique(sc: &Scheme, slot: usize, a: &[Q], b: &[Q]) -> Scheme {
+    let n = sc.n;
+    let ns = n[slot];
+    let k = a.iter().position(|x| !x.is_zero()).expect("a = 0");
+    let ab = a.iter().zip(b).fold(Q::ZERO, |s, (&x, &y)| s.add(x.mul(y)));
+    assert!(!ab.is_zero(), "a^T b = 0");
+    let ea: Vec<Q> = a.iter().map(|&x| x.div(a[k])).collect();
+    let pb: Vec<Q> = b.iter().map(|&x| x.div(ab)).collect();
+    let jj: Vec<usize> = (0..ns).filter(|&j| j != k).collect();
+    let mut n2 = n;
+    n2[slot] -= 1;
+    let (te, tp, tu) = (slot, (slot + 2) % 3, (slot + 1) % 3);
+    let dense = |row: &[(u32, Q)], c: usize| -> Vec<Q> {
+        let mut v = vec![Q::ZERO; c];
+        for &(i, q) in row {
+            v[i as usize] = q;
+        }
+        v
+    };
+    let sparse = |v: Vec<Q>| -> Vec<(u32, Q)> { v.into_iter().enumerate().filter(|e| !e.1.is_zero()).map(|(i, q)| (i as u32, q)).collect() };
+    let mut x: [Vec<Vec<(u32, Q)>>; 3] = [vec![], vec![], vec![]];
+    for t in 0..sc.m() {
+        let mut rows: [Vec<(u32, Q)>; 3] = [vec![], vec![], vec![]];
+        {
+            let r = dense(&sc.x[te][t], sc.cols(te));
+            let w = n[(te + 1) % 3];
+            let mut o = Vec::with_capacity((ns - 1) * w);
+            for &j in &jj {
+                for y in 0..w {
+                    o.push(r[j * w + y].sub(ea[j].mul(r[k * w + y])));
+                }
+            }
+            rows[te] = sparse(o);
+        }
+        {
+            let r = dense(&sc.x[tp][t], sc.cols(tp));
+            let mut o = Vec::with_capacity(n[tp] * (ns - 1));
+            for xr in 0..n[tp] {
+                let seg = &r[xr * ns..(xr + 1) * ns];
+                let dot = seg.iter().zip(a).fold(Q::ZERO, |s, (&v, &c)| s.add(v.mul(c)));
+                for &j in &jj {
+                    o.push(seg[j].sub(pb[j].mul(dot)));
+                }
+            }
+            rows[tp] = sparse(o);
+        }
+        rows[tu] = sc.x[tu][t].clone();
+        if rows.iter().all(|r| !r.is_empty()) {
+            for (s, r) in rows.into_iter().enumerate() {
+                x[s].push(r);
+            }
+        }
+    }
+    Scheme { n: n2, x }
+}
+
+fn parse_vec(s: &str, len: usize) -> Vec<Q> {
+    let mut v = vec![Q::ZERO; len];
+    for term in s.split('|').filter(|t| !t.is_empty()) {
+        let (i, q) = term.split_once(':').unwrap_or_else(|| panic!("bad vector term {term}"));
+        let i: usize = i.parse().unwrap_or_else(|_| panic!("bad vector index {term}"));
+        assert!(i < len, "vector index {i} out of range {len}");
+        v[i] = v[i].add(parse_q(q));
+    }
+    v
+}
+
+/// A deletion token of a kronkill path: coordinate (I3) or oblique (I@...).
+fn apply_del(sc: &Scheme, tok: &str) -> Scheme {
+    let slot = "IJK".find(&tok[..1]).expect("bad deletion");
+    match tok[1..].strip_prefix('@') {
+        None => project(sc, slot, tok[1..].parse().expect("bad deletion")),
+        Some(rest) => {
+            let ns = sc.n[slot];
+            let (sa, sb) = rest.split_once('~').unwrap_or((rest, rest));
+            project_oblique(sc, slot, &parse_vec(sa, ns), &parse_vec(sb, ns))
+        }
+    }
+}
+
 // ---------------------------------------------------------------- arithmetic modulo q = 2^61 - c
 
 #[derive(Clone, Copy)]
@@ -1184,9 +1268,8 @@ fn main() {
             for (si, st) in pj["stages"].as_array().unwrap().iter().enumerate() {
                 let del = st["delete"].as_str().unwrap();
                 if !del.is_empty() {
-                    let slot = "IJK".find(&del[..1]).expect("bad deletion");
                     let m_in = sc.m();
-                    sc = project(&sc, slot, del[1..].parse().expect("bad deletion"));
+                    sc = apply_del(&sc, del);
                     println!("  stage {si}: delete {del}: {m_in} -> {} products, <{}x{}x{}>", sc.m(), sc.n[0], sc.n[1], sc.n[2]);
                     assert_eq!(sc.m() as u64, st["alive"].as_u64().unwrap(), "survivors differ from kronkill's");
                 }

@@ -1,0 +1,13 @@
+30x30x30_m11889_Q.json: <30x30x30:11889> loaded (2.6 s); path paths/27x30x30_m11559_obl711fd514860bd9ee.path.json (sequence "I@1:1|16:1,I@0:1|14:-1,I@4:1|13:-1/2")
+  primes [2305843009213693951, 2305843009213693921, 2305843009213693907]
+  stage 0: delete I@1:1|16:1: 11889 -> 11844 products, <29x30x30>
+  stage 0 step 0: direction 2: 43 dependencies on 3954 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 6386 nonzero coefficients, largest numerator or denominator 11667); 11844 -> 11773 products (43 pivots, 28 left with a zero factor) (11.8 s)
+  stage 1: delete I@0:1|14:-1: 11773 -> 11728 products, <28x30x30>
+  stage 1 step 0: direction 0: 45 dependencies on 3932 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 5465 nonzero coefficients, largest numerator or denominator 151853); 11728 -> 11660 products (45 pivots, 23 left with a zero factor) (12.7 s)
+  stage 1 step 1: direction 2: 1 dependencies on 32 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 31 nonzero coefficients, largest numerator or denominator 13); 11660 -> 11659 products (1 pivots, 0 left with a zero factor) (0.0 s)
+  stage 2: delete I@4:1|13:-1/2: 11659 -> 11623 products, <27x30x30>
+  stage 2 step 0: direction 0: 43 dependencies on 4037 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 5980 nonzero coefficients, largest numerator or denominator 3948347); 11623 -> 11559 products (43 pivots, 21 left with a zero factor) (9.9 s)
+  u 2235343 nonzeros, 2076420 fractions, largest numerator 8757865, largest denominator 56448; v 2203846 nonzeros, 2098369 fractions, largest numerator 1752373, largest denominator 4056; w 1943729 nonzeros, 1874828 fractions, largest numerator 7887327, largest denominator 8112; denominator primes [2, 3, 5, 7, 13] -> rational
+  [output] <27x30x30:11559> 0 of 590490000 Brent equations fail; common denominators [9539712, 4056, 40560], partial sums below 2^103 (237.5 s)
+  [output, one coefficient of product 5779 changed] 196 equations fail -> REJECTED
+  RESULT: output with 11559 products VERIFIES EXACTLY; corrupted copy REJECTED; written exact/27x30x30_m11559_Q.json (513.5 s)

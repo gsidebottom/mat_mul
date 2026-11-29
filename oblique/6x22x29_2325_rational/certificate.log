@@ -1,0 +1,14 @@
+prod2/src/P_2x8x5_3x3x6_6x24x30.json: <6x24x30:2520> loaded (0.2 s); path paths/6x22x29_m2325_obldcba9633069be15f.path.json (sequence "J@3:1|4:-1|6:-1|7:1|12:1|13:-1|15:1|16:-1,K@7:1|8:-1|9:-1|11:-1|13:1|14:-1|15:-1|17:-1|25:1|26:-1|27:-1|29:-1,J@3:1|4:-2|5:-1|6:-1|7:2|11:1|12:1|13:-2|14:1|15:1|16:-2")
+  primes [2305843009213693951, 2305843009213693921, 2305843009213693907]
+  stage 0: delete J@3:1|4:-1|6:-1|7:1|12:1|13:-1|15:1|16:-1: 2520 -> 2508 products, <6x23x30>
+  stage 0 step 0: direction 1: 51 dependencies on 1788 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 3131 nonzero coefficients, largest numerator or denominator 3); 2508 -> 2457 products (51 pivots, 0 left with a zero factor) (2.4 s)
+  stage 1: delete K@7:1|8:-1|9:-1|11:-1|13:1|14:-1|15:-1|17:-1|25:1|26:-1|27:-1|29:-1: 2457 -> 2454 products, <6x23x29>
+  stage 1 step 0: direction 1: 21 dependencies on 1734 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 14435 nonzero coefficients, largest numerator or denominator 95); 2454 -> 2416 products (21 pivots, 17 left with a zero factor) (1.9 s)
+  stage 1 step 1: direction 2: 2 dependencies on 28 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 26 nonzero coefficients, largest numerator or denominator 1); 2416 -> 2414 products (2 pivots, 0 left with a zero factor) (0.0 s)
+  stage 2: delete J@3:1|4:-2|5:-1|6:-1|7:2|11:1|12:1|13:-2|14:1|15:1|16:-2: 2414 -> 2386 products, <6x22x29>
+  stage 2 step 0: direction 1: 60 dependencies on 1216 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 2143 nonzero coefficients, largest numerator or denominator 5); 2386 -> 2326 products (60 pivots, 0 left with a zero factor) (1.2 s)
+  stage 2 step 1: direction 2: 1 dependencies on 16 products (lifted from 5 primes below 2^20 on Accelerate, equal modulo one more; 15 nonzero coefficients, largest numerator or denominator 1); 2326 -> 2325 products (1 pivots, 0 left with a zero factor) (0.0 s)
+  u 104518 nonzeros, 68672 fractions, largest numerator 185, largest denominator 92; v 886759 nonzeros, 826338 fractions, largest numerator 269, largest denominator 24; w 118863 nonzeros, 92183 fractions, largest numerator 5, largest denominator 2; denominator primes [2, 3, 23] -> rational
+  [output] <6x22x29:2325> 0 of 14653584 Brent equations fail; common denominators [92, 24, 2], partial sums below 2^31 (0.8 s)
+  [output, one coefficient of product 1162 changed] 30294 equations fail -> REJECTED
+  RESULT: output with 2325 products VERIFIES EXACTLY; corrupted copy REJECTED; written exact/6x22x29_m2325_Q.json (8.1 s)
