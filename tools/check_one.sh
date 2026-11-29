@@ -4,7 +4,7 @@
 cd "$(dirname "$0")/.." || exit 1
 f=$1
 fail=0
-python3 tools/check_json.py "$f" 2 || fail=1
+tools/py tools/check_json.py "$f" 2 || fail=1
 if [ -n "${EXACT:-}" ]; then
   tools/kronexact/target/release/kronexact check "$f" | grep -E 'Brent equations|changed|RESULT' | sed 's/^/  /'
   [ "${PIPESTATUS[0]}" -eq 0 ] || fail=1

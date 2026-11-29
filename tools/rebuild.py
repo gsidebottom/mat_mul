@@ -12,7 +12,7 @@ What it needs, fetched on first use into cache/ (not tracked), one request per s
   external/NAME    the Sedoglavic and He schemes of external.json, converted by the converter named there
                    (see tools/fetch_external.py)
   oblique leaves   a leaf from oblique/ whose file is not stored is rebuilt first, by this program
-and tools/kronexact (built with cargo if missing; a Rust toolchain is needed).  Every file a plan names is resolved
+and tools/kronexact (built with cargo if missing; ./setup.sh gets Rust and Python ready).  Every file a plan names is resolved
 to a local path in a copy of the plan, which `kronexact build` (or `replay`, for oblique/) runs; kronexact checks
 every Brent equation of the result exactly and rejects a corrupted copy.  Then the SHA-256 of the scheme's factors
 (the bytes of the output from "u" on, which kronexact writes in one fixed form) is compared with the value in the
@@ -128,8 +128,11 @@ def factor_hash(path):
 
 def kronexact():
     if not os.path.exists(KRONEXACT):
+        cargo = shutil.which('cargo') or os.path.expanduser('~/.cargo/bin/cargo')
+        if not os.path.exists(cargo):
+            raise SystemExit('tools/kronexact is not built and cargo was not found: run ./setup.sh')
         print('  building tools/kronexact', flush=True)
-        subprocess.run(['cargo', 'build', '--release', '--manifest-path', os.path.join(ROOT, 'tools', 'kronexact', 'Cargo.toml')], check=True)
+        subprocess.run([cargo, 'build', '--release', '--locked', '--manifest-path', os.path.join(ROOT, 'tools', 'kronexact', 'Cargo.toml')], check=True)
     return KRONEXACT
 
 

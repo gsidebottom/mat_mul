@@ -516,12 +516,28 @@ these schemes would be tens of megabytes each, so they are not included.
 - `rebuild.sh`.
 
 `rebuild.sh`, in every folder of `constructions/` and in the 12 folders of `oblique/` without a scheme file, runs
-`tools/rebuild.py` on its folder.  That fetches the inputs into `cache/`, from fixed commits and the URLs of
+`tools/rebuild.py` on its folder (run [`./setup.sh`](#setup) once first).  That fetches the inputs into `cache/`, from fixed commits and the URLs of
 [external.json](external.json).  It rebuilds any file-less leaf first, runs kronexact and writes the scheme to
 `SHAPE_mRANK_Q.json` in the folder with the log in `rebuild.log`; `cache/`, `external/`, the rebuilt schemes and the
 logs are not tracked.  It then requires the factors to be byte for byte those of the scheme certified on 2026-11-29:
 `sha256_factors` in the section's `index.json` is the SHA-256 of a scheme file from `"u":[` to its end.
 `index.json` and `INDEX.md` in each folder are the full table.
+
+## Setup
+
+```sh
+./setup.sh            # find or install what the tools need, build tools/kronexact, run a smoke test
+./setup.sh --check    # only report what is there and what is missing
+```
+
+The Python tools need Python 3.8 or later and nothing beyond its standard library; `tools/kronexact` needs Rust 1.85
+or later and a C linker.  `setup.sh` (macOS and Linux) looks for a good enough Python and for cargo.  If one is
+missing it offers to install it into your home folder, without sudo and without editing your shell profile: Python
+through [uv](https://docs.astral.sh/uv/), Rust through [rustup](https://rustup.rs).  With `--yes` it does so
+without asking.  It cannot install a C linker or curl, which need an administrator: on macOS run
+`xcode-select --install`, on Linux install `build-essential` or `gcc`, and `curl`.  The Python it finds is recorded
+in `tools/.python`; `tools/py` runs it, and the scripts here (`rebuild.sh`, `tools/check_*.sh`) use `tools/py`.
+Where the commands below say `python3`, `tools/py` works too.
 
 ## Checking
 
